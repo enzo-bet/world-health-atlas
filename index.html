@@ -18,7 +18,7 @@
       <p class="kicker">Free · Diseases · The body · Medicines · Hospitals · Pioneers</p>
       <h1>How the body works, <span class="grad">and how medicine helps</span></h1>
       <p class="lead">Infectious diseases and cancers, mental health, symptoms and signs, the organs and bones of the human body, medicines and vaccines, surgery and tests, the specialties of medicine, the world's hospitals, the great epidemics, and the doctors, nurses and scientists who fought them. Click anything for its story.</p>
-      <p class="disclaim">⚕️ This site is for learning, not medical advice. For any health worry, talk to a doctor, nurse or pharmacist. In an emergency, call your local emergency number.</p>      <div class="hsearch"><input type="search" id="hq" placeholder="Search diseases, medicines, body parts…" aria-label="Search the whole atlas" autocomplete="off"><div class="hres" id="hres" hidden></div></div>
+      <p class="disclaim">⚕️ This site is for learning, not medical advice. For any health worry, talk to a doctor, nurse or pharmacist. In an emergency, or if someone may have been poisoned, call your local emergency number or poison control centre.</p>      <div class="hsearch"><input type="search" id="hq" placeholder="Search diseases, medicines, body parts…" aria-label="Search the whole atlas" autocomplete="off"><div class="hres" id="hres" hidden></div></div>
       <div class="qchips" id="qchips" aria-label="Search ideas"></div>
     </div>
     <div class="stack" aria-hidden="true" id="herostack"></div>
@@ -51,10 +51,10 @@
   const total = kinds.reduce((s, k) => s + cnt(k), 0);
   const stat = (v, l) => v ? `<div><b>${v.toLocaleString("en")}</b><span>${l}</span></div>` : "";
   $("#stats").innerHTML = stat(total, "entries") + stat(cnt("infect") + cnt("cancer") + cnt("mental") + cnt("disease"), "diseases and conditions") + stat(cnt("anatomy"), "parts of the body") + stat(cnt("drug"), "medicines and vaccines") + stat(cnt("hospital"), "hospitals") + stat(cnt("doctor") + cnt("scientist"), "doctors and scientists");
-  const CH = ["Malaria", "Diabetes", "Heart", "Aspirin", "Penicillin", "Measles", "Asthma", "Florence Nightingale", "MRI", "COVID-19"];
+  const CH = ["Malaria", "Diabetes", "Heart", "Aspirin", "Penicillin", "Measles", "Snake venom", "Arsenic", "Florence Nightingale", "COVID-19"];
   $("#qchips").innerHTML = "<span>Try:</span>" + CH.map(c => `<button type="button">${esc(c)}</button>`).join("");
   $("#qchips").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; $("#hq").value = b.textContent; $("#hq").focus(); $("#hq").dispatchEvent(new Event("input")); });
-  const GCOL = { Illness: "#ff6b6b", Body: "#ff7a8a", Care: "#5ee0c0", Places: "#5ab4ff", People: "#a477ff" };
+  const GCOL = { Illness: "#ff6b6b", Poison: "#b6e05e", Body: "#ff7a8a", Care: "#5ee0c0", Places: "#5ab4ff", People: "#a477ff" };
   $("#subjects").innerHTML = GROUPS.map(g => { const ks = kinds.filter(k => KINDS[k][3] === g); if (!ks.length) return "";
     const ph = ks.flatMap(k => ((window.EDU_TOP || {})[k] || []).filter(x => x[3] && !/\.svg$/i.test(x[3])).slice(0, 2)).slice(0, 3);
     return `<div class="subj" style="--c:${GCOL[g]}"><a class="subj-pics" href="#g-${g}" aria-hidden="true" tabindex="-1">${ph.map(x => `<img src="${commons(x[3], 240)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`).join("")}</a><a class="subj-h" href="#g-${g}"><span class="si">${GICON[g]}</span><b>${GNAME[g]}</b><small>${ks.reduce((s, k) => s + cnt(k), 0).toLocaleString("en")} entries</small></a><div class="subj-k">${ks.map(k => `<a href="browse.html?kind=${k}">${KINDS[k][1]} ${esc(KINDS[k][0])}</a>`).join("")}</div></div>`; }).join("");
@@ -68,7 +68,7 @@
       <h3>${esc(x[0].charAt(0).toUpperCase() + x[0].slice(1))}</h3><p class="pt" id="pt${i}">${esc([first(x[8]), first(x[9])].filter(Boolean).join(" · ") || KINDS[k][0])}</p></article>`).join("");
   P.forEach(([, [, x]], i) => { if (!x[4]) return; fetch("https://en.wikipedia.org/api/rest_v1/page/summary/" + encodeURIComponent(x[4].replace(/ /g, "_"))).then(r => r.ok ? r.json() : null).catch(() => null)
     .then(s => { if (s && s.extract) { const el = document.getElementById("pt" + i); el.textContent = s.extract.length > 220 ? s.extract.slice(0, 217).replace(/\s+\S*$/, "") + "…" : s.extract; } }); });
-  const ROWS = ["infect", "cancer", "mental", "disease", "anatomy", "drug", "procedure", "specialty", "hospital", "doctor", "scientist"].filter(k => kinds.includes(k) && (T[k] || []).length);
+  const ROWS = ["infect", "cancer", "mental", "disease", "poison", "poisoning", "anatomy", "drug", "procedure", "specialty", "hospital", "doctor", "scientist"].filter(k => kinds.includes(k) && (T[k] || []).length);
   $("#groups").innerHTML = GROUPS.map(g => { const ks = ROWS.filter(k => KINDS[k][3] === g), all = kinds.filter(k => KINDS[k][3] === g); if (!all.length) return "";
     return `<section class="hgroup" id="g-${g}" style="--c:${GCOL[g]}"><div class="hgh"><h2>${GICON[g]} ${GNAME[g]}</h2><div class="hgk">${all.map(k => `<a href="browse.html?kind=${k}">${esc(KINDS[k][0])} <small>${cnt(k).toLocaleString("en")}</small></a>`).join("")}</div></div>
       ${ks.map(k => `<div class="rowh"><h3>${KINDS[k][1]} Best-known ${esc(T0[k].n.toLowerCase())}</h3><a href="browse.html?kind=${k}">See all ${cnt(k).toLocaleString("en")} →</a></div><div class="row" id="row-${k}"></div>`).join("")}</section>`; }).join("");

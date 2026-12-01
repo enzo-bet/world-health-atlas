@@ -8,6 +8,7 @@
   const LEADS = {
     infect: "Diseases caused by viruses, bacteria, fungi and parasites. This is not medical advice: see a doctor about any symptoms.", cancer: "Kinds of cancer, by where in the body they start.",
     mental: "Mental health conditions. If you are struggling, talk to someone you trust or a doctor; help is available.", disease: "Other diseases and conditions, including heart, lung and genetic conditions and rare diseases.",
+    poison: "Poisons, toxins and venoms from plants, animals, fungi, bacteria and chemicals, and what they do to the body. If someone may have been poisoned, call your local poison control centre or emergency number at once.", poisoning: "Kinds of poisoning and food poisoning, their causes, symptoms and treatment. In an emergency, call your local poison control centre or emergency number.",
     symptom: "Symptoms and signs that doctors look for. A symptom can have many causes, so ask a doctor.", anatomy: "Organs, bones, muscles and other parts of the human body. See also the body explorer.",
     drug: "Medicines and vaccines. Never take medicine without the advice of a doctor or pharmacist.", procedure: "Operations, medical procedures and tests.", specialty: "The branches of medicine and what each one treats.",
     hospital: "Hospitals around the world. See them on the map.", school: "Medical schools that train doctors.", outbreak: "Epidemics and pandemics through history.",

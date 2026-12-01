@@ -25,6 +25,9 @@
     scalpel: h => `<g transform="rotate(-30 110 72)"><rect x="60" y="66" width="70" height="12" rx="4" fill="#8994a3"/><path d="M130 66h18q20 6 0 12h-18z" fill="#dfe6ee" stroke="#7d8a99" stroke-width="2"/></g><path d="M60 112q20-8 40 0t40 0" fill="none" stroke="#d6354a" stroke-width="3"/>`,
     hospital: h => `<rect x="54" y="40" width="112" height="84" fill="#eef2f6" stroke="#8994a3" stroke-width="3"/>${[66, 88, 132, 154].map(x => [54, 78].map(y => `<rect x="${x - 6}" y="${y}" width="12" height="12" fill="#8fb6d8"/>`).join("")).join("")}<rect x="96" y="96" width="28" height="28" fill="#5d6d7e"/><rect x="102" y="44" width="16" height="44" fill="#d6354a"/><rect x="88" y="58" width="44" height="16" fill="#d6354a"/>`,
     cap: h => `<path d="M40 64l70-30 70 30-70 30z" fill="#2c3e50"/><path d="M70 78v24q40 20 80 0V78l-40 16z" fill="#34495e"/><path d="M170 68v34" stroke="${"#d9b45a"}" stroke-width="3"/><circle cx="170" cy="104" r="5" fill="#d9b45a"/>`,
+    bottle: h => `<path d="M98 26h24v18q22 10 22 36v40q0 8-8 8H84q-8 0-8-8V80q0-26 22-36z" fill="hsl(${h} 45% 30%)" stroke="#1b2a1b" stroke-width="3"/><rect x="96" y="20" width="28" height="10" rx="2" fill="#6b4a2a"/><rect x="82" y="72" width="56" height="44" rx="4" fill="#efe8d0"/><circle cx="110" cy="88" r="10" fill="#222"/><circle cx="106" cy="87" r="2.5" fill="#efe8d0"/><circle cx="114" cy="87" r="2.5" fill="#efe8d0"/><path d="M96 102l28 8M124 102l-28 8" stroke="#222" stroke-width="4" stroke-linecap="round"/>`,
+    snake: h => `<path d="M60 112q20-30 50-10t50-30" fill="none" stroke="hsl(${h} 50% 40%)" stroke-width="14" stroke-linecap="round"/><circle cx="160" cy="72" r="11" fill="hsl(${h} 50% 40%)"/><circle cx="163" cy="69" r="2.5" fill="#ffd166"/><path d="M170 74l10 2-10 2" stroke="#d6354a" stroke-width="2" fill="none"/><path d="M120 104l4 10M128 102l4 10" stroke="#fff" stroke-width="3" opacity=".7"/>`,
+    mushroom: h => `<path d="M64 76q4-40 46-42q42 2 46 42z" fill="#d6354a" stroke="#7a1a24" stroke-width="3"/>${[[84, 58], [110, 48], [134, 60], [100, 68], [124, 70]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="5" fill="#fff"/>`).join("")}<path d="M98 76h24l4 44h-32z" fill="#efe8d8" stroke="#a69c84" stroke-width="3"/>`,
     globe: h => `<circle cx="110" cy="74" r="44" fill="#2f5d8a"/><path d="M84 52q14 6 10 18t10 16q6 10-4 20M120 36q-6 14 8 18t18 16q4 12 14 8" fill="none" stroke="#7fbf6e" stroke-width="8" stroke-linecap="round"/><g transform="translate(140 46) scale(.42)">${""}<circle r="26" fill="#d6354a"/>${Array.from({ length: 8 }, (_, i) => `<circle cx="${(Math.cos(i * .785) * 36).toFixed(1)}" cy="${(Math.sin(i * .785) * 36).toFixed(1)}" r="7" fill="#d6354a"/>`).join("")}</g>`
   };
   function organ(t) {
@@ -51,6 +54,8 @@
     if (k === "anatomy") return o || (/muscle/.test(t) ? "bone" : "heart");
     if (k === "specialty") return o || "steth";
     if (k === "procedure") return /test|scan|imaging|biopsy|exam|screen|diagnos/.test(t) ? "micro" : "scalpel";
+    if (k === "poison") return /venom|snake|cobra|viper|scorpion|spider|bee |wasp|jellyfish|conotoxin|bungarotoxin/.test(t) ? "snake" : /mycotoxin|amanit|mushroom|aflatoxin|muscarine|fung/.test(t) ? "mushroom" : "bottle";
+    if (k === "poisoning") return /food|mushroom|botul|salmonel|shellfish/.test(t) ? "stomach" : "bottle";
     if (k === "hospital") return "hospital"; if (k === "school") return "cap"; if (k === "outbreak") return "globe";
     if (k === "doctor") return "steth"; if (k === "scientist") return "micro";
     return "steth";

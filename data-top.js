@@ -81,6 +81,38 @@ window.EDU_TOP = {
 ["blindness",10874,0,"Blinde man zoekt zijn weg in de straten van de Joodse volkswijk, Bestanddeelnr 190-0054.jpg","Blindness",130,"",0,"","vision symptom|type of disease|symptom or sign|visual impairment","" ,"neurology|ophthalmology"],
 ["cough",35805,0,"Toux impromptue.jpg","Cough",127,"",0,"","respiratory signs and symptoms|symptom type|clinical sign","" ,""]
   ],
+  "poison": [
+["pesticide",131656,0,"Lite-Trac Crop Sprayer.jpg","Pesticide",93,"",0,"","agrochemical|biological agent|biocide|mode of toxic action|class of chemical substances by use","" ,"" ,""],
+["methanol",14982,0,"Methanol-3D-balls.png","Methanol",83,"",0,"","alkanol|type of chemical entity","Parthenium hysterophorus|Vaccinium virgatum|Origanum minutiflorum|Caenorhabditis elegans|Passiflora edulis|Thymus zygioides" ,"developmental toxicant|primary metabolite|neurotoxin" ,""],
+["insecticide",181322,0,"FLIT Spray Can 1.jpg","Insecticide",80,"",0,"","phytopharmaceuticals|biocide|zoocide|class of chemical substances by use|pesticide","" ,"" ,""],
+["herbicide",178266,0,"Direktsaat Probleme001.JPG","Herbicide",74,"",0,"","phytopharmaceuticals|pesticide","" ,"" ,""],
+["hydrogen cyanide",26075,0,"Hydrogen-cyanide-3D-balls.png","Hydrogen cyanide",73,"",0,"","nitrile|carbon acid|monoprotic acid|type of chemical entity","Clostridium pasteurianum|Canavalia ensiformis|Euphorbiaceae|Trifolium repens|Canavalia africana|Eucalyptus cladocalyx" ,"poison|primary metabolite" ,""],
+["sarin",187695,0,"Sarin-2D-by-AHRLS-2011.png","Sarin",69,"",0,"","organophosphorus ester|type of chemical entity","" ,"chemical warfare agent|acetylcholinesterase inhibitor|neurotoxin" ,""],
+["botulinum toxin group",208413,0,"Ampoule with Botulinum Neurotoxine (highly toxic for humans), used for \"beauty injections\" into the skin, with centimeter scale to indicate size.jpg","Botulinum toxin",61,"",0,"","Botulinum and Tetanus Toxin Family|group or class of enzymes|bacterial toxin|metalloendopeptidase|metalloproteinase","" ,"acetylcholine release inhibitors|neuromuscular agents|neurotoxin" ,""],
+["potassium cyanide",192470,0,"Potassium-cyanide-phase-I-unit-cell-3D-SF.png","Potassium cyanide",57,"",0,"","type of chemical entity|chemical compound","" ,"enzyme inhibitor|poison" ,""],
+["strychnine",194406,0,"","Strychnine",55,"",0,"","type of chemical entity|strychnidine alkaloid","Strychnos arborea|Strychnos psilosperma|Strychnos boonei|Strychnos ignatia|Strychnos ignatii|Strychnos usambarensis" ,"convulsant|Glycinergic|neurotoxin|poison" ,""],
+["fungicide",193237,0,"","Fungicide",55,"",0,"","phytopharmaceuticals|pesticide","" ,"" ,""],
+["aflatoxins",212936,0,"","Aflatoxin",52,"",0,"","mycotoxins|oxacycle|group of chemical entities|polyketide","" ,"poison" ,""],
+["carbon disulfide",243354,0,"Carbon-disulfide-3D-vdW.png","Carbon disulfide",51,"",0,"","triatomic molecule|type of chemical entity|chemical compound","onion|Allium cepa|Lentinula edodes|Coffea arabica" ,"developmental toxicant|female reproductive toxicant|male reproductive toxicant|biocide|neurotoxin" ,""],
+["Zyklon B",152409,0,"Zyklon B labels.jpg","Zyklon B",50,"",0,"","pesticide|poison","" ,"" ,""],
+["neurotoxin",407752,0,"Cyanobacterial Scum.JPG","Neurotoxin",48,"",0,"","noxa|toxin","" ,"" ,""]
+  ],
+  "poisoning": [
+["botulism",154865,0,"Clostridium botulinum.jpg","Botulism",76,"",0,"","geonosis|infectious disease of the nervous system|acquired neuromuscular junction disease|primary bacterial infectious disease|type of disease|foodborne illness","Clostridium botulinum|botulinum toxin group" ,"diplopia|muscle weakness|dysautonomia|urinary retention|ptosis|mydriasis" ,"heptavalent botulism antitoxin|ipidacrine|clindamycin|metronidazole" ,"infectious diseases"],
+["snakebite",68854,0,"Cleopatra VII, steel engraving of the encaustic painting found at Hadrian's Villa in 1818.jpg","Snakebite",56,"",0,"","type of disease|animal bite|cause of death|rare intoxication|envenomation","animal attack" ,"" ,"" ,"emergency medicine"],
+["drug overdose",3505252,0,"CharcoalPO.jpg","Drug overdose",45,"",0,"","poisoning","" ,"" ,"" ,"emergency medicine"],
+["mushroom poisoning",852186,0,"Amanita phalloides 1.JPG","Mushroom poisoning",40,"",0,"","poisoning|foodborne illness|mycotoxicosis","poisonous mushroom" ,"" ,"" ,"emergency medicine|mycotoxicology"],
+["water intoxication",1144913,0,"Glass-half-full.jpeg","Water intoxication",39,"",0,"","poisoning","" ,"" ,"" ,"endocrinology"],
+["serotonin syndrome",616181,0,"","Serotonin syndrome",39,"",0,"","type of disease|advers effect of psychopharmacological medication|rare disease with malignant hyperthermia","cocaine" ,"" ,"" ,"psychiatry"],
+["ergotism",955948,0,"Barger.TIF","Ergotism",34,"",0,"","foodborne illness|mycotoxicosis","" ,"" ,"" ,"emergency medicine"],
+["cyanide poisoning",883082,0,"Himmler Dead.jpg","Cyanide poisoning",32,"",0,"","poisoning|type of disease|cause of death","cyanide" ,"convulsion" ,"sodium thiosulfate" ,"emergency medicine"],
+["poisoning of Sergei and Yulia Skripal",50415393,0,"Forensic tent at The Maltings, Salisbury (cropped).jpg","Poisoning of Sergei and Yulia Skripal",31,"",0,"","attempted murder|poisoning|international incident","" ,"" ,"" ,""],
+["oxygen toxicity",125223,0,"File-Oxygen toxicity testing.jpeg","Oxygen toxicity",30,"",0,"","poisoning","" ,"" ,"" ,"emergency medicine"],
+["ciguatera",181831,0,"Gambierdiscus toxicus NOAA.png","Ciguatera fish poisoning",28,"",0,"","foodborne illness|seafood poisoning","ciguatoxins" ,"gastroenteritis|cardiovascular disease|neurological disorder" ,"" ,"toxicology"],
+["neuroleptic malignant syndrome",1424956,0,"Haloperidol (Haldol).jpg","Neuroleptic malignant syndrome",27,"",0,"","type of disease|advers effect of psychopharmacological medication|health problem|lethal catatonia|rare disease with malignant hyperthermia|neurological disorder","antipsychotics" ,"" ,"termination|dantrolene|bromocriptine" ,"neurology|emergency medicine"],
+["methanol poisoning",3631225,0,"","Methanol toxicity",23,"",0,"","poisoning|type of disease|hazardous chemical exposure","methanol" ,"amnesia|headache|blindness|irritation|pain|diarrhea" ,"fomepizole|ethanol|L-folinic acid" ,"emergency medicine"],
+["paracetamol toxicity",2572879,0,"","Paracetamol poisoning",22,"",0,"","poisoning by drugs|type of disease|health problem","drug overdose" ,"jaundice|abdominal pain|nausea|blood coagulation disease|hepatic encephalopathy" ,"" ,"toxicology|emergency medicine"]
+  ],
   "anatomy": [
 ["oculus",7364,0,"201405 eye.png","Eye",261,"",0,"","organ type|class of anatomical entity|sensory organ|animal organ|particular anatomical entity|set of heterogeneous clusters","visual system" ,"visual system"],
 ["heart",1072,0,"Heart numlabels.svg","Heart",256,"",0,"","organ type|class of anatomical entity|animal organ","circulatory system" ,"circulatory system"],

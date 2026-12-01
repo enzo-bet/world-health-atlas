@@ -6,13 +6,14 @@
   // kind -> [short name, icon, colour, group]
   const KINDS = {
     infect: ["Infectious diseases", "🦠", "#ff6b6b", "Illness"], cancer: ["Cancers", "🎗️", "#c9a7ff", "Illness"], mental: ["Mental health conditions", "🧠", "#ff9ec4", "Illness"], disease: ["Other diseases and conditions", "🩺", "#ffb36b", "Illness"], symptom: ["Symptoms and signs", "🌡️", "#ffd166", "Illness"],
+    poison: ["Poisons, toxins and venoms", "☠️", "#b6e05e", "Poison"], poisoning: ["Poisonings and food poisoning", "🤢", "#8fd18f", "Poison"],
     anatomy: ["The human body", "🫀", "#ff7a8a", "Body"], drug: ["Medicines and vaccines", "💊", "#5ee0c0", "Care"], procedure: ["Procedures, surgery and tests", "🔬", "#7fc8ff", "Care"], specialty: ["Medical specialties", "🩻", "#9fb7d9", "Care"],
     hospital: ["Hospitals", "🏥", "#5ab4ff", "Places"], school: ["Medical schools", "🎓", "#d9b45a", "Places"], outbreak: ["Epidemics and pandemics", "🌍", "#ff8a5c", "Places"],
     doctor: ["Doctors and nurses", "👩‍⚕️", "#5ee0a0", "People"], scientist: ["Medical scientists", "🧪", "#a477ff", "People"]
   };
-  const GROUPS = ["Illness", "Body", "Care", "Places", "People"];
-  const GICON = { Illness: "🦠", Body: "🫀", Care: "💊", Places: "🏥", People: "👩‍⚕️" };
-  const GNAME = { Illness: "Diseases, conditions and symptoms", Body: "The human body", Care: "Medicines, procedures and specialties", Places: "Hospitals, schools and outbreaks", People: "Doctors, nurses and scientists" };
+  const GROUPS = ["Illness", "Poison", "Body", "Care", "Places", "People"];
+  const GICON = { Illness: "🦠", Poison: "☠️", Body: "🫀", Care: "💊", Places: "🏥", People: "👩‍⚕️" };
+  const GNAME = { Illness: "Diseases, conditions and symptoms", Poison: "Poisons, toxins and poisoning", Body: "The human body", Care: "Medicines, procedures and specialties", Places: "Hospitals, schools and outbreaks", People: "Doctors, nurses and scientists" };
   const NUM = {};
   const numTxt = (k, v) => NUM[k] ? (v < 20 && v % 1 ? (+v).toFixed(1) : Math.round(v).toLocaleString("en")) + NUM[k][1] : "";
   const flag = cc => /^[A-Z]{2}$/.test(cc || "") ? String.fromCodePoint(...[...cc].map(ch => 127397 + ch.charCodeAt(0))) : "";
@@ -40,9 +41,10 @@
     // buildings carry their coordinates ("Point(longitude latitude)") in the extra slot
     const pt = /^Point\(([-\d.]+) ([-\d.]+)\)/.exec(x[6] || "");
     if (pt) { L.push(["https://www.google.com/maps/search/?api=1&query=" + pt[2] + "," + pt[1], "📍 Google Maps"]); L.push(["https://www.openstreetmap.org/?mlat=" + pt[2] + "&mlon=" + pt[1] + "#map=17/" + pt[2] + "/" + pt[1], "🗺️ OpenStreetMap"]); L.push(["map.html?q=" + x[1], "🌍 On our map"]); }
-    if (["infect", "cancer", "mental", "disease", "symptom", "drug", "procedure", "anatomy"].includes(k)) { L.push(["https://medlineplus.gov/search/?query=" + q, "🏛️ MedlinePlus (US National Library of Medicine)"]); L.push(["https://www.nhs.uk/search/results?q=" + q, "🇬🇧 NHS"]); }
+    if (["infect", "cancer", "mental", "disease", "symptom", "drug", "procedure", "anatomy", "poison", "poisoning"].includes(k)) { L.push(["https://medlineplus.gov/search/?query=" + q, "🏛️ MedlinePlus (US National Library of Medicine)"]); L.push(["https://www.nhs.uk/search/results?q=" + q, "🇬🇧 NHS"]); }
     if (["infect", "outbreak"].includes(k)) L.push(["https://www.who.int/search?query=" + q, "🌐 World Health Organization"]);
     if (k === "drug") L.push(["https://www.drugs.com/search.php?searchterm=" + q, "💊 Drugs.com"]);
+    if (k === "poison" || k === "poisoning") { L.push(["https://www.who.int/health-topics/poisoning", "🌐 WHO: poisoning"]); L.push(["https://pubchem.ncbi.nlm.nih.gov/#query=" + q, "🧪 PubChem (toxicity data)"]); }
     if (["scientist", "doctor", "specialty"].includes(k)) L.push(["https://pubmed.ncbi.nlm.nih.gov/?term=" + q, "📄 PubMed"]);    if (/^https?:\/\//.test(x[6] || "")) L.unshift([x[6], "🌐 Official website"]);    return [...new Map(L.map(l => [l[1], l])).values()].map(([u, t]) => `<a href="${u}" target="_blank" rel="noopener">${t}</a>`).join("");
   }
   const T = () => (typeof EDU_TYPES !== "undefined" ? EDU_TYPES : {});
