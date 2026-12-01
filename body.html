@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Body explorer · World Health Atlas</title>
+<meta name="description" content="Explore the human body system by system: the heart, lungs, brain, digestion, kidneys, bones, skin, eyes and teeth, with their parts, conditions, tests and specialists.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<meta name="google-adsense-account" content="ca-pub-4542412548451450">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4542412548451450" crossorigin="anonymous"></script>
+</head>
+<body data-page="body">
+<main class="tool">
+  <section class="hero" style="text-align:center"><p class="kicker">Interactive · Body explorer</p><h1>Explore the body, <span class="grad">system by system</span></h1><p class="lead" style="margin:0 auto">Pick a part of the body to see its organs, the conditions that affect it, how doctors test and treat it, and which specialists look after it.</p></section>
+  <p class="disclaim">⚕️ For learning only, not medical advice. If you are worried about a symptom, see a doctor.</p>
+  <div class="sys" id="sys"></div>
+  <div id="out"></div>
+</main>
+<script src="data-index.js"></script>
+<script src="healthart.js"></script>
+<script src="common.js"></script>
+<script src="lang.js"></script>
+<script>
+(function () {
+  "use strict";
+  const { KINDS, esc } = MA, $ = s => document.querySelector(s);
+  const T0 = typeof EDU_TYPES !== "undefined" ? EDU_TYPES : {};
+  const SYS = [["heart", "Heart and blood"], ["lungs", "Lungs and breathing"], ["brain", "Brain and nerves"], ["stomach", "Stomach and gut"], ["liver", "Liver"], ["kidney", "Kidneys and bladder"], ["bone", "Bones and joints"], ["skin", "Skin"], ["eye", "Eyes"], ["tooth", "Teeth and mouth"]];
+  const KS = ["anatomy", "infect", "cancer", "mental", "disease", "symptom", "procedure", "specialty"].filter(k => T0[k]);
+  const SEC = [["anatomy", "Parts"], ["infect", "Infections"], ["cancer", "Cancers"], ["disease", "Other conditions"], ["mental", "Mental health"], ["symptom", "Symptoms"], ["procedure", "Tests and treatments"], ["specialty", "Specialists"]];
+  let cur = "heart";
+  $("#sys").innerHTML = SYS.map(([k, n]) => `<button type="button" data-k="${k}"${k === cur ? ' class="on"' : ""}><svg viewBox="0 0 220 150">${HealthArt.E[k](0)}</svg>${esc(n)}</button>`).join("");
+  const txt = x => (String(x[0] || "") + " " + String(x[9] || "") + " " + String(x[10] || "") + " " + String(x[11] || "")).toLowerCase();
+  function draw() {
+    const name = SYS.find(s => s[0] === cur)[1];
+    const parts = SEC.map(([k, t]) => [k, t, (window.EDU[k] || []).filter(x => HealthArt.organ(txt(x)) === cur)]).filter(p => p[2].length);
+    $("#out").innerHTML = `<h2 style="margin-top:20px">${esc(name)}</h2>` + (parts.length ? parts.map(([k, t, L]) => `<div class="rowh"><h3>${KINDS[k][1]} ${esc(t)} <small class="muted">${L.length}</small></h3></div><div class="row">${L.slice(0, 14).map((x, i) => MA.card(k, x)).join("")}</div>`).join("") : "<p class='muted'>Loading…</p>");
+  }
+  $("#sys").onclick = e => { const b = e.target.closest("button"); if (!b) return; cur = b.dataset.k; document.querySelectorAll("#sys button").forEach(x => x.classList.toggle("on", x === b)); draw(); };
+  $("#out").innerHTML = "<p class='muted'>Loading the lists…</p>";
+  Promise.all(KS.map(MA.loadKind)).then(draw);
+})();
+</script><script src="chat.js" data-site="World Health Atlas" data-repo="enzo-bet/world-health-atlas" data-repo-id="" data-category="General" data-category-id="" defer></script>
+<script src="atlas-links.js" data-site="health" defer></script>
+</body>
+</html>

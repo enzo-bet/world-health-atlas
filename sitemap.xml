@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://world-health-atlas.vercel.app/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://world-health-atlas.vercel.app/about.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://world-health-atlas.vercel.app/contact.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://world-health-atlas.vercel.app/privacy.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://world-health-atlas.vercel.app/body.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://world-health-atlas.vercel.app/map.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://world-health-atlas.vercel.app/quiz.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://world-health-atlas.vercel.app/learn-online.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://world-health-atlas.vercel.app/browse.html?kind=infect</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://world-health-atlas.vercel.app/browse.html?kind=cancer</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://world-health-atlas.vercel.app/browse.html?kind=mental</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://world-health-atlas.vercel.app/browse.html?kind=disease</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://world-health-atlas.vercel.app/browse.html?kind=symptom</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://world-health-atlas.vercel.app/browse.html?kind=drug</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://world-health-atlas.vercel.app/browse.html?kind=anatomy</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://world-health-atlas.vercel.app/browse.html?kind=specialty</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://world-health-atlas.vercel.app/browse.html?kind=procedure</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://world-health-atlas.vercel.app/browse.html?kind=hospital</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://world-health-atlas.vercel.app/browse.html?kind=school</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://world-health-atlas.vercel.app/browse.html?kind=outbreak</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://world-health-atlas.vercel.app/browse.html?kind=doctor</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://world-health-atlas.vercel.app/browse.html?kind=scientist</loc><lastmod>2026-12-01</lastmod></url>
+</urlset>
