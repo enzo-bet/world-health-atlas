@@ -62,7 +62,7 @@
   const badge = (k, x) => { const m = first(x[12]) || first(x[11]); return ["infect", "cancer", "disease", "mental"].includes(k) && m && m.length < 22 ? `<span class="sbadge" title="${esc(m)}">${esc(m)}</span>` : ""; };
   function card(k, x, rank) {
     const K = KINDS[k], info = T()[k] || {}, person = info.person;
-    const showPic = x[3] && !(k === "element");
+    const showPic = false; // this atlas shows drawings, not photos
     const pic = showPic ? `<img src="${commons(x[3])}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">` : "";
     const meta = [first(x[10]), first(x[9]), first(x[8]), NUM[k] && x[7] ? numTxt(k, x[7]) : ""].filter((v, i, a) => v && a.indexOf(v) === i).slice(0, 2).map(esc).join(" · ");
     return `<article class="card k-${k}${person ? " person" : ""}${isMath(x[6]) ? " hasf" : ""}" data-k="${k}" data-q="${x[1]}" tabindex="0" role="button" aria-label="${esc(nm(x))}: more details">
@@ -89,13 +89,13 @@
     let m = document.getElementById("dmodal");
     if (!m) { document.body.insertAdjacentHTML("beforeend", `<div id="dmodal" class="dmodal" hidden role="dialog" aria-modal="true"><div class="dpanel"><button type="button" class="dclose" aria-label="Close">×</button><div id="dbody"></div></div></div>`); m = document.getElementById("dmodal");
       m.addEventListener("click", e => { if (e.target === m || e.target.closest(".dclose")) close(); }); document.addEventListener("keydown", e => { if (e.key === "Escape" && !m.hidden) close(); }); }
-    const pic = x[3] && k !== "element" ? `<img src="${commons(x[3], 640)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">` : "";
+    const pic = ""; // drawings only
     document.getElementById("dbody").innerHTML = `<div class="dgrid${info.person ? " dperson" : ""}"><div class="dpic">${cover(k, x, 1)}${pic}</div>
       <div><p class="kicker">${K[1]} ${esc(info.n || K[0])}</p><h2>${esc(nm(x))}</h2>
       ${isMath(x[6]) ? `<div class="dformula">${mathHtml(x[6], true)}</div>` : ""}
       <div class="dabout" id="dabout">${x[4] ? `<p class="muted">Loading a short explanation…</p>` : ""}</div>
       ${rows}<div class="links">${links(k, x)}</div>
-      ${x[3] ? `<p class="muted" style="font-size:11.5px;margin-top:10px">Picture: <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(x[3].replace(/^~/, ""))}" target="_blank" rel="noopener">${esc(x[3].replace(/^~/, ""))}</a> (Wikimedia Commons, free licence)</p>` : ""}
+      <p class="muted" style="font-size:11.5px;margin-top:10px">Illustration drawn for World Health Atlas. It shows the kind of thing described, not an exact medical image.</p>
       <p class="muted" style="font-size:11.5px">Facts from <a href="https://www.wikidata.org/wiki/Q${x[1]}" target="_blank" rel="noopener">Wikidata Q${x[1]}</a>${x[4] ? ` and the explanation from <a href="${wikiUrl(x)}" target="_blank" rel="noopener">Wikipedia</a> (CC BY-SA)` : ""}; check the sources for anything important.</p></div></div>`;
     m.hidden = false; document.body.classList.add("modal-open");
     summary(x[4]).then(s => { const d = document.getElementById("dabout"); if (!d || document.querySelector("#dbody h2").textContent !== nm(x)) return;

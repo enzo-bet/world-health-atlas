@@ -56,15 +56,15 @@
   $("#qchips").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; $("#hq").value = b.textContent; $("#hq").focus(); $("#hq").dispatchEvent(new Event("input")); });
   const GCOL = { Illness: "#ff6b6b", Poison: "#b6e05e", Body: "#ff7a8a", Care: "#5ee0c0", Places: "#5ab4ff", People: "#a477ff" };
   $("#subjects").innerHTML = GROUPS.map(g => { const ks = kinds.filter(k => KINDS[k][3] === g); if (!ks.length) return "";
-    const ph = ks.flatMap(k => ((window.EDU_TOP || {})[k] || []).filter(x => x[3] && !/\.svg$/i.test(x[3])).slice(0, 2)).slice(0, 3);
-    return `<div class="subj" style="--c:${GCOL[g]}"><a class="subj-pics" href="#g-${g}" aria-hidden="true" tabindex="-1">${ph.map(x => `<img src="${commons(x[3], 240)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`).join("")}</a><a class="subj-h" href="#g-${g}"><span class="si">${GICON[g]}</span><b>${GNAME[g]}</b><small>${ks.reduce((s, k) => s + cnt(k), 0).toLocaleString("en")} entries</small></a><div class="subj-k">${ks.map(k => `<a href="browse.html?kind=${k}">${KINDS[k][1]} ${esc(KINDS[k][0])}</a>`).join("")}</div></div>`; }).join("");
+    const ph = ks.flatMap(k => ((window.EDU_TOP || {})[k] || []).slice(0, 2).map(x => [k, x])).slice(0, 3);
+    return `<div class="subj" style="--c:${GCOL[g]}"><a class="subj-pics" href="#g-${g}" aria-hidden="true" tabindex="-1">${ph.map(([k, x]) => `<span class="subj-art">${HealthArt.draw(k, x)}</span>`).join("")}</a><a class="subj-h" href="#g-${g}"><span class="si">${GICON[g]}</span><b>${GNAME[g]}</b><small>${ks.reduce((s, k) => s + cnt(k), 0).toLocaleString("en")} entries</small></a><div class="subj-k">${ks.map(k => `<a href="browse.html?kind=${k}">${KINDS[k][1]} ${esc(KINDS[k][0])}</a>`).join("")}</div></div>`; }).join("");
   $("#jump").innerHTML = "<span>Jump to</span>" + GROUPS.filter(g => kinds.some(k => KINDS[k][3] === g)).map(g => `<a href="#g-${g}">${GICON[g]} ${g}</a>`).join("");
   const day = Math.floor(Date.now() / 864e5), T = window.EDU_TOP || {};
   const pickOf = L => L.length ? L[day % L.length] : null;
   const P = [["🫀 Body part of the day", (T.anatomy || []).map(x => ["anatomy", x])], ["💊 Medicine of the day", ["drug", "procedure"].flatMap(k => (T[k] || []).map(x => [k, x]))], ["👩‍⚕️ Pioneer of the day", ["doctor", "scientist"].flatMap(k => (T[k] || []).filter(x => x[3]).map(x => [k, x]))]].map(([t, L]) => [t, pickOf(L)]).filter(p => p[1]);
   $("#today").textContent = new Date().toLocaleDateString("en", { weekday: "long", day: "numeric", month: "long" }) + ": a new set every day.";
   $("#picks").innerHTML = P.map(([t, [k, x]], i) => `<article class="pick" data-k="${k}" data-q="${x[1]}" tabindex="0" role="button" style="--c:${KINDS[k][2]}">
-      <p class="pk">${t}</p><div class="pv">${x[3] ? `<img src="${commons(x[3], 400)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">` : (window.HealthArt && HealthArt.draw(k, x)) || `<div class="pel"><b>${KINDS[k][1]}</b></div>`}</div>
+      <p class="pk">${t}</p><div class="pv">${(window.HealthArt && HealthArt.draw(k, x)) || `<div class="pel"><b>${KINDS[k][1]}</b></div>`}</div>
       <h3>${esc(x[0].charAt(0).toUpperCase() + x[0].slice(1))}</h3><p class="pt" id="pt${i}">${esc([first(x[8]), first(x[9])].filter(Boolean).join(" · ") || KINDS[k][0])}</p></article>`).join("");
   P.forEach(([, [, x]], i) => { if (!x[4]) return; fetch("https://en.wikipedia.org/api/rest_v1/page/summary/" + encodeURIComponent(x[4].replace(/ /g, "_"))).then(r => r.ok ? r.json() : null).catch(() => null)
     .then(s => { if (s && s.extract) { const el = document.getElementById("pt" + i); el.textContent = s.extract.length > 220 ? s.extract.slice(0, 217).replace(/\s+\S*$/, "") + "…" : s.extract; } }); });
