@@ -1,0 +1,75 @@
+Strabismus surgery, also known as extraocular muscle surgery, eye muscle surgery, or eye alignment surgery, is surgery on the extraocular muscles to correct strabismus, a misalignment of the eyes. Strabismus surgery is a same-day procedure that is usually performed under general anesthesia most commonly by a pediatric ophthalmologist. Some general ophthalmologists and neuro-ophthalmologists are also trained to do strabismus surgery. The patient usually spends only a few hours in the hospital with minimal preoperative preparation. After surgery, the patient should expect soreness and redness but is generally free to return home.
+
+
+== History ==
+The earliest successful strabismus surgery intervention is known to have been performed on 26 October 1839 by Johann Friedrich Dieffenbach on a 7-year-old esotropic child; a few earlier attempts had been performed in 1818 by William Gibson of Baltimore, a general surgeon and professor at the University of Maryland. The idea of treating strabismus by cutting some of the extraocular muscle fibers was published in American newspapers by New York oculist John Scudder in 1837.
+
+
+== Indications ==
+Strabismus surgery is one of many options used to treat any misalignment of the eyes, called strabismus. This misalignment or "crossing" of the eyes can be caused by a variety of issues. Surgery is indicated when other, less invasive methods have been unable to treat the misalignment or when the procedure will significantly improve quality of life and/or visual function. The type of surgery for a given patient depends on the type of strabismus they are experiencing. Exodeviations are when the misalignment of the eyes is divergent ("crossing out") and esodeviations are when the misalignment is convergent ("crossing in"). These conditions are further categorized based on when the misalignment is present. If it is latent the condition is called a "-phoria" and if it is present all the time it is a "-tropia".  Esotropias measuring more than 15 prism diopters (PD) and exotropias more than 20 PD that have not responded to refractive correction can be considered candidates for surgery.
+
+
+== Techniques ==
+
+The goal of strabismus surgery is to correct misalignment of the eyes. This is achieved by loosening or tightening the extraocular muscles in order to weaken or strengthen them, respectively. There are two main types of extraocular muscles – rectus muscles and oblique muscles – which have specific procedures to achieve the desired results. The amount of weakening or strengthening required is determined through in-office measurements of the eye misalignment. Measured in PD, the size of the deviation is used along with established formulas and tables to inform the surgeon how the muscle must be manipulated in surgery.
+
+
+=== Rectus muscle procedures ===
+The main procedure used to weaken a rectus muscle is called a recession. This involves detaching the muscle from its original insertion on the eye and moving it towards the back of the eye a specific amount. If after a recession the muscle requires more weakening a marginal myotomy can be performed, where a cut is made part way across the muscle. The procedures used to strengthen rectus muscles include resections and plications. A resection is when a portion of the muscle is cut away and the new shortened muscle is reattached to the same insertion point. A plication on the other hand is when the muscle is folded and secured to the outer white portion of the eye, known as the sclera. Plication has the advantages of being a quicker procedure that involves less trauma than a resection and preserves the anterior ciliary arteries – the latter of which minimizes the risk of blood loss to the front of the eye allowing for operation on multiple muscles at one time. Studies on horizontal rectus muscle surgeries have shown that both procedures have similar success rates and no difference in post-operative exodrift or overcorrection rate was discovered. However, further investigation is required to determine if there is any difference in long term effects from the two procedures.
+Because of the antagonistic pairings of the rectus muscles and the fact that strabismus can be a binocular problem, in certain cases surgeons have the option of operating on either one eye or both eyes. Moreover, the surgeon may vary the number of muscles operated.  For example, a study published in 2018 compared the outcomes of bilateral lateral rectus recession and unilateral recession/resection of the later/medial recti for intermittent exotropia. This study showed that the unilateral procedure had higher success rates and lower recurrence rates for this specific condition. This is not necessarily true for all types of strabismus and further investigation is required to reach a consensus on this particular aspect of the surgery.
+
+
+=== Oblique muscle procedures ===
+There are two oblique muscles attached to the eye – the superior oblique and the inferior oblique – which each have their respective procedures.
+
+
+==== Inferior oblique ====
+The inferior oblique is weakened through a recession and anteriorization where the muscle is detached from the eye and reinserted at a spot anterior to the original insertion. Some surgeons will alternatively perform a myotomy or myectomy, where a muscle is either cut or has a portion of it removed, respectively. The inferior oblique muscle is rarely tightened due to the technical difficulty of the procedure and the possibility of damage to the macula, which is responsible for central vision.
+
+
+==== Superior oblique ====
+The superior oblique is weakened through either a tenotomy or tenectomy, where part of the muscle tendon is either cut across or removed, respectively. The superior oblique is strengthened by folding and securing the tendon to reduce its length, which is called a tuck.
+
+
+=== Adjustable sutures ===
+A technique that is more commonly used for more complicated cases of strabismus is that of adjustable suture surgery. This technique allows for the adjustment of sutures after the initial procedure in order to theoretically achieve a better and more individualized result. This often requires dedicated and specific training in this uncommon procedure that has been reported to be performed in only 7.42% of all strabismus cases. Studies have not shown any significant advantage to performing this type of surgery on most forms of simple strabismus. However, its use in some complex cases such as reoperations, strabismus with large or unstable angle, or strabismus in high myopia has been indicated. The specific circumstances in which this technique is considered to be superior to non-adjustable suture surgery require further investigation.
+
+
+=== Minimally invasive strabismus surgery ===
+
+A relatively new method, primarily devised by Swiss ophthalmologist Daniel Mojon, is minimally invasive strabismus surgery (MISS), which has the potential to reduce the risk of complications and lead to faster visual rehabilitation and wound healing. Done under the operating microscope, the incisions into the conjunctiva are smaller than in conventional strabismus surgery. A study published in 2017 documented fewer conjunctival and eyelid swelling complications in the immediate postoperative period after MISS with long-term results being similar between both groups. MISS can be used to perform all types of strabismus surgery, namely rectus muscle recessions, resections, transpositions, and plications even in the presence of limited motility.
+
+
+== Outcomes ==
+A strabismus surgery is considered a success when the overall deviation has been corrected 60% or more or if the deviation is under 10 PD 6 weeks after the surgery.
+
+
+=== Unsatisfactory alignment ===
+Surgical intervention can result in the eyes being entirely aligned (orthophoria) or nearly so, or it can result in an alignment that is not the desired result. There are many possible types of misalignment that can occur after the surgery including undercorrection, overcorrection, and torsional misalignment. Treating a case of unsatisfactory alignment often involves prisms, botulinum toxin injections, or more surgery. The likelihood that the eyes will stay misaligned over the longer term is higher if the patient is able to achieve some degree of binocular fusion after surgery than if not.
+A study of 2015 reported the reoperation rate in a sample of over 6000 patients being 8.5%.
+
+
+=== Binocular vision outcomes ===
+There is tentative evidence that children with infantile esotropia achieve better binocular vision post-operatively if the surgical treatment is performed early (see: Infantile esotropia).
+A recent study indicates that final stereopsis achieved after strabismus surgery may be affected by the type, duration, and the amount of deviation before surgery, by the presence of amblyopia, and by the post-operative ocular deviation.
+In a recent study among children with concomitant exotropia or concomitant esotropia who received strabismus surgery, virtual-reality based eye training exercises performed post-operatively (starting within the first week after surgery and continuing at home for three months with 15–20 minutes twice daily) led to improved post-operative simultaneous vision and remote stereovision at six months after surgery compared to a control group without such training. No significant difference was found in peripheral stereopsis, macular stereopsis, and stereopsis in macular fovea centralis compared to the control group.
+
+
+=== Psychosocial outcomes ===
+Strabismus has been shown to have a variety of negative psychosocial effects on affected patients. Patients are often more fearful, anxious, have lower self-esteem, and increased interpersonal-sensitivity. These negative impacts often start in childhood and then progress throughout childhood and adolescence if the misalignment is not corrected quickly. There is also data to suggest that society sees this condition as one that negatively affects many qualities important to self-sufficient function such as responsibility, leadership ability, communication, and even intelligence. However, much of this critical mental health burden has been shown to be relieved by corrective surgery. Significant increases in self confidence and self-esteem as well as a reduction in general as well as social anxiety was observed. Overall, strabismus surgery has been shown to successfully improve upon many of the negative impacts strabismus can have on one's mental health.
+
+
+== Complications ==
+Complications that occur rarely or very rarely following surgery include: eye infection, hemorrhage in case of scleral perforation, muscle slip or detachment, or even loss of vision. Eye infection occurs at a rate between 1 in 1100 and 1 in 1900 and can lead to permanent loss of vision if not properly treated. Surgeons take many measures to prevent infection such as careful surgical draping, using povidone iodine as both drops and a solution to soak the sutures in, as well as a post-op course of steroids and antibiotics. There is generally minimal bleeding during strabismus surgery, but medications such as anti-platelet agents and anticoagulants can lead to vision threatening complications retrobulbar hemorrhage.
+
+
+=== Diplopia ===
+Diplopia, or double vision, occurs commonly after strabismus surgery. Although the surgery can be used to treat some types of double vision, it can instead end up making existing symptoms worse or create a new type of double vision. The type of double vision can be horizontal, vertical, torsional, or a combination. Treatment of the double vision depends on both the type of double vision and the ability of two eyes to work together, also called binocular function. Diplopia with normal binocular function is treated with prism glasses, botulinum injections into the muscles, or repeated surgery. If binocular function is not normal, a more individualized approach is necessary to best suit the patient's needs.
+
+
+=== Scarring ===
+Eye muscle surgery gives rise to scarring (fibrosis) as a result of the trauma caused to the ocular tissues. The goal of surgery is to produce a thin line of firm scar tissue where the muscle is reattached to the sclera. However, the process of surgery can also result in the formation of scar tissue on other parts of eye. These adhesions can, in rare cases, affect the motion of the eye and the desired alignment. If scarring is extensive, it may be seen as raised and red tissue on the white of the eye. Fibrosis reducing measures such as cryopreserved amniotic membrane and mitomycin C have been shown to have some utility during surgery.
+
+
+=== Oculocardiac reflex ===
+Very rarely, potentially life-threatening complications may occur during strabismus surgery due to the oculocardiac reflex. This is a physiologic reflex that is described as a reduction in heart rate due to pressure on the globe or traction on the extraocular muscles. It involves activation of the trigeminal nerve leading to activation of the vagus nerve due to the internuclear communication. Although the most common arrhythmia is sinus bradycardia, asystole can be seen in its severe form. The reflex can also have non cardiac effects such as postoperative nausea and vomiting, which is an extremely common consequence of strabismus surgery in children.

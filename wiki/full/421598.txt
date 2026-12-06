@@ -1,0 +1,71 @@
+Acetamiprid is an organic compound with the chemical formula C10H11ClN4. It is an odorless neonicotinoid insecticide produced under the trade names Assail, and Chipco by Aventis CropSciences. It is systemic and intended to kill sucking insects (Thysanoptera, Hemiptera, mainly aphids) on crops such as leafy vegetables, citrus fruits, pome fruits, grapes, cotton, cole crops, and ornamental plants. It is also a key pesticide in commercial cherry farming due to its effectiveness against the larvae of the cherry fruit fly.
+Acetamiprid belongs to the family of chloropyridinyl neonicotinoid insecticides introduced in the early 1990s. It is also used for controlling domestic pests (such as fleas on cats and dogs).
+
+
+== Structure and reactivity ==
+Acetamiprid is an α-chloro-N-heteroaromatic compound. It is a neonicotinoid with a chloropyridinyl group and it is comparable to other neonicotinoids such as imidacloprid, nitenpyram and thiacloprid. These substances all have a 6-chloro-3-pyridine methyl group but differ in the nitroguanidine, nitromethylene, or cyanoamidine substituent on an acyclic or cyclic moiety.
+There are two isomeric forms in acetamiprid with E and Z-configurations of the cyanoimino group. There are also a variety of stable conformers due to the rotation of single bonds in the N-pyridylmethylamino group. The E-conformer is more stable than the Z-conformer and assumed to be the active form. In solution, two different E-conformers exist which slowly change into each other.
+
+
+== Mechanism of action ==
+Acetamiprid is a nicotine-like substance and reacts to the body in a similar way as nicotine.
+
+
+== Metabolism ==
+The metabolism of acetamiprid has been primarily studied in plants and soil. However, a recent study (2005) focussed on the metabolism of acetamiprid in honey bees. The honey bees in this study were fed a sucrose solution that contained acetamiprid. Seven different metabolites were discovered, of which two could not be identified. The five most abundant of these metabolites were found in the abdomen of the bee. Within the first hour of ingestion, acetamiprid concentrations were highest in tissues with a high nicotinic acetylcholine receptor density such as the abdomen, thorax and head.
+Acetamiprid was rapidly distributed throughout the bee's body, but also rapidly metabolised into the seven compounds. The substance is not just broken down in the gut, but in the entire body of the bee. This is mainly done by Type I enzymes such as mixed function oxidases. These enzymes use O2 to catalyze a reaction and convert acetamiprid into more polar metabolites. This makes it easier to excrete the compounds because the compounds become more hydrophilic. Phase I enzymes form the first step in metabolizing the compound. Phase I metabolites can be bioactive.
+Three metabolic pathways exist, based on the kinetics of the metabolites that were found. The first pathway starts with the oxidative cleavage of the nitromethylene bond of acetamiprid. This is followed by another oxidation that forms 6-chloronicotinic acid. 6-Chloronicotinic acid is then transformed in one of the unidentified compounds, with an increased polarity. The second possible pathway is based on N-demethylation reactions, followed by oxidation of the nitromethylene bond of the intermediates. This will also result in 6-chloronicotinic acid.
+The last pathway consists of the oxidative cleavage of the cyanamine group. In this reaction a 1-3 ketone derivative is formed. This compound will undergo N-deacetylation which forms a 1-4 ketone derivative. This compound is transformed by oxidative cleavage into 6-chloropicolyl alcohol. From here, the compound can be metabolized in two different ways: either it is oxidized into 6-chloronicotinic acid or it is converted into a glycoconjugate derivative. The latter is probably in favour of the oxidization.
+
+
+== Efficacy and side effects ==
+
+
+=== Efficacy ===
+Acetamiprid is used to protect a variety of crops, plants and flowers. It can be used combined with another pesticide with a different mode of action. This way the developing of resistance by pest species can be prevented. According to the US EPA acetamiprid could play a role in battling resistance in the species: Bemisia, greenhouse whiteflies and western flower thrips.
+Neonicotinoids act as agonists for nAChR (Nicotinic AcetylCholine Receptor,  receptor polypeptides that respond to the neurotransmitter acetylcholine), and are selectively toxic to insects versus mammals, because of a higher potency on insect than mammalian nAChRs. This increases their suitability as pesticides.
+
+
+=== Adverse effects ===
+Acetamiprid has a high potential for bioaccumulation and is highly toxic to birds and moderately toxic to aquatic organisms. Excessive use of the pesticide could pose a threat to bird populations and other parts of the food chain. On the other hand, the metabolites that are produced after the absorption of acetamiprid in the honey bee are less toxic than those of other neonicotinoides. The half-life time of acetamiprid is also rather short, approximately 25–30 minutes, whereas other neonicotinoides can have a half-life of 4–5 hours. However, some metabolites are still present in the honey bee after 72 hours. This might be a toxicological risk for honey bees, as chronic exposure can increase the toxicity of certain compounds. The EPA considers it "only moderately toxic" to bees; however, some media sources and the recent documentary Vanishing of the Bees have blamed neonicotinoids like acetamiprid for colony collapse disorder.
+According to a report of the EPA from 2002, acetamiprid poses low risks to the environment compared to other insecticides. It degrades rapidly in soil and has therefore a low chance of leaching into groundwater. The degradation products will be able to reach the groundwater but are predicted to not be of toxicological significance.
+
+
+== Toxicity ==
+
+
+=== Insect studies ===
+German scientists showed that spraying acetamiprid on a grassland — at low concentrations similar to those found at the edges of treated fields — led, in just two days, to a 92% collapse in the populations of the three most abundant insect species in these environments. This corresponds to a sensitivity to acetamiprid more than 11,000 times greater than that of the honeybee.
+Extensive studies in the honeybee showed that acetamiprid LD50 is 7.1 μg with a 95% confidence interval of 4.57-11.2 μg per bee. In comparison, the LD50 of imidacloprid is 17.9 ng per bee. The difference in these comparable substances may be explained by a slightly weaker affinity of acetamiprid for nAChr when compared with imidacloprid.
+Neonicotinoids with a nitroguanidine group, such as imidacloprid, are most toxic to honey bees. Acetamiprid has an acyclic group instead of a second heterocyclic ring and is therefore much less toxic to honey bees than nitro-substituted compounds.
+Data on pollinators are incomplete. The acute toxicity of acetamiprid to the honeybee (Apis mellifera) is indeed about a thousand times lower than that of most other neonicotinoids. However, as EFSA (European Food Safety Authority) points out, the studies submitted by the industry to test the product under real-life conditions raised "concerns regarding their robustness and reliability due to serious shortcomings."
+
+
+=== Humans ===
+An EFSA ( European Food Safety Authority) report indicates that exposure to the neonicotinoid is associated with a decrease in testosterone levels — a result observed not only in laboratory mice, but also across all categories of a representative sample of the U.S. population. These findings suggest endocrine-disrupting properties — properties that "should be assessed," writes EFSA, according to the regulatory standards adopted in 2018. This has not been done.
+Chinese research published on May 10 2025 examined 144 adults suffering from neurological disorders and compared their exposure to neonicotinoids with that of 30 healthy individuals. The authors report that exposure to these neurotoxic substances and their metabolites is associated with markers of inflammation, and that the main metabolite of acetamiprid is, among all the compounds analyzed, the most prevalent in the samples. Most notably, they show that the average urinary levels of acetamiprid are six to seven times higher in the affected individuals than in the healthy ones.
+Chinese researchers have shown that, among more than 300 volunteers of all ages recruited for their study, over 85% had detectable traces of the main metabolite of acetamiprid in their cerebrospinal fluid. EFSA also determined that the current maximum residue limits in fruits and vegetables posed a risk to consumers.
+As of now, two human case-studies have been described with acute poisoning by ingestion of an insecticide mixture containing acetamiprid whilst trying to commit suicide. Both patients were transported to an emergency room within two hours, and were instantly experiencing nausea, muscle weakness, convulsions and low body temperature (33.7 °C and 34.3 °C respectively). Symptoms such as muscle weakness seem to be similar to organophosphate insecticide exposure. Hypothermia and convulsions can be directly explained by the active acetamiprid compound which react with acetylcholine- and nicotinic receptors. Although mammalian toxicity is recorded as low, high doses of acetamiprid are recorded to be toxic to humans.
+
+
+=== Mammals ===
+Studies (in Europe, China, and Japan) have established a link between acetamiprid and neurodevelopmental disorders in mammals. In a statement from May 2024, the European Food Safety Authority (EFSA) stated that "there are major uncertainties for the developmental neurotoxicity properties (toxicity affecting brain development) of acetamiprid and, therefore, further data are needed to achieve a more robust mechanistic understanding that would enable a proper hazard and risk assessment."
+In February 2025, Japanese researchers demonstrated that laboratory rodents exposed in utero to low doses of acetamiprid showed alterations in the structure of their cerebellum, and at higher doses, suffered motor disorders. In May 2011, Jiao-jiao Zhang and colleagues concluded that acetamiprid damages the male reproductive function of male Kunming mice by inducing oxidative stress in the testes.
+
+
+== Safety indications ==
+In Europe Acetamiprid is not considered persistent in soil but persistent in water.
+It is considered highly toxic for aquatic organisms.
+
+In the United States, Acetamiprid is classified as unlikely to be a human carcinogen by EPA. Acetamiprid has an uncertain acute and chronic toxicity in mammals. It is classified as toxicity category rating II in acute oral studies with rats, toxicity category III in acute dermal and inhalation studies with rats, and toxicity category IV in primary eye and skin irritation studies with rabbits. It is mobile in soil, but degrades rapidly via aerobic soil metabolism, with studies showing its half-life between <1 and 8.2 days. The U.S. Environmental Protection Agency (EPA) does not consider it to be environmentally persistent.
+
+A recent study has implicated acetamiprid as a cause of erectile dysfunction in human males and may be implicated in the problem of declining human fertility, and called into question its safety, particularly where its use may be subject to abuse.
+To ensure that application rates do not exceed limits which may be toxic to non-target vertebrates, the US proposes a maximum application rate of 0.1 to 0.6 pounds per acre (0.11 to 0.67 kg/ha) of active ingredient per season of agricultural land, differentiating between different crop types. In China, the maximum dose is lower than in the US. The recommended dose that is used in agriculture ranges from 0.055 to 0.17 pounds of active ingredient per acre.
+
+
+=== Politics and Policy ===
+In France, acetamiprid has been subject to stricter national regulation than at the European Union level, as the country banned most neonicotinoid insecticides, including acetamiprid, in 2018 as part of a policy aimed at protecting pollinators (Reddy, 2022). In June 2022, the French Parliament passed the Duplomb Law, which temporarily reauthorized limited and closely monitored use of acetamiprid for specific crops where no effective alternatives were available (Reddy, 2022). France's highest administrative court later overturned the Duplomb Law, which reinstated the original 2018 ban on acetamiprid rather than reversing the ban itself (Reddy, 2022).Writing in Fair Observer, agricultural scientist A. Amarender Reddy argues that overturning the Duplomb Law represents a setback for French agriculture rather than a gain for pollinator protection and supports the regulated use of acetamiprid under scientific risk assessments rather than a complete prohibition (Reddy, 2022).
+
+
+== Synthesis ==
+The synthesis begins with the reaction of orthoacetic acid trimethyl ester with cyanamide to form the intermediate methyl-N-cyanoacetimidate. Subsequent reaction with 3-aminomethyl-6-chloropyridine, followed by methylation with dimethyl sulfate, yields the target compound. Alternatively, acetamiprid can be obtained directly by reacting methyl-N-cyanoacetimidate with 6-chloro-3-(methylamino)methylpyridine.

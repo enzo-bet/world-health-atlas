@@ -1,0 +1,107 @@
+Heterochromia is a variation in an animal's coloration, most often a difference in the colors of the left and the right eyes' irises, but also a variation in the color of hair or skin. Heterochromia is determined by the production, delivery, and concentration of melanin (a pigment). It may be inherited or caused by genetic mosaicism, chimerism, disease, or injury. It occurs in humans and certain breeds of domesticated animals.
+
+
+== Types ==
+Heterochromia of the eye is called heterochromia iridum (heterochromia between the two eyes) or heterochromia iridis (heterochromia within one eye). It can be complete, sectoral, or central. In complete heterochromia, one iris is a different color from the other. In sectoral heterochromia, part of one iris is a different color from its remainder. In central heterochromia, there is a ring around the pupil or possibly spikes of different colors radiating from the pupil.
+
+
+== Causes ==
+Though multiple causes have been posited, the scientific consensus is that a lack of genetic diversity is the most common reason behind heterochromia, at least in domestic animals. This is due to a mutation of the genes that determine melanin distribution at the 8-HTP pathway, which usually only become corrupted due to chromosomal homogeneity. Though common in some breeds of cats, dogs, cattle and horses due to inbreeding, heterochromia is uncommon in humans, affecting fewer than 200,000 people in the United States, and is not associated with lack of genetic diversity.
+The affected eye may be hyperpigmented (hyperchromic) or hypopigmented (hypochromic). In humans, an increase of melanin production in the eyes indicates hyperplasia of the iris tissues, whereas a lack of melanin indicates hypoplasia.
+
+
+== Etymology ==
+The term is derived from Ancient Greek: ἕτερος, héteros "different" and χρῶμα, khrôma "color".
+
+
+== Background ==
+
+Eye color, specifically the color of the irises, is determined primarily by the concentration and distribution of melanin. Although the processes determining eye color are not fully understood, it is known that inherited eye color is determined by multiple genes. Environmental or acquired factors can alter these inherited traits.
+The color of the mammalian, including human, iris is very variable. However, there are only two pigments present, eumelanin and pheomelanin. The overall concentration of these pigments, the ratio between them, variation in the distribution of pigment in the layers of the stroma of the iris and the effects of light scattering all play a part in determining eye color.
+
+
+== Classification ==
+
+Heterochromia is classified primarily by onset: as either genetic or acquired. Although a distinction is frequently made between heterochromia that affects an eye completely or only partially (sectoral heterochromia), it is often classified as either genetic (due to mosaicism or congenital) or acquired, with mention as to whether the affected iris or portion of the iris is darker or lighter. Most cases of heterochromia are hereditary, or caused by genetic factors such as chimerism, and are entirely benign and unconnected to any pathology, but some are associated with certain diseases and syndromes. Sometimes one eye may change color following disease or injury.
+
+
+=== Genetic ===
+
+
+==== Abnormal iris darker ====
+Lisch nodules – iris hamartomas seen in neurofibromatosis.
+Ocular melanosis – a condition characterized by increased pigmentation of the uveal tract, episclera, and anterior chamber angle.
+Oculodermal melanocytosis (nevus of Ota)
+Pigment dispersion syndrome – a condition characterized by loss of pigmentation from the posterior iris surface which is disseminated intraocularly and deposited on various intraocular structures, including the anterior surface of the iris.
+Sturge–Weber syndrome – a syndrome characterized by a port-wine stain nevus in the distribution of the trigeminal nerve, ipsilateral leptomeningeal angiomas with intracranial calcification and neurologic signs, and angioma of the choroid, often with secondary glaucoma.
+
+
+==== Abnormal iris lighter ====
+
+Simple heterochromia – a rare condition characterized by the absence of other ocular or systemic problems. The lighter eye is typically regarded as the affected eye as it usually shows iris hypoplasia. It may affect an iris completely or only partially.
+Congenital Horner's syndrome – sometimes inherited, although usually acquired.
+Waardenburg syndrome – a syndrome in which heterochromia is expressed as a bilateral iris hypochromia in some cases. A Japanese review of 11 children with albinism found that the condition was present. All had sectoral/partial heterochromia.
+Piebaldism – similar to Waardenburg's syndrome, a rare disorder of melanocyte development characterized by a white forelock and multiple symmetrical hypopigmented or depigmented macules.
+Hirschsprung's disease – a bowel disorder associated with heterochromia in the form of a sector hypochromia. The affected sectors have been shown to have reduced numbers of melanocytes and decreased stromal pigmentation.
+Incontinentia pigmenti
+Parry–Romberg syndrome
+
+
+=== Acquired ===
+
+Acquired heterochromia is usually due to injury, inflammation, the use of certain eyedrops that damage the iris, or tumors, both benign and malignant.
+
+
+==== Abnormal iris darker ====
+Deposition of material
+Siderosis – iron deposition within ocular tissues due to a penetrating injury and a retained iron-containing, intraocular foreign body.
+Hemosiderosis – long standing hyphema (blood in the anterior chamber) following blunt trauma to the eye may lead to iron deposition from blood products.
+Certain eyedrops – prostaglandin analogues (latanoprost, isopropyl unoprostone, travoprost, and bimatoprost) are used topically to lower intraocular pressure in glaucoma patients. A concentric heterochromia has developed in some patients applying these drugs. A stimulation of melanin synthesis within iris melanocytes has been postulated.
+Neoplasm – Nevi and melanomatous tumors.
+Iridocorneal endothelium syndrome
+Iris ectropion syndrome
+
+
+==== Abnormal iris lighter ====
+Fuchs heterochromic iridocyclitis – a condition characterized by a low grade, asymptomatic uveitis in which the iris in the affected eye becomes hypochromic and has a washed-out, somewhat moth eaten appearance. The heterochromia can be very subtle, especially in patients with lighter colored irides. It is often most easily seen in daylight. The prevalence of heterochromia associated with Fuchs has been estimated in various studies with results suggesting that there is more difficulty recognizing iris color changes in dark-eyed individuals.
+Acquired Horner's syndrome – usually acquired, as in neuroblastoma, although sometimes inherited.
+Neoplasm – Melanomas can also be very lightly pigmented, and a lighter colored iris may be a rare manifestation of metastatic disease to the eye.
+Parry–Romberg syndrome – due to tissue loss.
+Heterochromia has also been observed in those with Duane syndrome.
+
+Chronic iritis
+Juvenile xanthogranuloma
+Leukemia and lymphoma
+
+
+=== Partial heterochromia – different colors in the same iris ===
+Partial heterochromia is most often a benign trait of genetic origins, but, like complete heterochromia, can be acquired or be related to clinical syndromes.
+
+
+==== Sectoral ====
+In sectoral heterochromia, areas of the same iris contain two different colors, the contrasting colors being demarcated in a radial, or sectoral, manner. Sectoral heterochromia may affect one or both eyes.
+It is unknown how rare sectoral heterochromia is in humans, but it is considered to be less common than complete heterochromia.
+
+
+==== Central ====
+
+Central heterochromia is also an eye condition where there are two colors in the same iris; but the arrangement is concentric, rather than sectoral. The central (pupillary) zone of the iris is a different color than the mid-peripheral (ciliary) zone. Central heterochromia is more noticeable in irises containing low amounts of melanin.
+
+
+=== Hair heterochromia ===
+Hair heterochromia is the presence of multiple hair colors in the same person. It is considered a disorder of pigmentation when the distribution of hair color is asymmetric. A symmetric pattern of heterochromatic hair is a normal physiologic variation.
+
+
+== In history and culture ==
+Heterochromia of the eye was first described as a human condition by Aristotle, who termed it heteroglaucos.
+Notable historical figures thought to have heterochromia include the Byzantine emperor Anastasius I, dubbed dikoros (Greek for 'having two pupils'). "His right eye was light blue, while the left was black, nevertheless his eyes were most attractive", is the description of the historian John Malalas. A more recent example is the German poet, playwright, novelist, scientist, statesman, theatre director, and critic, Johann Wolfgang von Goethe.
+The Alexander Romance, a fantastical literary treatment of the life of Alexander the Great written some time before 338 AD, describes him as having one eye light and one eye dark. It is used, along with other descriptive elements, such as Alexander having sharp, pointed teeth, to emphasise his otherworldly and heroic qualities. No ancient historical source supports this description.
+In the Ars Amatoria, the Roman poet Ovid describes the witch Dipsas as having "double pupils". Kirby Flower Smith suggested that this could be understood as heterochromia, though other scholars have disagreed. The Roman jurist and writer Cicero also mentions the same feature of 'double pupils' as being found in some Italic women. Pliny the Elder related this feature to the concept of "the evil eye".
+The twelfth-century scholar Eustathius, in his commentary on the Iliad, reports a tradition in which the Thracian Thamyris (son of the nymph Argiope), who was famed for his musical abilities, had one eye that was grey, whilst the other was black. W. B. McDaniel suggests that this should be interpreted as heterochromia.
+In the United States, July 12 is observed by some as National Different Colored Eyes Day.
+
+
+== In other animals ==
+
+Although infrequently seen in humans, complete heterochromia is more frequently observed in species of domesticated mammals. The blue eye occurs within a white spot, where melanin is absent from the skin and hair (see Leucism). These species include the cat, particularly breeds such as Turkish Van, Khao Manee and (rarely) Japanese Bobtail. These so-called odd-eyed cats are white, or mostly white, with one normal eye (copper, orange, yellow, green), and one blue eye. Among dogs, complete heterochromia is seen often in the Siberian Husky and few other breeds, usually Australian Shepherd and Catahoula Leopard Dog and rarely in Shih Tzu. Horses with complete heterochromia have one brown and one white, gray, or blue eye—complete heterochromia is more common in horses with pinto coloring. Complete heterochromia occurs also in cattle and even water buffalo. It can also be seen in ferrets with Waardenburg syndrome, although it can be very hard to tell at times as the eye color is often a midnight blue.
+Sectoral heterochromia, usually sectoral hypochromia, is often seen in dogs, specifically in breeds with merle coats. These breeds include the Australian Shepherd, Border Collie, Collie, Shetland Sheepdog, Welsh Corgi, Pyrenean Shepherd, Mudi, Beauceron, Catahoula Cur, Dunker, Great Dane, Dachshund and Chihuahua. It also occurs in certain breeds that do not carry the merle trait, such as the Siberian Husky, Dalmatian, and rarely, Shih Tzu. There are examples of cat breeds that have the condition such as Van cat.

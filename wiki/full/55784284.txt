@@ -1,0 +1,147 @@
+Combined malonic and methylmalonic aciduria (CMAMMA), also called combined malonic and methylmalonic acidemia, is a metabolic disorder caused by variants in the ACSF3 gene. In mitochondria, the enzyme acyl-CoA synthetase family member 3 (ACSF3) converts malonic acid and methylmalonic acid into their coenzyme A forms. Its dysfunction therefore leads to elevated levels of both acids, with methylmalonic acid exceeding malonic acid. Symptoms and their severity vary widely, and some people show none. When symptoms begin in childhood, they include failure to thrive, developmental delay, and sometimes metabolic disturbances such as ketoacidosis or hypoglycemia, whereas those beginning in adulthood are mainly neurological, such as seizures, memory problems, and psychiatric symptoms. Diagnosis combines the measurement of malonic and methylmalonic acid with genetic testing of the ACSF3 gene. No treatment has been conclusively shown to be effective, and the disorder does not respond to vitamin B12, unlike some other methylmalonic acidemias. CMAMMA is thought to be under-recognized, and researchers have suggested that it is one of the most common methylmalonic acidemias and possibly one of the most common inborn errors of metabolism.
+
+
+== Symptoms and signs ==
+The clinical phenotypes of CMAMMA are highly heterogeneous and range from absent through mild to severe symptoms. In the literature, the following symptoms have been reported:
+
+catatonia
+congenital anomalies
+cognitive decline
+coma
+developmental delay
+diarrhea
+dystonia
+elevated transaminases
+encephalopathy, infection induced 
+extrapyramidal tract involvement
+failure to thrive
+hypoglycemia
+hypotonia, axial
+infections, recurrent
+ketoacidosis
+language delay
+loss of speech
+memory problems
+metabolic acidosis
+microcephaly
+mutism
+neurodegeneration of the brain and spinal cord
+oculogyric crises
+opisthotonus
+pyramidal tract involvement
+psychiatric disease
+seizures
+skin manifestations
+speech delay
+T2 hyperintensities
+T2 signal – diffusely increased in the white matter
+T2 signal – increased in the cervical spinal cord (C2–C7)
+T2 signal – increased in the genu of the corpus callosum
+vomiting
+When symptoms begin in childhood, they usually suggest a metabolic disorder, whereas symptoms beginning in adulthood are mainly neurological. In a 2025 case series, a second genetic disorder was found in the symptomatic patients, which may contribute to the variability of symptoms.
+
+
+== Cause ==
+CMAMMA is an inborn, autosomal-recessive metabolic disorder caused by homozygous or compound heterozygous variants in the ACSF3 gene, resulting in a dysfunctional mitochondrial enzyme, acyl-CoA synthetase family member 3 (ACSF3). The ACSF3 gene is located on chromosome 16 at locus q24.3 and consists of 14 exons. Alternative splicing produces four mRNAs that encode two protein isoforms: isoform 1 (576 amino acids) and isoform 2 (311 amino acids), which is translated from a start codon further downstream.
+Based on minor allele frequency, CMAMMA is predicted to occur in about 1 in 30,000 individuals.
+
+
+== Pathophysiology ==
+
+The ACSF3 gene encodes an acyl-CoA synthetase that is located in the mitochondrial matrix and is highly specific for malonic acid and methylmalonic acid. ACSF3 activates these substrates in a reaction requiring ATP and magnesium (Mg2+) by linking them to coenzyme A (CoA), forming the thioesters malonyl-CoA and methylmalonyl-CoA. The two reactions are:
+
+as malonyl-CoA synthetase:
+
+as methylmalonyl-CoA synthetase:
+In vitro, methylmalonic acid is activated at about 70% of the rate of malonic acid. 
+
+
+=== Primary effects ===
+The primary effects of CMAMMA arise directly from the impairment of the two ACSF3-catalyzed reactions: the substrates malonic acid and methylmalonic acid accumulate, while the enzyme's contribution to the mitochondrial pools of their products, malonyl-CoA and methylmalonyl-CoA, decreases. 
+
+
+==== Malonyl-CoA synthetase activity ====
+The mitochondrial detoxification of malonic acid is thought to be a main function of ACSF3. The resulting malonyl-CoA is required for mitochondrial lysine malonylation, whereas its necessity for mitochondrial fatty acid synthesis (mtFAS) is debated.
+The exact mitochondrial origin of malonic acid is unknown, but its transport properties are partly understood: it crosses plasma membranes only to a limited extent, with uptake increasing under acidic conditions, and within cells it enters mitochondria via the dicarboxylate carrier SLC25A10 that also transports succinate, malate, and oxaloacetate. A major proposed source is the non-enzymatic hydrolysis of cytosolic malonyl-CoA generated during de novo fatty acid synthesis, whose levels correlate with lipogenic activity. Consistent with this, loss of biotin-dependent carboxylation in mouse liver suppressed the formation of malonic acid. Enzymatic hydrolysis by acyl-CoA thioesterases may also contribute, alongside other potential routes such as slow carboxylation of acetyl-CoA by propionyl-CoA carboxylase, decarboxylation of oxaloacetate, oxidation of malondialdehyde, and conversion of β-alanine via malonate semialdehyde. Beyond endogenous formation, exogenous sources may also contribute from the diet, with free malonic acid occurring in plants such as legumes.
+Malonic acid is a classic competitive inhibitor of succinate dehydrogenase, which is part of both the citric acid cycle and the mitochondrial electron transport chain (complex II). By blocking succinate oxidation, it reduces mitochondrial respiration and can be cytotoxic, for example to striatal neurons. Highly oxidative tissues such as the brain and skeletal muscle are therefore thought to be particularly sensitive to impaired clearance of malonic acid by ACSF3. In this clearance pathway, ACSF3 first activates malonic acid to malonyl-CoA, which malonyl-CoA decarboxylase (MCD) then converts into acetyl-CoA for entry into the citric acid cycle. This is supported by the clinical similarities between CMAMMA and malonic aciduria, which is caused by MCD deficiency.
+Malonyl-CoA is an intermediate that cannot cross membranes and therefore requires local synthesis within mitochondria. Although the exact origin of mitochondrial malonyl-CoA remains debated, the pool is thought to be provided by acetyl-CoA carboxylase 1 (mtACC1) from acetyl-CoA and by ACSF3 from malonic acid. Partial compensation of ACSF3 dysfunction by mtACC1 could explain the broad clinical heterogeneity of CMAMMA. Mitochondrial malonyl-CoA is required for malonylation and mtFAS, and contributes carbon to cellular lipids.
+Malonylation is a dynamically regulated post-translational modification in which malonyl groups are added to lysine residues of proteins, reversing their positive charge into a negative one and increasing their steric bulk. This can influence protein conformation, enzyme activity, and protein–protein interactions and has been linked to the regulation of energy metabolism, in particular glycolysis and β-oxidation. In the mouse liver, ACSF3 expression follows the feeding cycle and controls the extent of mitochondrial malonylation by contributing to the availability of malonyl-CoA, which serves as the donor of malonyl groups.
+
+In human ACSF3 knockout cells and in mouse livers with Acsf3 knockdown, mitochondrial malonylation was reduced, confirming that ACSF3-derived malonyl-CoA is required for this modification. In the mouse livers, the diurnal rhythm of malonylation was also largely lost. Alongside malonic acid accumulation, reduced malonylation likely contributes to the widespread mitochondrial dysfunction in ACSF3 knockout cells and possibly to the symptoms of CMAMMA.
+mtFAS has been described as a nutrient-responsive signaling pathway linked to acetyl-CoA utilization, respiratory chain function, iron–sulfur cluster biogenesis, mitochondrial translation, and the regulation of bioactive lipid levels. In this pathway, malonyl-CoA is converted into the chain extender unit malonyl-mtACP (C3), which elongates the fatty acid chain bound to the mitochondrial acyl carrier protein (mtACP) by two carbons per round in a condensation reaction releasing CO2. mtFAS generates acyl-mtACP species of different chain lengths, which fulfill distinct functions: longer-chain acyl-mtACP species (C10–16) allosterically activate the network of LYRM proteins. In humans, this network comprises at least 12 proteins and regulates mitochondrial translation, iron–sulfur cluster biogenesis, and the assembly of electron transport chain complexes. These iron–sulfur clusters, together with the further mtFAS product octanoyl-mtACP (C8), are also required for protein lipoylation. The attached lipoic acid serves as a cofactor for the pyruvate dehydrogenase complex (PDC) and the 2-oxoglutarate dehydrogenase complex (OGDC) in energy metabolism, and for the branched-chain 2-oxoacid dehydrogenase complex, the 2-oxoadipate dehydrogenase complex, and the glycine cleavage system in amino acid catabolism.
+It is unclear whether ACSF3-derived malonyl-CoA is required for lipoylation, as in-vitro studies have produced conflicting results. Fibroblasts from CMAMMA patients showed lower concentrations of octanoyl-carnitine, suggesting reduced octanoyl-mtACP synthesis by mtFAS. Consistent with this, lipoylation was decreased in OGDC in all cases and in PDC in some, but other lipoylated complexes were not examined. The conflicting results may arise because lipoylation is impaired only below a threshold of residual ACSF3 activity, as seen in knockdown experiments, which could also account for the clinical heterogeneity of CMAMMA. However, lipoylation was preserved in human cell lines and mice completely lacking ACSF3, and in mouse liver even without acetyl-CoA carboxylase activity, suggesting highly redundant sources of mitochondrial malonyl-CoA.
+ACSF3-derived malonyl-CoA also contributes to cellular lipid synthesis, as indicated by the reduced incorporation of carbon from labeled malonic acid into total lipids in human ACSF3 knockout cells.
+
+
+==== Methylmalonyl-CoA synthetase activity ====
+The mitochondrial detoxification of methylmalonic acid is likewise regarded as a main function of ACSF3. The resulting methylmalonyl-CoA serves as a precursor of succinyl-CoA and as the donor for lysine methylmalonylation.
+
+ 
+Methylmalonic acid is a by-product of mitochondrial propionate metabolism, in which the essential amino acids valine, isoleucine, methionine, and threonine, as well as odd-chained fatty acids, the cholesterol side chain and propionic acid from bacterial fermentation in the gut and from food, are converted into propionyl-CoA. Propionyl-CoA carboxylase converts propionyl-CoA into D-methylmalonyl-CoA, which can be hydrolyzed to methylmalonic acid by D-methylmalonyl-CoA hydrolase. Methylmalonyl-CoA can also be hydrolyzed to methylmalonic acid by the broadly specific mitochondrial acyl-CoA thioesterase 9. In Acsf3 knockout mice, methylmalonic acid derived mainly from threonine.
+Clearance of methylmalonic acid by ACSF3 is thought to be particularly relevant on a protein-rich diet. In this clearance pathway, ACSF3 first activates methylmalonic acid to methylmalonyl-CoA, which the adenosylcobalamin-dependent methylmalonyl-CoA mutase then converts into the citric acid cycle intermediate succinyl-CoA.
+Like malonyl-CoA, methylmalonyl-CoA cannot cross biological membranes by passive diffusion. The mitochondrial methylmalonyl-CoA pool is provided mostly by propionyl-CoA carboxylase from propionyl-CoA and only in part by ACSF3 from methylmalonic acid. Methylmalonyl-CoA serves as the donor for methylmalonylation. Its further conversion into succinyl-CoA supports the anaplerotic replenishment of citric acid cycle intermediates. The importance of this anaplerosis varies by tissue and metabolite levels and is particularly pronounced in the brain, where maintaining the 2-oxoglutarate pool supports the production of GABA and glutamine. Mitochondrial succinyl-CoA is also essential for substrate-level phosphorylation in the citric acid cycle, heme biosynthesis, ketone body utilization, and lysine succinylation.
+In CMAMMA, mitochondrial methylmalonyl-CoA does not accumulate, unlike in isolated methylmalonic acidemias, where it drives a methylmalonylation that inhibits enzymes of the urea cycle and the glycine cleavage system. This may explain the absence of acute metabolic decompensation episodes. Consistently, Acsf3 knockout mice show even less methylmalonylation than healthy controls.
+
+
+=== Secondary effects ===
+Beyond the primary effects, fibroblasts from CMAMMA patients show reduced metabolic flexibility, which is the ability to upregulate alternative pathways for energy production. This is reflected in reduced glycolytic flux and spare respiratory capacity (SRC)—the difference between maximal and basal mitochondrial respiration—and in an increased reliance on β-oxidation for energy production. It is accompanied by reduced concentrations of anaplerotic amino acids such as aspartate, glutamine, isoleucine, threonine and leucine, which also contribute to sustaining basal respiration.
+In addition, CMAMMA fibroblasts show altered mitochondrial dynamics—the balance between fusion and fission—suggesting a secondary mechanism to cope with the metabolic dysregulation. This is reflected in reduced levels of the fusion mediators mitofusin-1 (MFN1) and mitofusin-2 (MFN2) and abnormal phosphorylation of the fission mediator dynamin-related protein 1 (DRP1), resulting in mitochondria that are smaller, more numerous, and fragmented rather than elongated. Mitochondrial fragmentation increases fatty acid oxidation by reducing the sensitivity of carnitine palmitoyltransferase 1 (CPT1) to malonyl-CoA, thereby influencing cellular substrate preference and capacity, but fragmentation also enables the segregation of dysfunctional mitochondria for removal by mitophagy. As in other diseases with disturbed mitochondrial dynamics, CMAMMA is also associated with alterations of the endosomal–lysosomal system, reflected by an overrepresentation of proteins in the endosomal (15-fold) and lysosomal lumen (10-fold).
+CMAMMA fibroblasts are also associated with disturbances of lipid homeostasis, affecting membrane composition and in particular lipid-mediated signaling. Ceramides are reduced, while sphingomyelin—a plasma membrane component that contributes to the efficiency of signal transduction—is proportionally increased, indicating reduced sphingomyelinase activity. Cardiolipins, which occur in the inner mitochondrial membrane, where they regulate mitochondrial dynamics and apoptosis and stabilize respiratory chain complexes and supercomplexes, show an altered profile with more unsaturated and unusually long-chain species, which is consistent with the reduced spare respiratory capacity. Their increase may reflect the compensatory upregulation of complex IV. Beyond these bioactive lipids, structural membrane lipids are also altered, with phosphatidylglycerins decreased as precursors of cardiolipin synthesis, phosphatidylcholines reduced as major components of cellular membranes, and triacylglycerides, the main storage lipids, are increased about two-fold with altered chain length and odd-chain species arising from propionyl-CoA, accompanied by increased expression of CD36.
+
+
+=== Tertiary effects ===
+Neurological symptoms, including seizures, psychiatric problems, memory impairment, and progressive cognitive decline, have been described especially in older patients with CMAMMA. These tertiary effects suggest a link between disturbed energy metabolism and neurodegeneration. Although neural cells have a high energy demand, they cannot meet it efficiently through fatty acids. In neural tissue, fatty acids are broken down for energy almost exclusively by glial cells, and neurons and astrocytes cooperate closely in their metabolism. In CMAMMA, a fibroblast study demonstrated a compensatory shift toward mitochondrial β-oxidation, a process associated with higher oxygen consumption, hypoxia, and oxidative stress. It is therefore hypothesized that chronic reliance on β-oxidation in neural tissue, together with dysregulated mitochondrial dynamics and impaired lysosomal clearance of misfolded proteins or toxic products, may drive the gradual progression toward neurodegeneration observed in these patients.
+
+
+== Diagnosis ==
+CMAMMA is thought to be under-recognized, as routine newborn screening programs do not detect it and its wide range of symptoms and variable age of onset make it difficult to suspect. In several case reports, severe or recurrent infections led to further testing that revealed CMAMMA. The diagnosis combines biochemical findings with the detection of pathogenic variants in both copies of the ACSF3 gene.
+
+
+=== Newborn screening ===
+In newborn screening, possible methylmalonic acidemias are first flagged in dried blood spots by elevated propionylcarnitine (C3) and abnormal ratios such as C3 to acetylcarnitine (C3/C2) or C3 to methionine (C3/Met). Methylmalonic acid itself is measured only when these markers are abnormal, so CMAMMA, in which propionylcarnitine remains normal, goes undetected.
+
+
+=== Routine and biochemical labs ===
+Biochemically, CMAMMA is characterized by elevated malonic and methylmalonic acid, with methylmalonic acid predominating. Malonic acid is routinely measured in urine, where the far more abundant methylmalonic acid masks it, so that it is not always detected. In such cases, the differential diagnosis starts from the elevated methylmalonic acid and mainly includes vitamin B12 deficiency, impaired kidney function, and other methylmalonic acidemias. In vitamin B12 deficiency and in methylmalonic acidemias combined with homocystinuria, homocysteine is usually also elevated. Isolated methylmalonic acidemias generally show an abnormal acylcarnitine profile, including elevated propionylcarnitine (C3), as well as other markers of propionyl-CoA accumulation such as 3-hydroxypropionic acid, methylcitric acid, and tiglylglycine. In CMAMMA, by contrast, methylmalonic acid levels are considerably lower than in the isolated types mut0, mut–, cblA, cblB, and cblDv2. Homocysteine, vitamin B12, kidney function, the acylcarnitine profile, markers of propionyl-CoA accumulation, and ammonia also remain normal unless another disorder is present. 
+
+If malonic acid is measured alongside methylmalonic acid in blood plasma, their ratio clearly distinguishes CMAMMA from other methylmalonic acidemias, which is not possible in urine. Both acids are also elevated in malonic aciduria, in which malonic acid predominates, and in some patients with autosomal recessive intellectual developmental disorder 69.
+
+
+=== Molecular genetic testing ===
+The ACSF3 gene can be sequenced on its own when biochemical findings point to CMAMMA, or as part of multigene panels when methylmalonic acid is elevated for unclear reasons. Broader genetic testing such as exome sequencing can detect CMAMMA in people tested for other reasons. A 2025 case series recommends such testing also for patients with biochemically suspected CMAMMA and atypical features to detect additional genetic causes.
+Expanded carrier screening as part of preconception or prenatal care can identify carriers of ACSF3 variants, and when both partners are carriers, they are at risk of having a child with CMAMMA.
+
+
+== Treatment ==
+No treatment has been conclusively shown to be effective in managing CMAMMA, and the timing of treatment in asymptomatic individuals is debated. The following treatment options are under discussion:
+
+
+=== Diet ===
+Dietary interventions have shown conflicting effects on malonic and methylmalonic acid levels. Before ACSF3 was identified, a 1998 case report found the lowest excretion of both acids on a high-carbohydrate, low-protein diet. However, protein restriction did not lower methylmalonic acid in two later patients with ACSF3 variants. In the Quebec cohort, most patients initially on mild protein restriction later relaxed or stopped it. A 2025 case series reported clinical improvement on protein restriction in three symptomatic patients, each also with a second genetic disorder.
+
+
+=== Vitamin B12 ===
+Since some methylmalonic acidemias respond to vitamin B12, injections of hydroxocobalamin have also been tried in CMAMMA, but without any clinical or biochemical effect.
+
+
+=== L-Carnitine ===
+L-carnitine accepts acyl groups from acyl-CoA, releasing CoA and forming acylcarnitines that can cross membranes. In this way, long-chain fatty acids are carried into the mitochondria for β-oxidation, and excess acyl groups out of the cell for excretion. In isolated methylmalonic acidemias, carnitine supplementation is thought to benefit patients mainly by freeing CoA from accumulating acyl-CoAs. In CMAMMA, however, malonyl-CoA and methylmalonyl-CoA do not accumulate, and patients have a normal acylcarnitine profile and free carnitine level in the blood. 
+
+
+=== mRNA therapy ===
+Preclinical proof of concept studies in animal models have shown that mRNA therapy is also suitable for use in rare metabolic diseases. In this context, Moderna's therapy candidate mRNA-3705 for mut-type methylmalonic acidemia, currently in phase 1/2, is notable. While it is not targeted at CMAMMA, it illustrates the potential of such approaches for similar metabolic disorders.
+
+
+== Society and culture ==
+Patient organizations covering CMAMMA include the Organic Acidemia Association, a US-based non-profit organization for organic acidemias.
+
+
+== Research ==
+
+
+=== Timeline ===
+Before CMAMMA was recognized, elevated levels of malonic and methylmalonic acid were mainly known from malonic aciduria, a deficiency of malonyl-CoA decarboxylase first described in 1984. In 1994 and 1998, patients with elevated levels of both acids but normal malonyl-CoA decarboxylase activity were reported, suggesting a different cause. Unlike the siblings reported in 1994, the 1998 patient excreted more methylmalonic than malonic acid and is considered the first reported case of CMAMMA. In 2011, researchers used exome sequencing to identify the ACSF3 gene as the cause of CMAMMA, making it the first human disorder associated with a member of the acyl-CoA synthetase family. A 2016 study showed that the ratio between malonic and methylmalonic acid in blood plasma allows rapid diagnosis of CMAMMA and its clear distinction from other methylmalonic acidemias.
+
+
+=== Quebec cohort ===
+From 1975 until April 2025, Quebec’s newborn screening program included a urine test that measured methylmalonic acid directly, yielding the world’s only CMAMMA cohort free of selection bias. Of an estimated 2,695,000 newborns screened by 2010, only three were diagnosed with CMAMMA, fewer than heterozygote frequencies predicted, suggesting that some affected newborns were missed. A 2019 retrospective review of medical records identified 25 CMAMMA patients in Quebec, most originally classified as having methylmalonic aciduria of unknown cause. Of these, 20 were detected directly through urine screening, four after an older sibling’s diagnosis, and one after presenting at four weeks of age with severe metabolic acidosis during dehydration. Since the urine test was discontinued, Quebec's newborn screening has relied on propionylcarnitine in blood to detect methylmalonic acidemia, a marker that remains normal in CMAMMA.

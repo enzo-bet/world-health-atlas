@@ -1,0 +1,323 @@
+The COVID-19 pandemic in Japan resulted in 33,803,572 confirmed cases of COVID-19 and 74,694 deaths, along with 33,728,878 recoveries.
+The country's first case of the disease was reported on 16 January 2020. Several cases were subsequently reported in late January.. In response, the Japanese government moved to take special measures against COVID-19. The Cabinet designated it as a disease covered by the Infectious Diseases Control Law. Its classification was set at a severity tier largely equivalent to category 2 infectious diseases (tuberculosis, polio, diphtheria, and so on). Along with that designation effective on 1 February 2020, administrative frameworks were also established to manage COVID-19. The frameworks remained over three years until 7 May 2023, during which three prime ministers oversaw the national COVID-19 response: Shinzo Abe, Yoshihide Suga, and Fumio Kishida.
+The government adopted various measures to limit or prevent the outbreak. Some observers describe Japan’s approach in early stages of COVID-19 pandemic as constituting a unique "Japan Model" (日本モデル, Nippon moderu) of COVID-19 response. This term circulated with various usage referring to different aspects of Japan’s COVID-19 response. Examples include a containment strategy based on the estimated pattern of virus transmission, behavioral restraint achieved through non-binding, soft directives that leveraged social conformity among people, and "an accumulation of makeshift judgments".
+Up until the so-called "fifth wave" in the summer of 2021, the fatality rate upon infection was high. Three states of emergency were declared during the period up to that wave. The fatality rate subsequently declined, as vaccination progressed and the Omicron variant became predominant. However, due to the high transmissibility of the variant, the number of infections rose substantially, resulting in a greater overall number of deaths. According to the 2024 Vital Statistics, compiled by the Ministry of Health, Labour and Welfare (MHLW), 35,865 individuals died from COVID-19, accounting for 2.2% of all deaths in that year.
+Notwithstanding, Japan's death rate per capita from coronavirus is one of the lowest in the developed world, despite its aging population. Factors speculated to explain this include the government response, a milder strain of the virus, cultural habits such as bowing etiquette and wearing face masks, hand-washing with sanitising equipment, a protective genetic trait, and a relative immunity conferred by the mandatory BCG tuberculosis vaccine. Despite the pandemic, the 2020 Vital Statistics showed that the number of deaths fell by 9,000 from the previous year, owing to the decreasing of deaths by pneumonia and influenza. This might be a result of infection control measures taken by people. For January–August 2021, the National Institute of Infectious Diseases (NIID) estimated the excess death toll was 48,000 or less, including indirect effects of COVID-19 such as those resulting from strain on the healthcare system or on economic situation.
+On 8 May 2023, the enforcement of an amendment in the Infectious Disease Control Law reclassified COVID-19 from category 2 to category 5. The government thereby lost the legal authority to take strict measures against COVID-19, such as urging the public to stay indoors and recommending hospitalisation for those infected. Infection control measures are now left to the discretion of the individual. According to records as of 7 May 2023, the last day of the official press release issued by the MHLW based on daily statistics, the cumulative number of cases was 33,802,739 and the number of deaths was 74,669. Following the reclassification, Japan continued to monitor COVID-19 through sentinel medical institutions rather than the previous system of daily reporting of all confirmed cases. The record shows seasonal surges in summer and winter every year.
+
+
+== Timeline ==
+
+The COVID-19 pandemic in Japan is usually divided into several "waves" according to increasing and decreasing in the reported number of daily COVID-19 cases, with two to three peaks observed each year.
+In 2020 and 2021, there were five peaks (the first through the fifth wave). During this period, the government issued a state of emergency (SE) three times under the Act on Special Measures Against Novel Influenza, which had become applicable to COVID-19 epidemic since 14 March 2020.
+
+First wave (peak on April 2020): First SE (7 April – 25 May)
+Second wave (peak on August 2020)
+Third wave (peak on January 2021): Second SE (7 January – 21 March)
+Fourth wave (peak on May 2021): Third SE (beginning 25 April)
+Fifth wave (peak on August 2021): Third SE (continuing until September 30)
+On August 6, 2021, during the fifth wave, the cumulative number of COVID-19 cases in Japan surpassed 1,000,000.
+Strict border control was imposed during the first wave. It was subsequently eased once the first wave subsided. The border control has since undergone various adjustments, in response to the arrival of new variants, for instance. In the summer of 2021, special measures were implemented to facilitate the Tokyo 2020 Olympic and Paralympic Game.
+Vaccination progressed since the spring of 2021. It was not until the fifth wave that most of the population had been vaccinated.
+Since 2022, seasonal peaks of the number of reported cases have been observed in winter and summer.
+
+February 2022 (6th wave)
+August 2022 (7th wave)
+January 2023 (8th wave)
+August–September 2023 (9th wave)
+January–February 2024 (10th wave)
+On 14 July 2022 – during the 6th wave and just after  the 26th House of Councillors regular election – the cumulative number of cases nationwide surpassed 10,000,000. On August 19, 261,004 new infections were reported in a single day, which is the highest daily number of infections recorded under Japan's comprehensive case-reporting system from 1 February 2000 to 7 May 7 2023.
+
+
+== Statistics ==
+
+
+=== Case fatality rate ===
+The trend of case fatality rate for COVID-19 from 16 January, the day first case in the country was recorded.
+
+
+== Government response to the first wave ==
+
+
+=== Initial response ===
+The Japanese government had formulated the "Action Plan for Pandemic Influenza" (新型インフルエンザ等対策政府行動計画).
+This plan assumes a scenario that a novel influenza outbreak, originating abroad, spreads to Japan and subsequently expands domestically. Building upon the public health and medical infrastructure developed since the 1990s under the Community Health Act and the Infectious Diseases Control Act, the plan outlines countermeasures toward an emerging infectious disease – including surveillance, infection prevention, containment of the spread, and the maintenance of medical services and economy. 
+The initial response to COVID-19 was the routine implementation of the planned tasks by government officers following the scenario, with no political decision.
+As soon as the World Health Organization (WHO) informed the outbreak of pneumonia in Wuhan, the MHLW launched syndromic surveillance for suspected patients of the new disease and called on medical institutions for information about pneumonia cases of unknown cause who had a history of staying in Wuhan.
+The NIID developed the method of polymerase chain reaction (PCR) tests based on the genetic sequence of the virus released on 10 January 2020.
+The NIID thereby confirmed the first COVID-19 case in Japan on 15 January.
+In late January, the NIID distributed the gene fragments (primers) of the virus for PCR tests to local public health institutions across the country.
+The local public health system thus got prepared to identify COVID-19 patients through testing.
+On 28 January, the NIID confirmed a case from Nara Prefecture, who was the first case estimated as domestically infected.
+In this period, the MHLW and the NIID also established guidelines for syndromic surveillance and contact tracing for COVID-19, requiring local public health centres to follow the guidelines.
+These guidelines had strict criteria for inclusion in investigations compared to those for other notifiable diseases, such as tuberculosis, measles, and H5N1 influenza.
+The guidelines by the MHLW and NIID effectively defined how surveillance was conducted by public health centres.
+Although Japan's public health system had been built on the principle of local autonomy and public health centres were under the direction of their respective local governments, their real operations always followed the central authorities.
+
+
+=== Establishment of the headquarters ===
+
+On 24 January 2020, the WHO mentioned the evidence of human to human infection of COVID-19.
+In response, the prime minister Abe convened the Ministerial Meeting on Countermeasures Related to the Novel Coronavirus (新型コロナウイルスに関連した感染症対策に関する関係閣僚会議) at the Prime Minister's Office with members of his Cabinet.
+He then announced that he would introduce appropriate countermeasures to the disease in coordination with the NIID.
+On 27 January 2020, Abe's cabinet approved the Cabinet Order to designate COVID-19 as a "quarantinable infectious disease" under the Quarantine Act, as well as "designated infectious disease" under the Infectious Diseases Control Law. As an effect of the Cabinet Order, the government gained the legal authority to quarantine people suspected of infection and order them to undergo diagnosis and treatment. Similarly, local governments were enabled to order patients with COVID-19 to undergo hospitalisation.
+Abe also announced the establishment of the Novel Coronavirus Response Headquarters.
+The members of the Headquarters would meet at the Prime Minister's Office and would be run by a task force led by Deputy Chief Cabinet Secretary for Crisis Management. The initial roster of the task force includes 36 high-ranking bureaucrats from several of the Ministries of Japan. The headquarters would be the site of Abe's decision-making process on the country's virus countermeasures.
+On 31 January 2020, Abe announced that the government was prioritising the repatriation of Japanese citizens from Hubei Province. Officials negotiated with Chinese authorities to dispatch five chartered flights to Wuhan from 29 January 2020 to 17 February 2020.
+
+
+=== Border control ===
+On 1 February 2020, as the Cabinet Order went into effect and COVID-19 was now covered by the Quarantine Act, the Japanese government enacted restrictions to deny entry to foreign citizens who had visited Hubei Province within 14 days and to those with a Chinese passport issued from there. On 12 February 2020, it expanded those restrictions to Zhejiang Province.
+On 5 February 2020, Abe invoked the Quarantine Act to place the cruise ship Diamond Princess under quarantine in Yokohama. Quarantine officers were dispatched to the ship to prevent the disembarkation of crew and passengers, and to escort infected patients to medical facilities.
+On 6 February 2020, Abe invoked the Immigration Control and Refugee Recognition Act to deny entry to the cruise ship MS Westerdam from Hong Kong after one of its passengers tested positive for COVID-19.
+
+
+=== Reinforcement of medical service system ===
+
+After the COVID-19 outbreak on the cruise ship Diamond Princess, the Japanese government shifted its focus from a policy of containment to one of prevention and treatment because it anticipated increasing community spread within Japan. This policy prioritised the creation of a COVID-19 testing and consultation system based on the NIID and the government's 83 existing municipal and prefectural public health institutions that are separate from the civilian hospital system. The new system handles the transfer of diagnosed or suspected COVID-19 patients to mainstream medical facilities to facilitate patient flow, triage, and the management of limited testing kits on their behalf to prevent a rush of infected and uninfected patients from overwhelming healthcare providers and transmitting diseases to them. 
+On 1 February 2020, the MHLW instructed municipal and prefectural governments to establish specialised COVID-19 consultation centers and outpatient wards at their local public health facilities within the first half of the month. Such wards would provide medical examinations and testing for suspected carriers of the disease to protect general hospitals from infection.
+From mid-February, this system began functioning as a unified reception desk for patients with COVID-19-like symptoms, especially fever.
+The general public now needed to contact a consultation center by phone to receive a medical examination at one of the government's specialised outpatient wards (帰国者・接触者外来).
+On 17 February 2020, the MHLW released national guidelines for this consultation system. It limited consultations to people with the following conditions: (1) cold symptoms and a fever of at least 37.5 °C (or need to take antipyretic medication) for over four days; and (2) extreme fatigue and breathing difficulties. The elderly, people with pre-existing conditions, and pregnant women with cold symptoms can receive consultation if they have had them for two days.
+The consultation system was thus a substantial triage device for medical care to sick patients with fever, whether their symptoms were caused by COVID-19 or by any other diseases.
+Without a uniform diagnosis kit, PCR tests were essential for diagnosing COVID-19. As few mainstream medical facilities in Japan can conduct the tests, the capacity of PCR testing was the bottleneck in the system mentioned above.
+On 5 February 2020, Abe announced that the government would begin preparations to strengthen COVID-19 testing capabilities. 
+He also promised to enable universities and private companies to conduct PCR tests for diagnosis of COVID-19.
+On 12 February 2020, Abe announced that the government would expand the scope of COVID-19 testing to include patients with symptoms based on the discretion of local governments. Previously, testing was restricted to those with a history of travelling to Hubei Province. On the same day, the Ministry of Health and NIID contracted SRL Inc to handle PCR clinical laboratory testing. Since then, the government has partnered with additional private companies to expand laboratory testing capabilities and to work towards the development of a rapid testing kit.
+On 16 February 2020, Abe convened the government's first Novel Coronavirus Expert Meeting (新型コロナウイルス感染症対策専門家会議) at the Prime Minister's Office to draft national guidelines for COVID-19 testing and treatment. The meeting was chaired by Wakita Takaji, Director of the NIID, who brought together ten public health experts and medical professionals from across Japan to coordinate a response to the virus with Abe and the government's coronavirus task force in a roundtable format. The main concern of the Japanese medical establishment was overcrowding of hospitals by uninfected patients with light cold symptoms who believed that they had COVID-19. Medical representatives claimed that such a panic would strain medical resources and risk exposing those uninfected patients to the disease.
+On 22 February 2020, Health Minister Katsunobu Kato announced that the Japanese government was looking into the use of favipiravir, an anti-influenza medication developed by Fujifilm, to treat patients with COVID-19.
+
+
+=== Mitigation ===
+
+On 23 February 2020, Abe instructed the government's coronavirus task force to quickly draft a comprehensive basic policy. Health Minister Katsunobu Katō reconvened the medical experts from the first Novel Coronavirus Expert Meeting on 24 February 2020 to draft this policy. During the meeting, the medical establishment presented its policy recommendations in the form of a views report (新型コロナウイルス感染症対策の基本方針の具体化に向けた見解), concluding that the most important objective must be the prevention of large-scale disease clusters and a decrease in outbreaks and deaths. They stated that it would not be possible for the government to prevent the spread of COVID-19 in Japan on a person-to-person basis, but that it might be possible to regulate the overall speed of infection. They cited the next week or two as a "critical moment" determining whether the country would experience a large cluster that could result in the collapse of the medical system and socio-economic chaos. After reviewing and discussing the existing data on the disease, the committee stated that universal PCR testing was impossible due to a shortage of testing facilities and providers, and recommended that the government instead limit the application of available test kits to patients that are at a high risk of complications to stockpile for a large cluster. Participants also noted that Japan's medical facilities are vulnerable to "chaos," noting that many hospital beds and resources in the Tokyo area were already being used to care for the 700 infected patients from the Diamond Princess. They reiterated their warning that a rush of alarmed, uninfected outpatients with light symptoms of the disease could overwhelm hospitals and turn waiting rooms into "breeding grounds" for COVID-19.
+
+On 25 February 2020, the Abe Administration introduced the "Basic Policies for Novel Coronavirus Disease Control" (新型コロナウイルス感染症対策の基本方針) based on advice from the expert meeting. After a spike of infections in Italy, Iran, and South Korea, Abe decided that the government's disease countermeasures would prioritise the prevention of large-scale clusters in Japan. This included controversial requests to suspend large-scale gatherings such as community events and school operations, as well as to limit patients with light cold symptoms from visiting medical facilities to prevent them from overwhelming hospital resources.
+First, the new policies advised local medical institutions that it is better for people with mild cold-like symptoms to rely on bed rest at home, rather than to seek medical help from clinics or hospitals. The policy also recommended that people at a higher risk of infection – including the elderly and patients with pre-existing conditions – avoid hospital visits for non-treatment purposes, such as by ordering prescriptions over the telephone instead of in person.
+Second, the new policies allowed general medical facilities in areas of a rapid COVID-19 outbreak to accept patients suspected of infection. Before this, patients could only get tested at specialised clinics after making an appointment with consultation centers to prevent the transmission of the disease. Government officials revised the previous policy after acknowledging that such specialised institutions would be overwhelmed during a large cluster.
+Third, the policy asked those with any cold symptoms to take time off from work and avoid leaving their homes. Government officials urged companies to let employees work from home and commute at off-peak hours. The Japanese government also made an official request to local governments and businesses to cancel large-scale events.
+On 27 February 2020, Abe requested the closure of all schools from 2 March 2020 to the end of spring vacations, which usually conclude in early April. The next day, the Japanese government announced plans to create a fund to help companies subsidise workers who need to take days off to look after their children while schools are closed.
+On 27 February 2020, the Japanese government also announced plans to expand the national health insurance system so that it covers COVID-19 tests.
+On 9 March 2020, the Ministry of Health reconvened the Expert Meeting after the two weeks "critical moment." The panel of medical experts concluded that Japan was currently not on track to experience a large-scale cluster, but stated that there was a two-week time lag in analysing COVID-19 trends and that the country would continue to see more infections. Consequently, the participants asked the government to remain vigilant in quickly identifying and containing smaller clusters. With more COVID-19 outbreaks around the world, the panel also proposed that new infections from abroad could initiate a "second wave" of the disease in Japan.
+On 9 March 2020, the Health Ministry published a disease forecast for each prefecture and instructed local governments to prepare their hospitals to accommodate their patient estimates. It predicted that the virus peak in each prefecture would occur three months after the first reported case of local transmission. The Ministry estimated that at the peak Tokyo would see 45,400 outpatients and 20,500 inpatients per day, of whom 700 would be in severe condition. For Hokkaido, the figure was 18,300 outpatients and 10,200 inpatients daily, of whom about 340 would be severe.
+
+
+=== State of Emergency ===
+
+On 5 February 2020, the Abe administration's coronavirus task force initiated a political debate on the introduction of emergency measures to combat the COVID-19 outbreak a day after the British cruise ship Diamond Princess was asked to quarantine. The initial debate focused on constitutional reform due to the task force's apprehension that the Japanese Constitution may restrict the government's ability to enact such compulsory measures as quarantines on the grounds that it violated human rights. After lawmakers representing almost all of the major political parties – including the Jimintō, Rikken-minshutō, and Kokumin-minshutō – voiced their strong opposition towards this proposal and asserted that the Constitution allowed for emergency measures, the Abe administration moved forward with legislative reform instead.
+On 5 March 2020, Abe introduced a draft amendment to the Special Measures Act to Counter New Types of Influenza of 2012 to extend the law's emergency measures for an influenza outbreak to include COVID-19. He met separately with the heads of five opposition parties on 4 March 2020 to promote a "united front" in passing the reforms. The National Diet passed the amendment on 13 March 2020, making it effective for the next two years. The amendment allows the Prime Minister to declare a "state of emergency" in specific areas where COVID-19 poses a grave threat to the lives and economic livelihood of residents. During such a period, governors of affected areas will receive the following powers: (1) to instruct residents to avoid unnecessary outings unless they are workers in such essential services like health care and public transportation; (2) to restrict the use or request the temporary closure of businesses and facilities, including schools, social welfare facilities, theatres, music venues, and sports stadiums; (3) to expropriate private land and buildings to erect new hospitals; and (4) to requisition medical supplies and food from companies that refuse to sell them, punish those that hoard or do not comply, and force firms to help transport emergency goods.
+Under the law, the Japanese government does not have the authority to enforce citywide lockdowns. Apart from individual quarantine measures, officials cannot restrict the movement of people to contain the virus. Consequently, compliance with government requests to restrict movements is based on "asking for public cooperation to 'protect people's lives' and minimise further damage to [the economy]".
+On 25 March 2020, the Ministry of Health, Labour and Welfare announced that the daily number of confirmed cases in Tokyo increased from 17 to 41 cases compared to the day before. Tokyo Governor Yuriko Koike held an emergency press conference in the late afternoon, stating that "the current situation is a serious situation where the number of infected people may explode." She requested residents to refrain from nonessential outings during the upcoming weekend.
+On 26 March 2020, the Ministry of Health reconvened the Novel Coronavirus Expert Meeting to review the new data. The panel of medical experts concluded that there was a "high probability of an expansion of infections" within the country due to an increase in the number of infected patients returning from Europe and the United States between 11 March 2020 and 23 March 2020. In response to the statement, Abe instructed Economic Policy Minister Yasutoshi Nishimura to establish a special government task force to combat the spread of the virus.
+On 30 March 2020, Koike requested residents to refrain from nonessential outings for the next two weeks due to a continued increase in infections in Tokyo. During a press conference held by the Japan Medical Association that same day, Kamayachi Satoshi of the government's panel of medical experts stated that his fellow panelists were divided over whether Abe should declare a state of emergency.
+On 1 April 2020, the Ministry of Health reconvened the Novel Coronavirus Expert Meeting to assess the current COVID-19 situation in Japan.
+On 2 April 2020, the Ministry of Health issued a notice that urged non-critical COVID-19 patients to move out of hospitals and stay at home or facilities designated by local governments. Prefectural governors across the country began arranging accommodation for such patients through hotel operators and dormitories and issued official requests to the Japan Self-Defense Force for transportation services.
+On 3 April 2020, Professor Nishiura Hiroshi of the Ministry of Health's Cluster Response Team presented the initial findings of his COVID-19 epidemiological models to the public. He concluded that the government could prevent an explosive spread of the virus in Japan if it adopted strict restrictions on outings that reduced social interactions by 80 percent, while such a spread would occur if the government adopted no measures or reduced social interactions by only 20 percent. Nishiura added that Tokyo was about 10 days to two weeks away from a large-scale outbreak.
+On 3 April 2020, at 12:00 am the travel ban would come into effect. The travel ban added 49 new countries that Japanese citizens couldn't travel to. Some of the main countries that were added were China, the United States, the United Kingdom, Canada, Australia, and more. This puts Japan's country ban list to 73 total countries.
+On 7 April 2020, Abe proclaimed a one-month state of emergency from 8 April to 6 May for Tokyo and the prefectures of Kanagawa, Saitama, Chiba, Osaka, Hyogo and Fukuoka. This decision to go into a state of emergency was made by Abe and the Novel Coronavirus Response and Infection Protection task force. Due to the law that was first established in 2012 called the Influenza and New Infectious Disease Preparedness and Response Act. He stated that the number of patients would peak in two weeks if the number of person-to-person contacts was reduced by 70 to 80 percent, and urged the public to stay at home to achieve this goal.
+On 10 April 2020, Koike announced closure requests for six categories of businesses in Tokyo. They include amusement facilities, universities and cram schools, sports and recreation facilities, theatres, event and exhibition venues. and commercial facilities. She also asked restaurants to limit opening hours to between 5 a.m. and 8 p.m. and to stop serving alcohol at 7 p.m. The request was to take effect on 12 April 2020 and promised government subsidies for businesses that cooperated with it.
+On 11 April 2020, Professor Nishiura presented the remaining findings of his COVID-19 epidemiological models. He determined that reducing social interactions by 80 percent would decrease the COVID-19 infection rate to a manageable level in 15 days; by 70 percent in 34 days; by 65 percent in 70 days; and by 50 percent in three months. Any rate below 60 percent would increase the number of cases.
+On 16 April 2020, Abe expanded the state of emergency declaration to include every prefecture within the country. On 4 May, Abe said that the state of emergency would be extended until the end of the month. On 14 May, the government lifted the state of emergency in all but eight high-risk prefectures including Tokyo and Kyoto.
+On 21 May 2020, the state of emergency was lifted in three prefectures in Kansai after they reported an infection rate below 0.5 per 100,000 people in the past week; only five of 47 prefectures remained under the state of emergency.
+
+
+=== Novel Coronavirus Expert Meeting ===
+
+On 16 February 2020, Abe convened the Novel Coronavirus Expert Meeting to incorporate members of the Japanese medical community into his decision-making process. The panel acts as the main medical advisory body of the Japanese government during the COVID-19 crisis.
+Chair
+
+Wakita Takaji (Director-General of the NIID)
+Vice Chair
+
+Omi Shigeru (President of the Japan Community Health Care Organisation)
+Members
+
+Okabe Nobuhiko (Director of the Kawasaki Municipal Institute of Public Health)
+Hitoshi Oshitani (Former Infectious Disease Control Advisor at the WHO Western Pacific Regional Office)
+Kamayachi Satoshi (Executive Board Member of the Japan Medical Association)
+Kawaoka Yoshihiro (Professor of Virology at the University of Wisconsin-Madison and University of Tokyo)
+Kawana Akihiko (Professor of Internal Medicine at the National Defense Medical College)
+Suzuki Motoi (Director of the NIID Center of Infectious Disease Epidemiology)
+Tateda Kazuhiro (Professor of Microbiology and Infectious Disease at Toho University)
+Nakayama Hitomi (Social Worker and Lawyer at the Kasumigaseki-Sogo Law Offices)
+Muto Kaori (Professor of Cultural and Human Information Studies at the University of Tokyo)
+Yoshida Masaki (Professor of Internal Medicine at Jikei University School of Medicine)
+
+
+=== Support measures ===
+On 12 February 2020, Abe announced that the government would secure 500 billion yen for emergency lending and loan guarantees to small and medium enterprises affected by the COVID-19 outbreak. He also declared that his Cabinet would set aside 15.3 billion yen from contingency funds to facilitate the donation of isolated virus samples to relevant research institutions across the globe.
+On 1 March 2020, Abe evoked the Act on Emergency Measures for Stabilising Living Conditions of the Public to regulate the sale and distribution of facial masks in Hokkaido. Under this policy, the Japanese government instructed manufacturers to sell facial masks directly to the government, which would then deliver them to residents.
+On 5 March 2020, the Japanese government announced that it is organising an emergency package by using a 270 billion yen ($2.5 billion) reserve fund for the current fiscal year through March to contain the virus and minimise its impact on the economy.
+Three Cs (3つの密, Mittsu no Mitsu; "Three 'Close's"), also written Three C's or 3密 (San Mitsu), is a slogan originated by the Japanese government in 2020 in combating the COVID-19 pandemic. The Three Cs were announced by the office of the Prime Minister of Japan on Twitter on 17 March 2020. This followed work by the Ministry of Health, Labour and Welfare on how to prevent superspreader events and other clusters (クラスター), including the 25 February 2020 establishment of a Cluster Countermeasures Group within the ministry. The slogan warns people to avoid three factors that contribute to clusters of infection: Closed spaces (密閉) with poor ventilation; Crowded places (密集) with many people nearby; and Close-contact settings (密接) such as close-range conversations. On 16 July 2020, the WHO posted a recommendation to "Avoid the Three Cs", in terms very similar to those used in English by the Japanese government.
+
+
+=== Controversies and criticism ===
+
+On 17 February 2020, the Ministry of Health, Labour and Welfare asked that those who have experienced fever over 37.5 °C for more than four days, in addition to those who experience severe symptoms such as lethargy and difficulty breathing, consult with the Return and Contact Consultation Centres immediately to determine whether testing is required. However, some media outlets asserted that restrictive standards for testing would delay public health response to the pandemic, resulting in further spread of the disease.
+In early February, Masahiro Kami, a hematologist, chairman of the Institute for Healthcare Governance, and outside director of SBI Pharma Co., Ltd. and SBI Biotech Co., Ltd., criticised Japan's response to outbreaks of the disease onboard isolated cruise ships compared to that of Italy.
+In late February, several Japanese media outlets reported that there were people with fever or other symptoms who could not be tested through the consultation centre system and had become "test refugees" (検査難民).
+Some of these cases involved patients with severe pneumonia.
+Hematologist Masahiro Kami claimed that many patients were denied testing due to their mild symptoms and criticised the Japanese government for setting testing standards that were too high and for lacking a response to patient anxiety.
+On 26 February 2020, Minister of Health Katsunobu Kato stated in the National Diet that 6,300 samples were tested between 18 and 24 February, averaging 900 samples per day.
+Some representatives questioned the discrepancy between the actual number of people tested and the claim in the prior week that 3,800 samples could be tested per day.
+On the same day, more doctors reported that public health centers had refused to test some patients.
+The Japan Medical Association announced that it would start a nationwide investigation and plan to cooperate with the government to improve the situation.
+The Ministry of Health also stated that it would look into the situation with the local governments.
+The strict constraints on testing for the virus by Japanese health authorities drew accusations from critics such as Masahiro Kami that Abe wanted to "downplay the number of infections or patients because of the upcoming Olympics."
+It was reported that only a few public health facilities were authorised to test for the virus, after which the results could only be processed by five government-approved companies, which created a bottleneck forcing clinics to turn away even patients with high fevers.
+This has led some experts to question Japan's official case numbers.
+For example, Tobias Harris, of Teneo Intelligence in Washington, D.C., said: "You wonder, if they were testing nearly as much as South Korea is testing, what would the actual number be? How many cases are lurking and justare not being caught?"
+Fact-checking in several media later proved that the news that the government had reduced the number of tests to curb the increase in the number of infected people for the Olympics was not accurate at all.
+Testing was still restricted to large hospitals in March 2020, with 52,000 tests, or 16% of the South Korean amount, performed that month. A decision to expand testing was made on 13 April 2020.
+There were many articles in March that criticised the number of PCR tests in Japan as very small compared to South Korea.
+According to data released by the Ministry of Health, Labour and Welfare, Japanese authorities conducted a total of 15,655 PCR tests as of 17 March 2020, excluding tests conducted on those returning from China by charter flights and passengers on cruise ships. Many hospitals were running out of resources and were turning away patients due to lack of equipment to deal with them. Despite having more hospital beds per head than any other country, they didn't have enough tests or equipment to care for patients with respiratory diseases. Hospitals had beds for patients but they couldn't be classed as infectious disease beds because they didn't have the respiratory equipment to be able to be used.
+On 5 March 2020, Japan announced that it will strengthen quarantine for new entrants from China and South Korea, along with added areas of Iran to the target area. The Chinese government showed understanding for the decision, while the Korean government called the measures implemented by Japan "unreasonable and excessive."
+The government's distribution of cloth masks was criticised for poor budgeting and lack of quality in the masks. One of the companies involved in mask production was accused of being a ghost company. Some companies whose mask production was critiqued in the media, as well as personnel associated with those companies, experienced harassment on social media and in person.
+The new method introduced by the Ministry of Health, Labour and Welfare will count fewer COVID patients, and has resulted in bringing the numbers down the in numerous prefectures.
+
+
+== Medical response ==
+
+The medical task-force advising the government, known as the Novel Coronavirus Expert Meeting, has adopted a three-pronged strategy to contain and mitigate COVID-19 that includes: (1) early detection of and early response to clusters through contact tracing; (2) early patient diagnosis and enhancement of intensive care and the securing of a medical service system for the severely ill; and (3) behaviour modification of citizens. Medical experts have prioritised COVID-19 testing for the first two purposes while relying on the behaviour modification of citizens rather than mass testing to prevent the spread of the virus at a large-scale level.
+
+
+=== Contact tracing ===
+On 25 February 2020, the Ministry of Health, Labour and Welfare established the Cluster Response Team (クラスター対策班) in accordance with the Basic Policies for Novel Coronavirus Disease Control. The purpose of the section is to identify and contain small-scale clusters of COVID-19 infections before they grow into mega-clusters. It is led by university professors Hitoshi Oshitani and Nishiura Hiroshi and consists of a contact tracing team and a surveillance team from the National Institute of Infectious Diseases (NIID), a data analysis team from Hokkaido University, a risk management team from Tohoku University, and an administration team. Whenever a local government determines the existence of a cluster from hospital reports, the Ministry of Health dispatches the section to the area to conduct an epidemiological survey and contact tracing in coordination with members of the local public health center. After the teams determine the source of infection, the ministry and local government officials enact countermeasures to locate, test, and place under medical surveillance anybody who may have come into contact with an infected person. They can also file requests to suspend infected businesses or restrict events from taking place there.
+From its contract tracing findings, the Ministry of Health discovered that 80% of infected people did not transmit COVID-19 to another person. The Ministry also determined that patients that did infect another person tended to spread it to multiple people and form infection clusters when they were in certain environments. According to one of the experts, Kawaoka Yoshihiro, "[This meant that] you don't need to trace every single person who's been infected if you can trace the cluster. If you do nothing, the cluster will grow out of control. But as long as you identify a cluster small enough to contain, then the virus will die out."
+On 9 March 2020, the medical experts reviewed the data from the Cluster Response Team's work and further refined its definition of a high-risk environment as a place with the overlapping "three Cs" (three close-contact situations (三つの密, mittsu no mitsu)): (1) closed spaces with poor ventilation; (2) crowded places with many people nearby; and (3) close-contact settings such as close-range conversations. They identified gyms, live music clubs, exhibition conferences, social gatherings, and yakatabune as examples of such places. The experts also theorised that crowded trains did not form clusters because people riding public transportation in Japan usually do not engage in conversations.
+During times when the number of infected patients rises to such an extent that individual contract tracing alone cannot contain a COVID-19 outbreak, the government will request the broad closure of such high-risk businesses.
+During the initial stages of the outbreak, medical experts recommended the government to focus on COVID-19 testing for contact tracing purposes and patients with the following symptoms: (1) cold symptoms and a fever of at least 37.5 °C (or need to take antipyretic medication) for over four days; and (2) extreme fatigue and breathing difficulties. The elderly, people with pre-existing conditions, and pregnant women with cold symptoms could be tested if they had them for two days. The country's high number of computed tomography (CT) scanners (111.49 per million people) allows them to confirm suspicious pneumonia cases and begin treatment before testing them for COVID-19.
+On 1 April 2020, medical experts requested the government to secure more hospital beds for patients and transfer those with mild or no symptoms to outside housing facilities to focus treatment on the severely-ill.
+
+
+=== Behaviour modification of citizens ===
+
+The Japanese government's medical task-force anticipates multiple waves of COVID-19 to arrive in the country for at least the next three years, with each one prompting the public to engage in a cycle of restricting and easing movement. Under the current law, the Prime Minister can restrict movement by declaring a "state of emergency" in specific areas where COVID-19 poses a grave threat to residents. During such periods, the governors of affected areas can request citizens to avoid unnecessary outings and temporarily close certain businesses and facilities. Since the government cannot enact compulsory measures to enforce these requests, it has instead embarked on a social engineering program to train its citizens to comply with them on a voluntary basis during current and future state of emergencies.
+To reduce person-to-person contact, the government has instructed the public to refrain from going to high-risk environments (the Three Cs: closed spaces, crowded places, and close-contact settings) and events involving movement between different areas of the country. It emphasised extreme caution when coming in contact with the elderly. The government also promoted such work-style reforms as remote work and staggering commuting hours, while improving the country's distance learning infrastructure for children.
+On 4 May 2020, the Ministry of Health, Labour and Welfare unveiled its program to create a "new lifestyle" (新しい生活様式) for the country's citizenry that is to be practiced every day on a long-term basis. Several elements of the lifestyle include behaviour changes demanded under the state of emergency, such as avoiding high-risk environments and long-distance travelling. However, the program expands these precautions to cover more mundane activities by requesting people to engage in such activities as wearing masks during all conversations, refraining from talking when using public transportation, and eating next to one another rather than facing one another.
+
+
+=== Vaccination ===
+
+
+== Regional developments ==
+
+The following are examples of the spread of infections for five of the eight regions in Japan.
+
+
+=== Hokkaido ===
+The first case was identified in Hokkaido on 28 January 2020, and the second case was confirmed on 14 February 2020. To limit the spread of infection, the governor of Hokkaido, Naomichi Suzuki, announced the Declaration of a New Coronavirus Emergency on 28 February 2020, calling on locals to refrain from going out.
+
+
+=== Tōhoku ===
+The Tōhoku region had been relatively unaffected during the earlier waves of infections. As late as 10 July 2020, Iwate Prefecture had not reported any cases. By 3 April 2021, the total number of reported COVID-19 cases in the region had reached 12,076, with 6,423 of those cases having been reported in Miyagi Prefecture, 4,196 of which were from the city of Sendai.
+
+
+=== Chūbu ===
+The first case was identified in Aichi Prefecture on 26 January 2020, and the second was identified on 14 February 2020. As the virus spread, the prefectural governor Omura stated that there were two major groups of infected people in Aichi, centred in Nagoya. He emphasised the need for collaboration between the national, prefectural, and city governments to prevent the spread of the virus.
+
+
+=== Kansai ===
+The Osaka model (Japanese: 大阪モデル, Hepburn: Ōsaka moderu) of self-restraint (自粛, Jishuku) was widely praised in Japan. The proactive measures enacted by Governor Yoshimura in Osaka Prefecture have been effective in mitigating the effects of the pandemic compared to other regions of Japan with minimal disruptions to education or the economy. Governors of other prefectures have followed this example. As the second-largest population center in Japan with the highest population density in the Kansai region, this has been effective to reduce the spread of the virus in this region. Reduced international tourism to Kyoto due to travel restrictions and cancellations of tour groups has also reduced the spread of the virus but the tourism sector is struggling as a result.
+
+
+=== Kyushu ===
+On 24 May 2020, Fukuoka Prefecture announced a total of four confirmed cases, including one re-positive case confirmed in Fukuoka City, and three in Kitakyushu City. On 2 July 2020, Kagoshima City confirmed a cluster of nine new cases of COVID-19, and Fukuoka Prefecture confirmed four.
+
+
+== Socio-economic impact ==
+
+Abe said that "the new coronavirus is having a major impact on tourism, the economy and our society as a whole", throwing Japan into a recession. In Q1 2020 GDP there was 0.9 contraction, whereas in Q4 2019 GDP there was 1.9 contraction. During the early stages of the pandemic, face masks sold out across the nation and new stocks were quickly depleted. Pressure was placed on the healthcare system as demands for medical checkups increased. Chinese people were reported to have suffered increased discrimination.
+Due to the COVID-19 pandemic, logistics and supply chains from Chinese factories were disrupted, leading to complaints from certain Japanese manufacturers. Abe considered using emergency funds to mitigate the outbreak's impact on tourism, 40% of which is by Chinese nationals. S&P Global noted that the worst-hit stocks were for travel, cosmetics and retail companies, which are most exposed to Chinese tourism. Video game developer Nintendo issued a statement apologising for delays in shipments of Nintendo Switch hardware, attributing it to the coronavirus outbreak in China, where much of the company's manufacturing is located.
+On the same day the Nagoya Expressway Public Corporation announced plans to temporarily close some toll gates and let employees work from their homes after an employee staffing the toll gates was diagnosed positive for SARS-CoV-2. Due to personnel shortages, six toll gates on the Tōkai and Manba routes of the expressway network were closed over the following weekend.
+In September 2020, the central government declared its intent to encourage remote work from the country's rural areas to combat the spread of the virus by subsidising municipalities outside of the Greater Tokyo Area a total of ¥15 billion (US$142 million). The remote work subsidy was made available to eligible municipalities at the onset of FY 2021 on 1 April 2021.
+In August 2023, Kyodo News analysed that Japan spent ¥68.5 trillion (US$471 billion) in alleviating the effects from COVID-19 pandemic and the inflation.
+
+
+=== Sporting events ===
+
+The outbreak affected professional sports in Japan. Nippon Professional Baseball's preseason games and the Haru Basho sumo tournament in Osaka were to be held behind closed doors, while the J.League football and Top League rugby suspended or postponed play entirely. On the weekend of 29 February 2020, the Japan Racing Association closed its horse racing meets to spectators and off-track betting until further notice, but continued to offer wagering by phone and online.
+The outbreak affected school sports in Japan. Health concerns led to sporting events such as baseball, basketball, and soccer in school being suspended or postponed, due to unexpected postponement of education generally.
+
+
+==== Tokyo 2020 Summer Olympics ====
+
+The expansion of COVID-19 into a global pandemic led to concerns over the 2020 Summer Olympics and Paralympics in Tokyo, which continue to this day. In March 2020, it was announced that the Games would be postponed by a year, for the first time in the history of the modern Olympics.
+The Tokyo Olympics took place from 23 July to 8 August 2021 with restrictions in place to avoid the spread of the virus. There were 71 cases linked to the 2020 Summer Olympics since 17 July 2021. They triggered a massive surge in new cases in Japan.
+
+
+=== Entertainment ===
+
+On 26 February 2020, Abe suggested that major sporting, cultural and other events should be cancelled, delayed or scaled down for about two weeks amid the COVID-19 pandemic. As a result, J-pop groups Perfume and Exile cancelled their series of concerts scheduled for that days at the Tokyo Dome and Kyocera Dome Osaka, respectively, both of which have a capacity of 55,000. On 27 February 2020, AnimeJapan 2020, originally scheduled to be held in Tokyo Big Sight in late March, was cancelled.
+A number of major amusement parks had temporary closures beginning in February 2020. Some attractions partially reopened in March 2020, including Huis Ten Bosch and Legoland Japan Resort. Tokyo Disneyland, Tokyo DisneySea and Tokyo Disney Resort were closed from 29 February 2020 to July 2020. Universal Studios Japan closed from 29 February to June 8.
+Japanese comedian Ken Shimura died on 29 March 2020 at the age of 70.
+Beginning in March 2020, many Japanese animated films and TV shows announced changes or postponed broadcasts due to production problems resulting from a shortage of outsourced staff. Beginning in May 2020, production of live-action and animated series were scaled back significantly to prevent the spread of infection. Multiple series across numerous channels were delayed or postponed, and most television channels resorted to broadcasting reruns.
+
+
+=== Festivals and contests ===
+The following major festivals were cancelled: The triangle mark (△) would be cancelled in 2020 and 2021. The small circle mark (◌) cancelled on 2020, held on reduced scale on 2021.
+
+The following major fireworks events were also canceled or considered to be postponed:The triangle mark (△) will be cancelled on 2020 and 2021
+
+The following festivals were postponed:
+
+2020 Sanja Matsuri Festival (三社祭), originally scheduled for 15–17 May, was changed to October in Tokyo
+2020 Japan Tree-planting Festival (全国植樹祭) in Shimane Prefecture, originally scheduled for 31 May 2020, was converted to online event held on 30 May 2021.
+2020 Tohoku Kizuna Traditional Festival (東北絆祭り) in Yamagata, originally schedule date for 30–31 May, was changed to 22–23 July 2021.
+2020 Tochigi Autumn Traditional Festival (ja:とちぎ秋まつり), which held once per twice years in Tochigi City, originally schedule on 6–7 November, that postpone to October or November 2021.
+2021 Kofu Shingen Takeda Festival, original scheduled on early April, which postponement to November 2021.
+The following major contests were canceled or postponed indefinitely:
+
+All Japan Kokeshi contest and exhibition in Shiroishi, Miyagi Prefecture.
+All Japan chindonya contest in Toyama City.
+Fukiage beach sand sculpture contest and exhibition in Minamisatsuma, Kagoshima Prefecture.
+Arida Pottery Market in Saga Prefecture, originally scheduled for 29 April to 5 May, has been postponed indefinitely.
+Daidogei World Cup in Shizuoka City, originally scheduled for 31 October to 3 November.
+Hikone Yuru-chara Festival, originally held on 6 and 7 November, Hikone Castle Park, Shiga Prefecture.
+2021 World Masters Games, held in Kansai area, originally scheduled on 14–30 May, which new schedule is indefinitely.
+According to an official report from the Imperial Household Agency, the annual public Imperial New Year's greeting event at the Imperial Palace in Tokyo, scheduled on the 2nd of January, had been cancelled.
+The following year-end and year-in countdown event place were cancelled: 
+
+Shibuya Scramble Scuare in Tokyo
+Tokyo Disneyland, Tokyo Disneysea and Tokyo Disney Resort in Urayasu, Chiba Prefecture
+Nagashima Spa Land and Nabana village in Kuwana, Mie Prefecture.
+Universal Studios Japan in Osaka.
+Nima Sand Museum in Shimane Prefecture.
+Huis Ten Bosch in Sasebo, Nagasaki Prefecture.
+
+
+=== Distance learning ===
+
+On 27 February 2020, Prime Minister Shinzo Abe requested that all Japanese elementary, junior high, and high schools close until early April to help contain the virus. Several days prior, the education board of Hokkaido had announced the temporary closure of the schools in the prefecture. As of 5 March, 18,923 municipal elementary schools, 98.8 percent of those in Japan, had complied with Abe's request. Subsequent analysis found that these school closures did not meaningfully contribute to a reduction in COVID-19 spread.
+
+
+=== Aid to China ===
+On 26 January 2020, Japanese people donated a batch of face masks to Wuhan. According to the Liberty Times of Taiwan, these were actually purchased by China, but Japanese media and the Japanese Consulate General in Chongqing stated that it was a donation.
+On 3 February 2020, four organisations, the Japan Pharmaceutical NPO Corporation, the Japan Hubei Federation, Huobi Global, and Incuba Alpha, donated materials to Hubei.
+On 10 February 2020, the Liberal Democratic Party's Secretary-General Toshihiro Nikai said that the party would deduct 5,000 yen from the March funds from members of the party to support mainland China.
+
+
+=== Other ===
+Between April and September 2020, restaurants accounted for 10% of all bankruptcies in Japan. Ramen restaurants were particularly affected, with 34 chains filing for bankruptcy by September. Ramen restaurants are typically narrow and seat customers closely, making social distancing difficult.
+The pandemic seems to be the reason for the abrupt end to the slowly declining trend in suicides in Japan for the preceding 10 years. Since July 2020 their number increased significantly to record highs. Women bear the major part of this increase.
+
+
+== Variants ==
+Wild type SARS-CoV-2 was the virus that first arrived in Japan. From February through June 2020, B.1.1 was the main variant found in Japan. From the end of June until mid-February, B.1.1.214 took over. In February and March, R.1 became common, but other variants were surpassing it by late June. Then around mid-March, the Alpha variant became dominant, and has been since. Now, Delta numbers seem to be rapidly rising. Alpha is believed to be more transmissible than wild type SARS-CoV-2, and may be more deadly. Delta is believed to be even more transmissible than Alpha. Identifying a sample as Delta requires full genome sequencing which is expensive and time-consuming, so the Ministry of Health, Labour and Welfare has been using the presence of the L452R mutation as a shorthand way of tracking probable Delta cases.
+
+
+== International travel restrictions ==
+
+
+=== Restrictions on entry to Japan ===
+On 3 April 2020, foreign travellers who had been in any of the following countries and regions within the past 14 days were barred from entering Japan. This travel ban covers all foreign nationals, including those holding Permanent Resident status. Foreign nationals with Special Permanent Resident status are not subject to immigration control under Article 5 of the Immigration Control Act 1951 and are therefore exempt.
+
+Japanese citizens and holders of Special Permanent Resident status may return to Japan from these countries but must undergo quarantine upon arrival until testing negative for COVID-19. On 11 October 2022, Japan reopened itself to non-citizens.
+
+
+=== Restrictions on entry from Japan ===
+The following countries and territories have restricted entry from Japan:
+
+
+=== Japan to downgrade coronavirus classification ===
+The government of Japan has formally decided to downgrade from 8 May 2023, the legal status of the novel coronavirus to the same category as common infectious diseases, such as seasonal influenza, to ease COVID-19 prevention rules.

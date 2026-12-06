@@ -1,0 +1,44 @@
+Chondrosarcoma is a bone sarcoma, a primary cancer composed of cells derived from transformed cells that produce cartilage. A chondrosarcoma is a member of a category of tumors of bone and soft tissue known as sarcomas.  About 30% of bone sarcomas are chondrosarcomas. It is resistant to chemotherapy and radiotherapy with mesenchymal subtype being a notable exception. Unlike other primary bone sarcomas that mainly affect children and adolescents, a chondrosarcoma can present at any age. It more often affects the axial skeleton than the appendicular skeleton.
+
+
+== Types ==
+
+
+== Symptoms and signs ==
+Back or thigh pain
+Sciatica
+Bladder symptoms
+Unilateral edema
+
+
+== Causes ==
+The cause is unknown. In secondary tumors there may be a history of enchondroma or osteochondroma as well as Maffucci syndrome and Ollier disease.
+The mutations in isocitrate dehydrogenase 1 and 2 (IDH 1 and 2) enzymes,  also associated with gliomas and leukemias, are present in most cases and considered the main oncogenic driver. Tp53 are associated with more aggressive disease course.
+
+
+== Diagnosis ==
+
+Imaging studies – including radiographs ("x-rays"), computerized tomography (CT), and magnetic resonance imaging (MRI) – are often used to make a presumptive diagnosis of chondrosarcoma. However, a definitive diagnosis depends on the identification of malignant cancer cells producing cartilage in a biopsy specimen that has been examined by a pathologist. In a few cases, usually of highly anaplastic tumors, immunohistochemistry (IHC) is required.
+There are no blood tests currently available to enable an oncologist to render a diagnosis of chondrosarcoma.  The most characteristic imaging findings are usually obtained with CT.
+Nearly all chondrosarcoma patients appear to be in good health. Often, patients are not aware of the growing tumor until there is a noticeable lump or pain. Earlier diagnosis is generally accidental when a patient undergoes testing for another problem and physicians discover cancer. Occasionally the first symptom will be a broken bone at the cancerous site. Any broken bone that occurs from mild trauma warrants further investigation, although there are many conditions that can lead to weak bones, and this form of cancer is not a common cause of such breaks.
+
+
+== Treatment ==
+Treatment depends on the location of the disease and the aggressiveness of the tumors.  
+Surgery is the main form of treatment for chondrosarcoma.  Musculoskeletal tumor specialists or orthopedic oncologists are usually chosen to treat chondrosarcoma, unless it is located in the skull, spine, or chest cavity, in which case, a neurosurgeon or thoracic surgeon experienced with sarcomas is chosen.  Often, a limb-sparing operation can be performed, but in some cases amputation is unavoidable.  Amputation of the arm, leg, jaw, or half of the pelvis (called a hemipelvectomy) may be necessary in some cases.
+There are two kinds of hemipelvectomy – internal and external.
+
+External hemipelvectomy – is removal of that half of the pelvis with the amputation of the leg.   It is also called hindquarter amputation.
+Internal hemipelvectomy – is removal of that half of the pelvis,  but the leg is left intact.
+Amputation at the hip is called hip disarticulation and amputees who have had this amputation are also called hip disartics.
+Chemotherapy or traditional radiotherapy are not very effective for most chondrosarcomas, although proton therapy is showing promise with local tumor control at over 80%. The only potentially chemosensitive chondrosarcoma subtypes are dedifferentiated and mesenchymal.
+Complete surgical ablation is the most effective treatment, but sometimes this is difficult. Proton therapy radiation can be useful in awkward locations to make surgery more effective.
+Recent studies have shown that induction of apoptosis in high-grade chondrosarcoma, both directly and by enhancement of response to chemotherapy and radiation, is a valid therapeutic strategy.
+
+
+== Prognosis ==
+Prognosis depends on how early the cancer is discovered and treated.  For the least aggressive grade, about 90% of patients survive more than five years after diagnosis. People usually have a good survival rate at the low-grade volume of cancer.  For the most aggressive grade, only 10% of patients will survive one year. Tumors may recur in the future.  Follow up scans are extremely important for chondrosarcoma to make sure there has been no recurrence or metastasis, which usually occurs in the lungs.
+
+
+== Chondrosarcoma in art ==
+The memoir-in-verse No Obvious Distress is about poet Amanda Quaid's journey with mesenchymal chondrosarcoma.

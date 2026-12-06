@@ -1,0 +1,128 @@
+Pneumonic plague is a severe, rapidly progressing lung infection caused by the gram-negative bacterium Yersinia pestis. It is the rarest (~3% of cases) and deadliest of the three main forms of plague, alongside bubonic (lymph nodes) and septicemic (bloodstream) plague. Symptoms typically appear 1–4 days after exposure (or 3–7 days in secondary cases), beginning abruptly with high fever, chills, headache, myalgia, and weakness. Within 24 hours, it progresses to fulminant pneumonia marked by shortness of breath, chest pain, and a cough producing watery or bloody sputum (hemoptysis), which is highly contagious.
+Pneumonic plague is the only form transmissible directly from person to person via inhaled respiratory droplets. Primary pneumonic plague results from direct inhalation of aerosolized bacteria from infected humans or animals, whereas secondary pneumonic plague develops when untreated bubonic or septicemic infection spreads via the bloodstream to the lungs. Diagnosis relies on testing sputum, blood, or lymph node aspirates via culture, PCR, or rapid F1 antigen assays.
+Y. pestis (order Enterobacterales, family Yersiniaceae) evolved from Yersinia pseudotuberculosis through gene loss and the acquisition of three essential virulence plasmids:
+
+pYV plasmid: Encodes the type III secretion system (T3SS), outer proteins (Yops), and V antigen (LcrV) to suppress host immunity, alongside the yersiniabactin (Ybt) system for iron acquisition.
+pPLA plasmid: Encodes plasminogen activator protease (Pla), which degrades fibrin clots and extracellular matrix to promote rapid tissue invasion.
+pMT1 plasmid: Encodes murine toxin (Ymt) for survival in the flea midgut and the F1 capsule antigen to resist phagocytosis in mammals.
+Additionally, deletion of the PDE and RcsAB repressor genes allows overproduction of cyclic di-GMP, activating the hms operon to form biofilms in the gut of rat fleas (Xenopsylla cheopis), which is critical for vector transmission.
+While vaccines remain under development and are not widely available commercially, prevention relies on strict patient isolation, properly fitted N95 respirators, avoiding infected animals, and 7-day post-exposure prophylaxis with antibiotics. Plague remains endemic among wild rodents in Africa, Asia, and the Americas. Treatment requires immediate administration of antibiotics (such as streptomycin, gentamicin, doxycycline, or fluoroquinolones) within 20–24 hours of symptom onset; without prompt therapy, pneumonic plague is nearly 100% fatal.
+
+Pneumonic plague is significantly more severe and far less common than bubonic plague, which accounts for roughly 80–95% of human plague infections worldwide, whereas primary pneumonic plague represents approximately 3% of cases. Because Yersinia pestis is transmitted directly via respiratory droplets without requiring an arthropod vector, pneumonic outbreaks pose an acute public health risk, particularly in crowded or poorly ventilated settings and during traditional burial practices involving close contact with corpses. Untreated pneumonic plague is almost always fatal (approaching 100%), often within 36 to 48 hours of symptom onset. Even when antimicrobial therapy is initiated, the narrow window for effective intervention and frequent misdiagnosis as common respiratory illnesses keep the case fatality rate between 17% and over 29%.
+Globally, approximately 1,000 to 2,000 human cases of plague (across all forms) and 100 to 200 deaths are reported annually to the World Health Organization, though true incidence is likely higher due to underdiagnosis in remote areas. Endemic foci persist among wild small mammal reservoirs—such as rodents, shrews, and pikas—across parts of Asia, Africa, the Middle East, and the Americas. Most modern human cases occur in Africa (notably Madagascar, which averages roughly 90 cases per year, and the Democratic Republic of the Congo) and Asia, while sporadic cases appear in the western third of North America (averaging fewer than 20 cases annually in the United States) and the Andean region of South America (including Peru, Bolivia, and Ecuador). Human plague can also re-emerge in endemic zones after quiescent periods lasting 30 to 50 years.
+Historically, Y. pestis caused at least three major human pandemics prior to the antibiotic era: the Plague of Justinian in the 6th century AD (estimated at 100 million deaths), the Black Death beginning in the 14th century, and the third plague pandemic, which originated in China in the late 1800s and caused roughly 12 million deaths worldwide by 1930. Some historians and epidemiologists hypothesize that the rapidly spreading pneumonic form was a primary driver behind the Black Death's high mortality, which killed an estimated 25–50 million people—roughly one-third of Europe's population—during the 1300s.
+
+
+== Signs and symptoms ==
+Pneumonic plague is the most rapidly progressing and fatal clinical manifestation of Yersinia pestis infection. Following an incubation period of typically 1–4 days (range 1–7 days) for primary inhalation cases, illness begins abruptly without a prodrome and progresses over two to four days toward respiratory failure and circulatory collapse if untreated, often causing death within 36 to 48 hours.
+
+
+=== Clinical stages ===
+Acute systemic onset (Day 1): Disease begins suddenly with high fever, chills, severe headache, tachycardia, body aches, profound weakness, dizziness, and chest discomfort. Gastrointestinal symptoms—including nausea, vomiting, abdominal pain, and diarrhea—may also appear early, sometimes obscuring the pulmonary diagnosis.
+Pneumonia (Day 2): Within 24 hours of onset, respiratory signs predominate, marked by an increased respiratory rate (tachypnea), worsening chest pain, shortness of breath, and a cough that starts dry before becoming productive. The sputum is initially watery or mucoid with specks of blood, rapidly turning purulent, frothy, and bright pink or red (hemoptysis); this discharge contains massive numbers of bacilli and is highly contagious.
+Terminal cardiopulmonary failure (Days 2–4): Without early antibiotic therapy, infection spreads from localized lobular consolidation to multilobar bronchopneumonia with alveolar fluid accumulation, hemorrhagic necrosis, and pulmonary edema. Patients develop severe respiratory distress, stridor, and cyanosis, culminating in septic shock, disseminated intravascular coagulation (DIC), and death.
+
+
+=== Primary vs. secondary presentation ===
+Primary pneumonic plague: Acquired directly by inhaling infectious respiratory droplets or aerosols. It typically presents with early productive, bloody sputum and segmental lobar consolidation on chest radiography that rapidly becomes multilobar, potentially leaving cavitation and residual scarring in survivors.
+Secondary pneumonic plague: Develops when untreated bubonic plague or septicemic plague spreads through the bloodstream to the lungs. Early stages resemble an interstitial pneumonitis with little sputum production, though chest radiographs consistently reveal alveolar infiltrates and, in more than half of patients, pleural effusions.
+
+
+=== Atypical presentations and complications ===
+Pharyngeal and gastrointestinal plague: Caused by droplet inhalation or eating infected meat, presenting as severe throat inflammation and swollen neck lymph nodes, alongside rare asymptomatic cases.
+Ocular plague: Rare eye infections (keratoconjunctivitis or endophthalmitis) resulting from direct contact or systemic spread.
+Plague meningitis: A severe complication affecting about 6% of septicemic or pneumonic cases (more common in children), marked by fever, neck stiffness, confusion, and spinal fluid changes.
+Bleeding and tissue death: Advanced disease can cause petechiae, ecchymoses, mucosal bleeding, and digital gangrene due to toxins and clotting disorders.
+Pediatric and pregnancy considerations: Children share primary symptoms (fever, vomiting, lethargy) with a higher risk of meningitis, while pregnant patients face risks like placental transmission, miscarriage, or severe bleeding.
+
+
+== Bioweapon ==
+Because pneumonic plague spreads directly from person to person via aerosols and causes rapid mortality, Y. pestis is classified by the Centers for Disease Control and Prevention (CDC) as a Category A bioterrorism agent. A 1970 World Health Organization (WHO) expert committee modeled that releasing 50 kg of aerosolized Y. pestis over a city of 5 million people would cause approximately 150,000 cases of pneumonic plague and 36,000 deaths. An intentional aerosol attack would be expected to produce a sudden, simultaneous cluster of severe primary pneumonic plague cases in otherwise healthy individuals, accompanied by rare primary ocular or pharyngeal presentations.
+Historical uses and development of plague as a biological weapon include:
+
+Siege of Caffa (1346): During the Mongol siege of the Genoese port city of Caffa (modern Feodosia), Tatar forces suffering from plague catapulted infected corpses over the city walls, triggering an epidemic that contributed to the spread of the Black Death.
+World War II (1930s–1940s): Unit 731 of the Imperial Japanese Army conducted human experiments with Y. pestis in Manchuria and dropped plague-infected fleas and contaminated grain over Chinese cities, sparking localized outbreaks.
+Cold War programs: Both the United States and the Soviet Union researched aerosolized Y. pestis weapons; while the U.S. terminated its offensive program in 1970, the Soviet Union stockpiled weaponized liquid and dry aerosol formulations—including antibiotic-resistant and F1-antigen-deficient strains—until at least 1990.
+
+
+== Causes ==
+Pneumonic plague is caused by the bacterium Yersinia pestis, which normally circulates among wild rodents and their fleas. Unlike bubonic plague, which is transmitted through the bite of an infected flea, pneumonic plague directly affects the lungs and is the only form of the disease that can spread from person to person.
+The infection develops through two distinct pathways:
+
+Primary pneumonic plague: Occurs when a person directly inhales infectious respiratory droplets or aerosols coughed out by another infected person or animal.
+Secondary pneumonic plague: Develops as a complication when untreated bubonic or septicemic plague spreads through the bloodstream into the lungs.
+Person-to-person transmission requires close and direct contact with an infected individual, usually within a range of up to two meters. Because the bacteria are expelled in tiny droplets during coughing, the risk of contagion is highest in crowded, poorly ventilated spaces or when caring for a patient without proper respiratory protection.
+Beyond human contact, people can also contract primary pneumonic plague by inhaling aerosols while handling, skinning, or dissecting infected animals—such as wild rodents, rabbits, or domestic cats. Historically, this airborne form of Y. pestis contributed to the rapid spread and high mortality of the Black Death.
+
+
+== Treatment ==
+Pneumonic plague is a medical emergency that requires immediate treatment with antibiotics—ideally within 20 to 24 hours of symptom onset—to prevent death. Because the infection progresses rapidly, medication is started as soon as the disease is suspected, even before laboratory confirmation is complete. Standard antibiotics used to treat the bacterium include streptomycin, gentamicin, tetracyclines (such as doxycycline), fluoroquinolones (such as ciprofloxacin), and chloramphenicol.
+To stop the spread of the disease, infected patients are placed in strict respiratory isolation during the first days of antibiotic therapy. People who have had direct, close contact with an infected patient are given a seven-day course of preventive antibiotics (post-exposure prophylaxis), while healthcare workers and caregivers must wear properly fitted N95 masks and protective gear.
+While standard strains of Y. pestis respond well to antibiotics if caught early, naturally occurring antibiotic-resistant strains have occasionally been identified. Additionally, historical bioweapons research at the Soviet agency Biopreparat in the 1980s developed genetically modified strains combined with toxins or viruses; in such engineered cases, standard antibiotic treatment could worsen a patient's condition by breaking open the bacterial cells and releasing those secondary agents.
+Without prompt antibiotic therapy, the mortality rate of pneumonic plague approaches 100%, often resulting in death within 36 to 48 hours. Historically, before the discovery of antibiotics, survival was extremely rare, though occasional recoveries were recorded during the Black Death, such as that of the Italian chronicler Marcha di Marco Battagli.
+
+
+== Modern outbreaks ==
+Although modern antibiotics and public health surveillance have prevented large-scale pandemics, plague remains endemic among wild rodent populations in rural parts of Africa, Asia, and the Americas. Between 2010 and 2015, the World Health Organization (WHO) recorded 3,248 human cases and 584 deaths globally across all forms of the disease, though true numbers are likely higher because outbreaks frequently occur in remote areas with limited diagnostic access. Annual global notifications declined further between 2019 and 2024 to roughly 200 to 500 confirmed or probable cases per year.
+More than 95% of all modern human cases occur in sub-Saharan Africa, with Madagascar and the Democratic Republic of the Congo consistently reporting the highest incidence. While bubonic plague accounts for the vast majority of sporadic infections, primary and secondary pneumonic outbreaks still emerge periodically—most notably during the 2017 Madagascar epidemic, which involved over 1,800 suspected or confirmed pneumonic cases. Smaller localized clusters or individual pneumonic cases also continue to be documented in western China, the United States, and parts of South America.
+
+
+=== Democratic Republic of the Congo ===
+The northeastern Ituri Province of the Democratic Republic of the Congo (DRC) contains the most active endemic human plague focus in the world, with cases reported annually across roughly 14 of its 36 health zones. Two major pneumonic outbreaks occurred in the northern Orientale Province in 2005 and 2006, resulting in a combined total of 111 deaths; the 2005 cluster among diamond miners in Zobia was initially identified retrospectively through blood sample analysis after the epidemic had spread.
+Between 2019 and 2025, the DRC reported 1,893 suspected or confirmed plague cases and 101 deaths to the World Health Organization—more than any other country. Although most infections in Ituri are bubonic, localized clusters with pulmonary progression continue to emerge, particularly in the Rethy health zone:
+
+2020 Ituri cluster: Between June and July 2020, 45 cases and 9 deaths were recorded in Rethy (out of 64 cases and 14 deaths across five health zones in Ituri), with all fatal cases presenting cough suggestive of secondary pneumonic progression.
+2022–2025 outbreaks: A prolonged outbreak in Rethy from March to July 2022 accounted for 537 suspected cases and 7 deaths, followed by smaller seasonal clusters of suspected bubonic and pneumonic cases in the same zone in 2025.
+Public health responses in the region remain complicated by armed conflict, population displacement, limited personal protective equipment, and overlapping epidemics—including the 2026 Ebola virus disease outbreak centered in Ituri Province.
+
+
+=== India ===
+After nearly three decades without laboratory-confirmed human plague following an outbreak in Karnataka in 1966–1967, the disease re-emerged in India in August–September 1994, starting with bubonic cases in Beed district (Maharashtra) and escalating into a major pneumonic plague outbreak in the western port city of Surat (Gujarat). The 1994 epidemic resulted in 693 suspected or confirmed cases and 56 deaths—all but three in and around Surat—while triggering widespread panic, the exodus of hundreds of thousands of residents, and temporary international flight and trade suspensions. Because early symptoms resembled influenza or bronchitis, over 200 quarantined individuals were later released after testing negative.
+Two smaller, localized outbreaks occurred in northern India's Himalayan region during the 2000s before the country entered a prolonged period without confirmed human cases:
+
+2002 Himachal Pradesh outbreak: In February 2002, a primary pneumonic plague cluster in Hatkoti village (Shimla district) infected 16 people and caused 4 deaths (a 25% case fatality rate). The index patient contracted the infection after skinning a wild cat and transmitted it to relatives and hospital contacts before rapid isolation, fumigation, and antibiotic prophylaxis contained the spread.
+2004 Uttarakhand outbreak: A localized outbreak of eight cases and three deaths was recorded in Dangaud village (Uttarkashi district) in 2004, representing India's last confirmed human plague cluster through 2026.
+
+
+=== China ===
+
+A major epidemic of pneumonic plague occurred in Manchuria from 1910 to 1911, killing approximately 60,000 people. The Qing court dispatched Wu Lien-teh, a Cambridge-educated physician, to direct disease control; he demonstrated that the infection spread via respiratory droplets and designed a multi-layered cotton-and-gauze mask that served as an early precursor to modern respirators. A second Manchurian outbreak in 1920–1921 caused roughly 9,300 deaths.
+Although human plague has been eliminated from most of China, natural reservoirs persist among wild rodents—particularly the Himalayan marmot (Marmota himalayana) and the Mongolian gerbil (Meriones unguiculatus)—across the Tibetan Plateau and northern grasslands. Sporadic human infections typically occur when hunters or herders skin or consume infected marmots, or through contact with infected domestic dogs:
+
+2008–2014 western clusters: Localized pneumonic cases were documented in eastern Tibet in September 2008 (two deaths) and September 2010 (five cases), in Ziketan Town (Qinghai) in August 2009 (12 cases and 3 deaths following exposure to an infected dog, prompting a temporary quarantine of the town), and in Gansu in July 2014 (one fatal case).
+2019–2023 Inner Mongolia and Ningxia cases: In November 2019, two patients from Inner Mongolia were diagnosed with pneumonic plague after being transferred to Beijing for treatment, alongside two unrelated bubonic cases in the same region. Subsequent isolated cases—predominantly bubonic or septicemic with strict contact tracing—were reported in Baotou (Inner Mongolia) in August 2020, in Ningxia in July 2022, and in Xilingol League (Inner Mongolia) in August 2023.
+
+
+=== Peru ===
+Plague was first introduced to Peru in 1903 through northern seaports and became established in rural endemic foci across the northern departments of La Libertad, Lambayeque, Piura, and Cajamarca. Major outbreaks in the late 20th century included an epidemic in 1993–1994 that caused over 1,100 cases and 55 deaths, primarily in Cajamarca and La Libertad.
+In July–August 2010, a notable outbreak occurred in Ascope Province (La Libertad), affecting 31 people: 25 bubonic cases (one death), four primary or secondary pneumonic cases (two deaths, including a nosocomial transmission to a medical resident), and two fatal septicemic cases. Peruvian health authorities implemented quarantine measures, vector control, and temporary screening of agricultural and fishmeal exports from the province to contain the outbreak.
+Between 2011 and 2025, human plague incidence in Peru declined substantially under sustained rodent surveillance and environmental sanitation programs, with sporadic, predominantly bubonic cases continuing to occur mainly in Ascope and neighboring districts of La Libertad (including isolated cases in 2012, 2016, and 2019–2023) and no large-scale pneumonic outbreaks reported through 2026.
+
+
+=== Madagascar ===
+
+Plague is endemic in Madagascar, with seasonal outbreaks typically occurring between September and April in the central highlands, where the black rat (Rattus rattus) serves as the primary reservoir. While most annual cases are bubonic, major pneumonic outbreaks have occurred periodically:
+
+2013–2014 outbreaks: In November–December 2013, a cluster beginning in Mandritsara district infected at least 89 people and caused 39 deaths, with a high proportion involving secondary or primary pneumonic transmission. A larger seasonal wave from August 2014 to February 2015 resulted in 263 cases and 71 deaths across 16 districts, including cases in the capital, Antananarivo.
+2017 urban pneumonic epidemic: Between August and November 2017, Madagascar experienced its largest modern urban pneumonic plague epidemic, affecting major cities such as Antananarivo and the port city of Toamasina. Of 2,417 notified cases (and 209 deaths), 1,878 (78%) were clinically classified as pneumonic plague; rapid diagnostic testing, polymerase chain reaction (PCR) confirmation by the Institut Pasteur de Madagascar, contact tracing, and mass antibiotic distribution contained the outbreak by late November 2017.
+2021–2026 seasonal activity: Following the 2017 epidemic, Madagascar has continued to report annual seasonal clusters—including a notable pneumonic outbreak in Itasy region in August–September 2021 (22 suspected or confirmed pneumonic cases and 8 deaths) and recurring seasonal cases primarily in the central highlands through 2026.
+ref>
+
+
+=== United States ===
+Plague was first introduced to the United States around 1900 via rat-infested steamships arriving at Pacific ports, spreading from urban coastal areas into wild rodent populations across the western states. Between 1970 and 2020, 496 human cases of plague (across all clinical forms) were reported in the country—an average of roughly seven cases per year, concentrated primarily in northern New Mexico, northern Arizona, southern Colorado, California, southern Oregon, and far western Nevada. While most U.S. infections are bubonic, notable primary and secondary pneumonic events include:
+
+1924 Los Angeles epidemic: In the autumn of 1924, an outbreak in Los Angeles resulted in 37 cases and 30 deaths, marking the last major urban pneumonic plague epidemic in the United States.
+2007 Grand Canyon case: On 2 November 2007, National Park Service wildlife biologist Eric York died of primary pneumonic plague in Grand Canyon National Park after performing an unprotected necropsy on an infected cougar.
+2014 Colorado cluster: In July 2014, four people in Adams County, Colorado, contracted pneumonic plague after exposure to an infected pet pit bull (which had likely acquired the bacteria from prairie dogs); the cluster included human-to-human transmission to a close contact and represented the first documented person-to-person spread in the United States since 1924, though all four patients survived.
+2025 Arizona fatality: In July 2025, a resident of Coconino County near Flagstaff, Arizona, died of pneumonic plague, marking the first recorded fatal pneumonic plague case in the United States since 2007.
+
+
+== 2026 Irkutsk laboratory incident ==
+
+In early October 2026, the death of a 28-year-old laboratory technician, Daria Shipilova, at the Irkutsk Anti-Plague Research Institute of Siberia and the Far East triggered widespread public alarm, quarantines, and conflicting official statements across Russia's Irkutsk Oblast. According to local media reports, Shipilova had allegedly broken a test tube containing live Yersinia pestis samples while working at the facility. She was admitted to a district hospital in Shelekhov with severe pneumonia symptoms, placed on mechanical ventilation, and died on 2 October 2026.
+The death prompted immediate containment measures in Shelekhov and neighboring Irkutsk:
+
+Quarantines and contact tracing: Health authorities placed the Shelekhov district hospital under quarantine and identified at least 197 close contacts—including over 100 individuals isolated in hospital wards—for daily medical observation and laboratory testing. Several hospitals in Irkutsk, including the regional children's clinical hospital, instituted three-week quarantines, public events in the city were cancelled, and the local Irkutsk Aluminum Plant introduced temporary mask mandates for workers.
+Public panic and conflicting official statements: Confusion over the cause of death fueled local panic and misinformation on social media. On 2 October, Alexei Tsydenov, head of the neighboring Republic of Buryatia, initially wrote on social media that Shipilova had died of plague before editing his post to add the word "possibly" while denying any outbreak in his region. Similarly, municipal authorities in Baykalsk published—and within two hours deleted—an online warning advising residents to avoid traveling to Shelekhov due to an unofficial report of confirmed plague, while pro-Kremlin broadcaster REN TV removed several Telegram posts about the hospitalizations.
+Official investigation and resolution: On 4 October, Irkutsk Oblast Governor Igor Kobzev and Russia's consumer health watchdog Rospotrebnadzor officially stated that Shipilova had died of "pneumonia of unknown origin" and claimed that laboratory samples showed no pathogens linked to her occupational duties. On 6 October, Russian health authorities announced that epidemiological checks were complete, reporting that all 197 monitored contacts had tested negative and showed no signs of illness, and that no human plague outbreak had occurred in the region.

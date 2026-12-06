@@ -1,0 +1,20 @@
+A Klatskin tumor (or hilar cholangiocarcinoma) is a cholangiocarcinoma (cancer of the biliary tree) occurring at the confluence of the right and left hepatic bile ducts. The disease was named after Gerald Klatskin, who in 1965 described 15 cases and found some characteristics for this type of cholangiocarcinoma.
+
+
+== Cause ==
+The cause of cholangiocarcinoma has not been defined. A number of pathologic conditions, however, resulting in either acute or chronic biliary tract epithelial injury may predispose to malignant change. Primary sclerosing cholangitis, an idiopathic inflammatory condition of the biliary tree, has been associated with the development of cholangiocarcinoma in up to 40% of patients. Congenital biliary cystic disease, such as choledochal cysts or Caroli's disease, has also been associated with malignant transformation in up to 25% of cases. These conditions appear to be related to an anomalous pancreatico-biliary duct junction and, perhaps, are related to the reflux of pancreatic secretions into the bile duct. Chronic biliary tract parasitic infection, seen commonly in Southeast Asia due to Clonorchis sinensis and Opisthorchis viverrini, has also been identified as a risk factor. Although gallstones and cholecystectomy are not thought to be associated with an increased incidence of cholangiocarcinoma, hepatolithiasis and choledocholithiasis may predispose to malignant change. Further, industrial exposure to asbestos and nitrosamines, and the use of the radiologic contrast agent, Thorotrast (thorium dioxide), are considered to be risk factors for the development of cholangiocarcinoma.
+
+
+== Diagnosis ==
+Levels of the tumor markers carbohydrate antigen 19-9 (CA 19–9), carcinoembryonic antigen (CEA) and CA 125 are abnormally high in the bloodstreams of patients with intrahepatic cholangiocarcinoma and Klatskin tumor. The serum CA 19–9 in particular may be very high. The ultrasonography (and the use of Doppler modes) permit definitive diagnosis of a large number of lesions and the involvement of hepatic hilum, but it is less sensitive than CT or MRI in detecting focal lesions. Ultrasonography always detects dilatation of the bile ducts, but more rarely the tumor itself.
+Magnetic resonance cholangiopancreatography (MRCP) is a good non-invasive alternative to these other procedure. This technique demonstrates hepatic parenchyma and it's accurate for detecting nodular carcinomas and infiltrating lesions.
+
+
+== Treatment ==
+
+Because of their location, these tumors tend to become symptomatic late in their development and therefore are not usually resectable at the time of presentation. Complete resection of the tumor, especially in early-stage disease, offers hope of long-term survival. However, patients that are candidates for resectability are few and moreover many of these patients will have a relapse despite apparent removal of the tumor. The type of surgery and the extent of the resection depend on the location of the tumor and the degree of extension. In some cases, the obstructive jaundice may present early and compel the patient to seek help. More often, liver resection is not a viable option because many patients are of advanced age, have multiple co-pathologies and are therefore at high risk.
+Of late there has been renewed interest in liver transplantation from deceased donors along with add on therapy. Prognosis remains poor.
+
+
+== Epidemiology ==
+Approximately 15,000 new cases of liver and biliary tract carcinoma are diagnosed annually in the United States, with roughly 10% of these cases being Klatskin tumors. Cholangiocarcinoma accounts for approximately 2% of all cancer diagnoses, with an overall incidence of 1.2/100,000 individuals. Two-thirds of cases occur in patients over the age of 65, with a nearly ten-fold increase in patients over 80 years of age. The incidence is similar in both men and women.

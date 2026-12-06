@@ -1,0 +1,41 @@
+Cri du chat syndrome is a rare genetic disorder due to a partial chromosome deletion on chromosome 5. Its name is a French term ("cat-cry" or "call of the cat") referring to the characteristic cat-like cry of affected children. It was first described by Jérôme Lejeune in 1963. The condition affects an estimated 1 in 22,000 live births across all ethnicities and is more common in females by a 4:3 ratio.
+
+
+== Signs and symptoms ==
+The syndrome gets its name from the characteristic cry of affected infants, which is similar to that of a meowing kitten, due to problems with the larynx and nervous system. About one third of children lose the cry by age of 2 years. Other symptoms of cri du chat syndrome may include:
+
+feeding problems because of difficulty in swallowing and sucking
+mutism
+low birth weight and poor growth
+severe cognitive, speech and motor disabilities
+behavioural problems such as hyperactivity, aggression, outbursts and repetitive movements
+unusual facial features, which may change over time
+excessive drooling
+small head (microcephaly) and jaw (micrognathism)
+widely-spaced eyes (hypertelorism)
+skin tags in front of ears
+laryngomalacia
+
+Other common findings include hypotonia, a round face with full cheeks, epicanthal folds, down-slanting palpebral fissures (eyelids), strabismus, flat nasal bridge, down-turned mouth, low-set ears, short fingers, single palmar creases and cardiac defects (e.g., ventricular septal defect, atrial septal defect, patent ductus arteriosus, tetralogy of Fallot). Infertility is not associated with Cri du chat.
+It has also been observed that people with the condition have difficulties communicating. While levels of proficiency can range from a few words to short sentences, it is often recommended by medical professionals for the child to undergo some sort of speech therapy/aid with the help of a professional.
+Less frequently encountered findings include cleft lip and palate, preauricular tags and fistulas, thymic dysplasia, intestinal malrotation, megacolon, inguinal hernia, dislocated hips, cryptorchidism, hypospadias, rare renal malformations (e.g., horseshoe kidneys, renal ectopia or agenesis, hydronephrosis), clinodactyly of the fifth fingers, talipes equinovarus, pes planus, syndactyly of the second and third fingers and toes, hirsutism in females, oligosyndactyly and hyper extensible joints. The syndrome may also include various dermatoglyphics, including transverse flexion creases, distal axial triradius, increased whorls and arches on digits and a single palmar crease.
+Late childhood and adolescence findings include significant intellectual disability, microcephaly, coarsening of facial features, prominent supraorbital ridges, deep-set eyes, hypoplastic nasal bridge, severe malocclusion and scoliosis.
+Affected females reach puberty, develop secondary sex characteristics and menstruate at the usual time. The genital tract is usually normal in females, except for a report of a bicornuate uterus. In males, testes are often small, but spermatogenesis is thought to be normal.
+Exceptionally, some with Cri du chat are very high-functioning and do not seem very different from developmentally typical individuals, with mostly the exception of mild learning difficulties, and do not have speech difficulties, although they may have milder facial features and a high-pitched voice due to their condition.
+
+
+== Genetics ==
+Cri du chat syndrome is due to a partial deletion of the short arm of chromosome number 5, also called "5p monosomy" or "partial monosomy". Most cases result from a sporadic, or randomly occurring, de novo deletion. The remaining 10–15% are due to unequal segregation of a parental unbalanced translocation where the 5p monosomy is often accompanied by a trisomic portion of the genome. These individuals may have more severe disease than those with isolated monosomy of 5p. A recent study suggests this may not be the case where a trisomy of chromosome 4q is involved.
+Half of cases involve total loss of the most distal 10–20% of the material on the short arm. Fewer than 10% of cases have other rare cytogenetic aberrations (e.g., interstitial deletions, mosaicisms, rings and de novo translocations). The deleted chromosome 5 is paternal in origin in about 80% of de novo cases. Loss of a small region in band 5p15.2 (cri du chat critical region) correlates with all the clinical features of the syndrome with the exception of the catlike cry and speech delay, which map to band 5p15.3 (catlike critical region). The results suggest that 2 noncontiguous critical regions contain genes involved in this condition's cause. Two genes in these regions, Semaphorine F (SEMA5A) and delta-catenin (CTNND2), are potentially involved in cerebral development. The deletion of the human telomerase reverse transcriptase (hTERT) gene localized in 5p15.33 may contribute to the phenotypic changes of cri du chat syndrome.
+
+
+== Diagnosis ==
+Diagnosis is based on the distinctive cry and accompanying physical problems. These common symptoms are quite easily observed in infants. Affected children are typically diagnosed by a doctor at birth. Genetic counseling and genetic testing may be offered to families with individuals who have cri du chat syndrome. Prenatally the deletion of the cri du chat related region in the p arm of chromosome 5 can be detected from amniotic fluid or chorionic villi samples with BACs-on-Beads technology. G-banded karyotype of a carrier is also useful.
+
+
+== Treatment ==
+There is not a specific way to treat the condition as the brain damage caused by this condition occurs in the early stages of embryo development. Intensive treatment is rarely needed in infants and they can be treated in neonatal pathology departments. Children may be treated by speech, physical and occupational therapists. If infants have difficulty in suction or swallowing, then speech therapy should begin in the first weeks of life. Heart abnormalities often require surgical correction and specialist attention.
+
+
+== Prognosis ==
+Once the child has survived the first few years of life, the prognosis is good and the mortality level is low. In a series of case reports, the mortality rate was about 10%, with 75% of deaths occurring within 3 months of birth, and 90% within the 1st year.

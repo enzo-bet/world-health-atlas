@@ -1,0 +1,21 @@
+Penitrem A (tremortin) is an indole-diterpenoid mycotoxin produced by certain species of Aspergillus, Claviceps, and Penicillium, which can be found growing on various plant species such as ryegrass. Penitrem A is one of many secondary metabolites following the synthesis of paxilline in Penicillium crostosum. Penitrem A poisoning in humans and animals usually occurs through the consumption of foods inhabited by penitrem producing fungi. In humans, penitrem A poisoning has been associated with severe tremors, hyperthermia, nausea/vomiting, diplopia, and bloody diarrhea. In animals, symptoms of penitrem A poisoning has been associated with symptoms ranging from tremors, seizures, and hyperthermia to ataxia and nystagmus.
+Roquefortine C has been commonly detected in documented cases of penitrem A poisoning, making it a possible biomarker for diagnoses.
+
+
+== Mechanism of action ==
+Penitrem A impairs GABAergic amino acid neurotransmission and antagonizes high-conductance Ca2+-activated potassium channels in both humans and animals. Impairment of the GABAergic amino acid neurotransmission comes with the spontaneous release of the excitatory amino acids glutamate and aspartate as well as the inhibitory neurotransmitter γ-aminobutyric acid (GABA). The sudden release of these neurotransmitters results in imbalanced GABAergic signalling, which gives rise to neurological disorders such as the tremors associated with penitrem A poisoning.
+Penitrem A also induces the production of reactive oxygen species (ROS) in the neutrophil granulocytes of humans and animals. Increased ROS production results in tissue damage in the brain and other afflicted organs as well as hemorrhages in acute poisonings.
+
+
+== Synthesis ==
+In Penicillium crustosum, synthesis of penitrem A and other secondary metabolites follows the synthesis of paxilline. Synthesis of penitrem A involves six oxidative-transformation enzymes (four cytochrome P450 monooxygenases and two flavin adenine dinucleotide (FAD)-dependent monooxygenases), two acetyltransferases, one oxidoreductase, and one prenyltransferase. These enzymes are encoded by a cluster of genes used in paxilline synthesis and penitrem A-F synthesis. The pathway is described below:
+
+Oxidoreductase catalyzes the reduction of paxilline's ketone and also adds a dimethylallyl group to its aromatic ring.
+Acetyltransferases catalyze the removal of the intermediate's lower right-hand hydroxyl group and reduce of one of the nearby methyl groups to a methylene group.
+Oxidative-transformation enzyme catalyzes the addition of a hydroxyl group to the intermediate's dimethylallyl group. The dimethylallyl's double bond migrates down one carbon.
+Prenyltransferase catalyzes the formation of a dimethyl-cyclopentane and a cyclobutane using the intermediate's aromatic ring-alcohol group.
+Oxidative-transformation enzyme catalyzes the formation of a methylenecyclohexane using the intermediate's dimethyl-cyclopentane, forming secopenitrem D.
+Oxidative-transformation enzyme catalyzes the formation of a cyclooctane using cyclobutane's alcohol group and the carbon joining secopenitrem D's cyclohexane and cyclopentane, forming penitrem D.
+Oxidative-transformation enzyme catalyzes the addition a chlorine atom at penitrem D's aromatic ring, forming penitrem C.
+Oxidative-transformation enzyme catalyzes the formation of an epoxide ring at penitrem C's oxane-double bond, forming penitrem F.
+Oxidative-transformation enzyme catalyzes the addition of a hydroxyl group at the carbon joining penitrem F's methylenecyclohexane and cyclobutane, forming penitrem A.

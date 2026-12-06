@@ -1,0 +1,26 @@
+Sertoli–Leydig cell tumour is a group of tumors composed of variable proportions of Sertoli cells, Leydig cells, and in the case of intermediate and poorly differentiated neoplasms, primitive gonadal stroma and sometimes heterologous elements. The tumor secretes testosterone. It is a member of the sex cord-stromal tumour group of ovarians and testicular tumors.
+The tumour mainly occurs in early adulthood (not seen in newborn), is rare, comprising less than 1% of testicular tumours. While the tumour can occur at any age, it occurs most often in young adults.
+The tumour is even rarer in the ovary, comprising less than 0.5% of ovarian tumors. It mainly occurs in early adulthood, specifically the second and third decades of life. 2011 studies have shown that many cases of Sertoli–Leydig cell tumor of the ovary are caused by germline mutations in the DICER1 gene. These hereditary cases tend to be younger, often have a multinodular thyroid goiter and there may be a personal or family history of other rare tumors such as pleuropulmonary blastoma, Wilms tumor and cervical rhabdomyosarcoma.
+Closely related terms include arrhenoblastoma and androblastoma. Both terms are classified under Sertoli–Leydig cell tumour in MeSH. The word stems arrheno- and andro- both mean "male".
+
+
+== Signs and symptoms ==
+Due to excess testosterone secreted by the tumour, one-third of adult females present with a recent history of progressive masculinization.  Masculinization is preceded by anovulation, oligomenorrhoea, amenorrhoea and defeminization.  Additional signs include acne and hirsutism, voice deepening, clitoromegaly, temporal hair recession, and an increase in musculature.  Serum testosterone level is high.
+
+
+== Cause ==
+The exact cause of Sertoli–Leydig cell tumour is not known.
+Research studies seem to indicate that certain genetic mutations (in the DICER1 gene) may play a role in many cases.
+
+
+== Diagnosis ==
+Presence of an ovarian tumour plus hormonal disturbances suggests a Sertoli–Leydig cell tumour.  However, hormonal disturbance is present in only two-thirds of cases.  A conclusive diagnosis is made via histology, as part of a pathology report made during or after surgery.  See also sex cord–gonadal stromal tumour.
+
+
+=== Classification ===
+The tumour is subdivided into many different subtypes.  The most typical is composed of tubules lined by Sertoli cells and interstitial clusters of Leydig cells.
+
+
+== Treatment ==
+The usual treatment is surgery.  The surgery usually is a fertility-sparing unilateral salpingo-oophorectomy.  For malignant tumours, the surgery may be radical and usually is followed by adjuvant chemotherapy, sometimes by radiation therapy.  In all cases, initial treatment is followed by surveillance.  Because in many cases Sertoli–Leydig cell tumour does not produce elevated tumour markers, the focus of surveillance is on repeated physical examination and imaging. Given that many cases of Sertoli–Leydig cell tumor of the ovary are hereditary, referral to a clinical genetics service should be considered.
+The prognosis is generally good as the tumour tends to grow slowly and usually is benign: 25% are malignant.  For malignant tumours with undifferentiated histology, prognosis is poor.

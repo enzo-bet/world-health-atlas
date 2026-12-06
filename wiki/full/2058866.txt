@@ -1,0 +1,13 @@
+Annonacin is a chemical compound with neurotoxic effects in vitro. It is found in some fruits, such as the paw paw, custard apples, soursop, and others from the family Annonaceae. It is a member of the class of compounds known as acetogenins.
+
+
+== Traditional medicine ==
+
+Historically, plants and fruits of Annonaceae (particularly Annona muricata and Annona squamosa) have been consumed in various forms throughout the Caribbean, usually as hot water extracts of leaves. These annonacin-containing herbal teas are thought to be useful in folk medicine. On the Caribbean island of Guadeloupe, such teas are consumed mainly for their sedative qualities. Use of annonacin products in Guadeloupe often lasts from early childhood through old age, and daily consumption is not uncommon.
+It was discovered in Guadeloupe that atypical Parkinsonism was predominant in elderly males, who regularly consume annonacin-containing herbal teas. Of 87 people with Parkinsonism transferred to one clinic between 1996 and 1998, 25% had Parkinson's, while 36% had progressive supranuclear palsy and 39% had atypical Parkinsonism.
+
+
+== Neurotoxicity ==
+Annonacin is a disabling and potentially lethal neurotoxin. Like other acetogenins, it is a mitochondrial complex I (NADH-dehydrogenase) inhibitor, as determined in vitro. As NADH-dehydrogenase is responsible for the conversion of NADH to NAD+ as well as the establishment of a proton gradient in the mitochondria, annonacin disables the ability of a cell to generate ATP through oxidative phosphorylation, leading to apoptosis.
+In vitro, the LC50 of annonacin is 0.018 μM to dopaminergic neurons, and by experimental interpretation, damage to these neurons appears to cause the neurodegenerative effects of the toxin. Annonacin is 100 times more toxic than 1-methyl-4-phenylpyridinium (MPP+), another potent mitochondrial complex I inhibitor. Compared to MPP+, annonacin produces a wider and more dramatic loss of neurons, not only in the nigro-striatal system, but in the basal ganglia and brainstem nuclei as well.
+Annonacin has been linked to the abnormally high incidence of progressive supranuclear palsy and atypical Parkinsonism in the Caribbean island of Guadeloupe where consumption of fruits, such as the soursop (Annona muricata), is common. An average-sized soursop fruit contains 15 mg of annonacin.

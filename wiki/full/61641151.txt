@@ -1,0 +1,29 @@
+Cyfluthrin is a pyrethroid insecticide and common household pesticide. It is a complex organic compound and the commercial product is sold as a mixture of isomers. Like most pyrethroids (MoA 3a), it is highly toxic to fish and invertebrates, but it is far less toxic to humans. It is generally supplied as a 10–25% liquid concentrate for commercial use and is diluted prior to spraying onto agricultural crops and outbuildings.
+
+
+== Preparation ==
+Cyfluthrin can be synthesized from 5-methyl- or 5-carboxy-2-fluorobromobenzene.
+
+
+== Properties ==
+Cyfluthrin is a flammable solid that is colorless in its pure form but otherwise brown, and is practically insoluble in water. The commercial product is often a brownish, oily liquid with an aromatic odor. In water and air, it degrades via 4-fluoro-3-phenoxybenzaldehyde to 4-fluoro-3-phenoxybenzoic acid.
+
+
+=== Stereoisomerism ===
+Commercial cyfluthrin consists of a mixture of four diastereomeric pairs of enantiomers (i.e., eight isomers), comprising two pairs of cis isomers and two pairs of trans isomers. Cyfluthrin is typically produced with a purity of 92% (total of all isomers), and six additional impurities can be identified.
+Unlike cyfluthrin, beta-cyfluthrin consists of only two pairs of enantiomers.
+
+
+== Uses ==
+Cyfluthrin is used as an active ingredient in plant protection products and wood preservatives and belongs to the pyrethroid group.
+
+
+== Safety ==
+In rats, the LD50s for cyfluthrin are 500, 800 (oral), and 600 (skin) mg/kg. Excessive exposure can cause nausea, headache, muscle weakness, salivation, shortness of breath and seizures. In humans, it is deactivated by enzymatic hydrolysis to several carboxylic acid metabolites, whose urinary excretion half-lives are in a range of 5–7 hours. Worker exposure to the chemical can be monitored by measurement of the urinary metabolites, while severe overdosage may be confirmed by quantification of cyfluthrin in blood or plasma.
+Health and safety risks are controlled by right to know laws that exist in most developed countries. Cyfluthrin is regulated in the US by the EPA.
+
+
+== Approval ==
+Cyfluthrin was first approved in the United States in 1981.It is not approved in EU member states, including Germany and Austria. No pesticides containing this active ingredient are available in Switzerland either. Nevertheless, cyfluthrin may be manufactured in the EU for export.
+Beta-cyfluthrin was approved as an active ingredient in many EU countries, including Austria and Germany. Its approval expired on October 31, 2020, due to various concerns raised by the European regulatory authority, including its use in greenhouses for tomato cultivation and the sowing of beet seeds treated with beta-cyfluthrin. No plant protection products containing beta-cyfluthrin are available on the Swiss market.
+The European Pharmacopoeia sets the limit for cyfluthrin residues in herbal drugs at 0.1 mg·kg−1, i.e., 0.1 ppm.

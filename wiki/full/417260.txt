@@ -1,0 +1,48 @@
+Apamin is an 18 amino acid globular peptide neurotoxin found in apitoxin (bee venom).  Dry bee venom consists of 2–3% of apamin. Apamin selectively blocks SK channels, a type of Ca2+-activated K+ channel expressed in the central nervous system. Toxicity is caused by only a few amino acids, in particular cysteine1, lysine4, arginine13, arginine14 and histidine18. These amino acids are involved in the binding of apamin to the Ca2+-activated K+ channel. Due to its specificity for SK channels, apamin is used as a drug in biomedical research to study the electrical properties of SK channels and their role in the afterhyperpolarizations occurring immediately following an action potential.
+
+
+== Origin ==
+The first symptoms of apitoxin (bee venom), that are now thought to be caused by apamin, were described back in 1936 by Hahn and Leditschke. Apamin was first isolated by Habermann in 1965 from Apis mellifera, the Western honey bee. Apamin was named after this bee. Bee venom contains many other compounds, like histamine, phospholipase A2, hyaluronidase, MCD peptide, and the main active component melittin. Apamin was separated from the other compounds by gel filtration and ion exchange chromatography.
+
+
+== Structure and active site ==
+Apamin is a polypeptide possessing an amino acid sequence of H-Cys-Asn-Cys-Lys-Ala-Pro-Glu-Thr-Ala-Leu-Cys-Ala-Arg-Arg-Cys-Gln-Gln-His-NH2 (one-letter sequence CNCKAPETALCARRCQQH-NH2, with disulfide bonds between Cys1-Cys11 and Cys3-Cys15). Apamin is very rigid because of the two disulfide bridges and seven hydrogen bonds. The three-dimensional structure of apamin has been studied with several spectroscopical techniques: HNMR, Circular Dichroism, Raman spectroscopy, FT-IR. The structure is presumed to consist of an alpha-helix and beta-turns, but the exact structure is still unknown.
+By local alterations it is possible to find the amino acids that are involved in toxicity of apamin. It was found by Vincent et al. that guanidination of the ε-amino group of lysine4 does not decrease toxicity. When the ε-amino group of lysine4 and the α-amino group of cysteine1 are acetylated or treated with fluorescamine, toxicity decreases with a factor of respectively 2.5 and 2.8. This is only a small decrease, which indicates that neither the ε-amino group of lysine4 nor the α-amino group of cysteine1 is essential for the toxicity of apamin. Glutamine7 was altered by formation of an amide bond with glycine ethyl ester, this resulted in a decrease in toxicity of a factor 2.0. Glutamine7 also doesn't appear to be essential for toxicity. When histidine18 is altered by carbethoxylation, toxicity decreases only by a factor 2.6. But when histidine18, the ε-amino group of lysine4 and the α-amino group of cysteine1 all are carbethoxylated and acetylated toxicity decreases drastically. This means that these three amino acids are not essential for toxicity on their own, but the three of them combined are. Chemical alteration of arginine13 and arginine14 by treatment of 1,2-cyclohexanedione and cleavage by trypsin decreases toxicity by a factor greater than 10. The amino acids that cause toxicity of apamin are cysteine1, lysine4, arginine13, arginine14 and histidine18.
+
+
+== Toxicodynamics ==
+Apamin is the smallest neurotoxin polypeptide known, and the only one that passes the blood-brain barrier. Apamin thus reaches its target organ, the central nervous system. Here it inhibits small-conductance Ca2+-activated K+ channels (SK channels) in neurons. These channels are responsible for the afterhyperpolarizations that follow action potentials, and therefore regulate the repetitive firing frequency.
+Three different types of SK channels show different characteristics. Only SK2 and SK3 are blocked by apamin, whereas SK1 is apamin insensitive. SK channels function as a tetramer of subunits. Heteromers have intermediate sensitivity. SK channels are activated by the binding of intracellular Ca2+ to the protein calmodulin, which is constitutively associated to the channel. Transport of potassium ions out of the cell along their concentration gradient causes the membrane potential to become more negative. The SK channels are present in a wide range of excitable and non-excitable cells, including cells in the central nervous system, intestinal myocytes, endothelial cells, and hepatocytes.
+Binding of apamin to SK channels is mediated by amino acids in the pore region as well as extracellular amino acids of the SK channel. It is likely that the inhibition of SK channels is caused by blocking of the pore region, which hinders the transport of potassium ions. This will increase the neuronal excitability and lower the threshold for generating an action potential. Other toxins that block SK channels are tamapin and scyllatoxin.
+
+
+== Toxicokinetics ==
+The kinetics of labeled derivatives of apamin were studied in vitro and in vivo in mice by Cheng-Raude et al. This shed some light on the kinetics of apamin itself. The key organ for excretion is likely to be the kidney, since enrichment of the labeled derivatives was found there. The peptide apamin is small enough to pass the glomerular barrier, facilitating renal excretion. The central nervous system, contrarily, was found to contain only very small amounts of apamin. This is unexpected, as this is the target organ for neurotoxicity caused by apamin. This low concentration thus appeared to be sufficient to cause the toxic effects.
+However, these results disagree with a study of Vincent et al. After injection of a supralethal dose of radioactive acetylated apamin in mice, enrichment was found in the spinal cord, which is part of the target organ. Some other organs, including kidney and brain, contained only small amounts of the apamin derivative.
+
+
+== Symptoms ==
+Symptoms following bee sting may include:
+
+Local effects: burning or stinging pain, swelling, redness.
+Severe systemic reactions: swelling of the tongue and throat, difficulty breathing, and shock.
+Development of optic neuritis and atrophy.
+Atrial fibrillation, cerebral infarction, acute myocardial infarction, Fisher's syndrome, acute inflammatory polyradiculopathy (Guillain–Barré syndrome), claw hand (through a central action of apamin on the spinal cord and a peripheral action in the form of median and ulnar neuritis, causing spasms of the long flexors in the forearm).
+Patients poisoned with bee venom can be treated with anti-inflammatory medication, antihistamines and oral prednisolone.
+Apamin is an element in bee venom. A person can come into contact with apamin through bee venom, so the symptoms that are known are not caused by apamin directly, but by the venom as a whole. Apamin is the only neurotoxin acting purely on the central nervous system. The symptoms of apamin toxicity are not well known, because people are not easily exposed to the toxin alone.
+Through research about the neurotoxicity of apamin some symptoms were discovered. In mice, the injection of apamin produces convulsions and long-lasting spinal spasticity. Also, it is known that the polysynaptic spinal reflexes are disinhibited in cats. Polysynaptic reflex is a reflex action that transfers an impulse from a sensory neuron to a motor neuron via an interneuron in the spinal cord. In rats, apamin was found to cause tremor and ataxia, as well as dramatic haemorrhagic effects in the lungs.
+Furthermore, apamin has been found to be 1000 times more efficient when applied into the ventricular system instead of the peripheral nervous system. The ventricular system is a set of structures in the brain containing cerebrospinal fluid. The peripheral nervous system contains the nerves and ganglia outside of the brain and spinal cord. This difference in efficiency can easily be explained. Apamin binds to the SK channels, which differ slightly in different tissues. So apamin binding is probably stronger in SK channels in the ventricular system than in other tissues.
+
+
+== Toxicity rates ==
+In earlier years it was thought that apamin was a rather nontoxic compound (LD50 = 15 mg/kg in mice) compared to the other compounds in bee venom.  The current lethal dose values of apamin measured in mice are given below. There are no data known specific for humans.
+Intraperitoneal (mouse) LD50: 3.8 mg/kg
+Subcutaneous (mouse) LD50: 2.9 mg/kg
+Intravenous (mouse) LD50: 4 mg/kg
+Intracerebral (mouse) LD50: 1800 ng/kg
+Parenteral (mouse) LD50: 600 mg/kg
+
+
+== Therapeutic use ==
+Recent studies have shown that SK channels do not only regulate afterhyperpolarization, they also have an effect on synaptic plasticity. This is the activity-dependent adaptation of the strength of synaptic transmission. Synaptic plasticity is an important mechanism underlying learning and memory processes. Apamin is expected to influence these processes by inhibiting SK channels. It has been shown that apamin enhances learning and memory in rats and mice. This may provide a basis for the use of apamin as a treatment for memory disorders and cognitive dysfunction. However, due to the risk of toxic effects, the therapeutic window is very narrow.
+SK channel blockers may have a therapeutic effect on Parkinson's disease. Dopamine, which is depleted in this disease, will be released from midbrain dopaminergic neurons when these SK channels are inhibited. SK channels have also been proposed as targets for the treatment of epilepsy, emotional disorders and schizophrenia.

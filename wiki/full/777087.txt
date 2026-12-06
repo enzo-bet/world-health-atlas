@@ -1,0 +1,134 @@
+Echinococcosis is a parasitic disease caused by tapeworms of the Echinococcus type. The two main types of the disease are cystic echinococcosis and alveolar echinococcosis. Less common forms include polycystic echinococcosis and unicystic echinococcosis.
+The disease often starts without symptoms and this may last for years. The symptoms and signs that occur depend on the cyst's location and size. Alveolar disease usually begins in the liver but can spread to other parts of the body, such as the lungs or brain. When the liver is affected, the patient may experience abdominal pain, weight loss, along with yellow-toned skin discoloration from developed jaundice. Lung disease may cause pain in the chest, shortness of breath, and coughing.
+The infection is spread when food or water that contains the eggs of the parasite is ingested or by close contact with an infected animal. The eggs are released in the stool of meat-eating animals that are infected by the parasite. Commonly infected animals include dogs, foxes, and wolves. For these animals to become infected they must eat the organs of an animal that contains the cysts such as sheep or rodents. The type of disease that occurs in human patients depends on the type of Echinococcus causing the infection. Diagnosis is usually by ultrasound though computer tomography (CT) or magnetic resonance imaging (MRI) may also be used. Blood tests looking for antibodies against the parasite may be helpful as may biopsy.
+Prevention of cystic disease is by treating dogs that may carry the disease and vaccination of sheep. Treatment is often difficult. The cystic disease may be drained through the skin, followed by medication. Sometimes this type of disease is just watched. The alveolar form often requires surgical intervention, followed by medications. The medication used is albendazole, which may be needed for years. The alveolar disease may result in death.
+The disease occurs in most areas of the world and currently affects about one million people. In some areas of South America, Africa, and Asia, up to 10% of certain populations are affected. In 2015, the cystic form caused about 1,200 deaths; down from 2,000 in 1990. The economic cost of the disease is estimated to be around US$3 billion a year. It is classified as a neglected tropical disease (NTD) and belongs to the group of diseases known as helminthiases (worm infections). It can affect other animals such as pigs, cows and horses.
+Terminology used in this field is crucial since echinococcosis requires the involvement of specialists from nearly all disciplines. In 2020, an international effort of scientists, from 16 countries, led to a detailed consensus on terms to be used or rejected for the genetics, epidemiology, biology, immunology, and clinical aspects of echinococcosis.
+
+
+== Signs and symptoms ==
+
+In the human manifestation of the disease, E. granulosus, E. multilocularis, E. oligarthrus and E. vogeli is localized in the liver (in 75% of cases), the lungs (in 5–15% of cases), and other organs in the body such as the spleen, brain, heart, and kidneys (in 10–20% of cases). In people who are infected with E. granulosus and therefore have cystic echinococcosis, the disease develops as a slow-growing mass in the body. These slow-growing masses, often called cysts, are also found in people who are infected with alveolar and polycystic echinococcosis.
+The cysts found in those with cystic echinococcosis are usually filled with a clear fluid called hydatid fluid, are spherical, typically consist of one compartment, and are usually only found in one area of the body. While the cysts found in those with alveolar and polycystic echinococcosis are similar to those found in those with cystic echinococcosis, the alveolar and polycystic echinococcosis cysts usually have multiple compartments and have infiltrative as opposed to expansive growth.
+Depending on the location of the cyst in the body, the person could be asymptomatic even though the cysts have grown to be very large or be symptomatic even if the cysts are tiny. If the person is symptomatic, the symptoms will depend largely on where the cysts are located. For instance, if the person has cysts in the lungs and is symptomatic, they will have a cough, shortness of breath, and/or pain in the chest.
+On the other hand, if the person has cysts in the liver and is symptomatic, they will experience abdominal pain, abnormal abdominal tenderness, hepatomegaly with an abdominal mass, jaundice, fever, and/or anaphylactic reaction. In addition, if the cysts were to rupture while in the body, whether during surgical extraction of the cysts or by trauma to the body, the person would most likely go into anaphylactic shock and have high fever, pruritus (itching), edema (swelling) of the lips and eyelids, dyspnea, stridor, and rhinorrhea.
+Unlike intermediate hosts, definitive hosts are usually not hurt very much by the infection. Sometimes, a lack of certain vitamins and minerals can be caused in the host by the very high demand of the parasite.
+The incubation period for all species of Echinococcus can be months to years or even decades. It largely depends on the location of the cyst in the body and how fast the cyst is growing.
+
+
+== Cause ==
+Like many other parasite infections, the course of Echinococcus infection is complex. The worm has a life cycle that requires definitive hosts and intermediate hosts. Definitive hosts are normally carnivores such as dogs, while intermediate hosts are usually herbivores such as sheep and cattle. Humans function as accidental
+hosts, because they are usually a dead end for the parasitic infection cycle, unless eaten by dogs or wolves after death.
+
+
+=== Hosts ===
+
+
+=== Life cycle ===
+An adult worm resides in the small intestine of a definitive host. A single gravid proglottid releases eggs that are passed in the feces of the definitive host. The egg is then ingested by an intermediate host. The egg then hatches in the small intestine of the intermediate host and releases an oncosphere that penetrates the intestinal wall and moves through the circulatory system into different organs, in particular the liver and lungs. Once it has invaded these organs, the oncosphere develops into a cyst. The cyst then slowly enlarges, creating protoscolices (juvenile scolices), and daughter cysts within the cyst. The definitive host then becomes infected after ingesting the cyst-containing organs of the infected intermediate host. After ingestion, the protoscolices attach to the intestine. They then develop into adult worms and the cycle starts all over again.
+
+
+=== Eggs ===
+
+Echinococcus eggs contain an embryo that is called an oncosphere or hexacanth. The name of this embryo stems from the fact that these embryos have six hooklets. The eggs are passed through the feces of the definitive host and it is the ingestion of these eggs that leads to infection in the intermediate host.
+
+
+=== Larval/hydatid cyst stage ===
+From the embryo released from an egg develops a hydatid cyst, which grows to about 5–10 cm within the first year and can survive within organs for years. Cysts sometimes grow to be so large that by the end of several years or even decades, they can contain several liters of fluid. Once a cyst has reached a diameter of 1 cm, its wall differentiates into a thick outer, non-cellular membrane, which covers the thin germinal epithelium. From this epithelium, cells begin to grow within the cyst. These cells then become vacuolated and are known as brood capsules, which are the parts of the parasite from which protoscolices bud. Often, daughter cysts also form within cysts.
+
+
+=== Adult worm ===
+Echinococcus adult worms develop from protoscolices and are typically 6 mm or less in length and have a scolex, neck, and typically three proglottids, one of which is immature, another of which is mature and the third of which is gravid (or containing eggs). The scolex of the adult worm contains four suckers and a rostellum that has about 25–50 hooks.
+
+
+=== Morphological differences ===
+The major morphological difference among different species of Echinococcus is the length of the tapeworm. E. granulosus is approximately 2 to 7 mm while E. multilocularis is often smaller and is 4 mm or less. On the other hand, E. vogeli is found to be up to 5.6 mm long and E. oligarthrus is found to be up to 2.9 mm long. In addition to the difference in length, there are also differences in the hydatid cysts of the different species. For instance, in E. multilocularis, the cysts have an ultra thin limiting membrane and the germinal epithelium may bud externally. Furthermore, E. granulosus cysts are unilocular and full of fluid while E. multilocularis cysts contain little fluid and are multilocular. For E. vogeli, its hydatid cysts are large and are polycystic since the germinal membrane of the hydatid cyst proliferates both inward, to create septa that divide the hydatid into sections, and outward, to create new cysts. Like E. granulosus cysts, E. vogeli cysts are filled with fluid.
+
+
+=== Transmission ===
+As one can see from the life cycles illustrated above, all disease-causing species of Echinococcus are transmitted to intermediate hosts via the ingestion of eggs and are transmitted to definitive hosts by eating infected, cyst-containing organs. Humans are accidental intermediate hosts that become infected by handling soil, dirt, or animal hair that contains eggs.
+While there are no biological or mechanical vectors for the adult or larval form of any Echinococcus species, coprophagic flies, carrion birds and arthropods can act as mechanical vectors for the eggs.
+
+
+=== Aberrant cases ===
+There are a few aberrant cases in which carnivores play the role of the intermediate hosts. Examples are domestic cats with hydatid cysts of E. granulosus.
+
+
+== Diagnosis ==
+
+
+=== Classification ===
+The most common form found in humans is cystic echinococcosis (also known as unilocular echinococcosis), which is caused by Echinococcus granulosus sensu lato. The second most common form is alveolar echinococcosis (also known as alveolar colloid of the liver, alveolar hydatid disease, alveolococcosis, multilocular echinococcosis, "small fox tapeworm"), which is caused by Echinococcus multilocularis and the third is polycystic echinococcosis (also known as human polycystic hydatid disease, neotropical echinococcosis), which is caused by Echinococcus vogeli and very rarely, Echinococcus oligarthrus. Alveolar and polycystic echinococcosis are rarely diagnosed in humans and are not as widespread as cystic echinococcosis, but polycystic echinococcosis is relatively new on the medical scene and is often left out of conversations dealing with echinococcosis, and alveolar echinococcosis is a serious disease that has a significantly high fatality rate, and may have the potential to become an emerging disease in many countries.
+
+
+=== Cystic ===
+A formal diagnosis of any type of echinococcosis requires a combination of tools that involve imaging techniques, histopathology, or nucleic acid detection and serology. For cystic echinococcosis diagnosis, imaging is the main method—while serology tests (such as indirect hemagglutination, ELISA (enzyme-linked immunosorbent assay), immunoblots, or latex agglutination) that use antigens specific for E. granulosus verify the imaging results. The imaging technique of choice for cystic echinococcosis is ultrasonography, since it is not only able to visualize the cysts in the body's organs, but it is also inexpensive, non-invasive and gives instant results. In addition to ultrasonography, both MRI and CT scans can and are often used although an MRI is often preferred to CT scans when diagnosing cystic echinococcosis since it gives better visualization of liquid areas within the tissue.
+
+
+=== Alveolar ===
+As with cystic echinococcosis, ultrasonography is the imaging technique of choice for alveolar echinococcosis and is usually complemented by CT scans since CT scans can detect the largest number of lesions and calcifications that are characteristic of alveolar echinococcosis. MRIs are also used in combination with ultrasonography though CT scans are preferred. Like cystic echinococcosis, imaging is the major method used for the diagnosis of alveolar echinococcosis while the same types of serologic tests (except now specific for E. multilocularis antigens) are used to verify the imaging results. It is also important to note that serologic tests are more valuable for the diagnosis of alveolar echinococcosis than for cystic echinococcosis since they tend to be more reliable for alveolar echinococcosis since more antigens specific for E. multilocularis are available. In addition to imaging and serology, identification of E. multilocularis infection via PCR or a histological examination of a tissue biopsy from the person is another way to diagnose alveolar echinococcosis.
+
+
+=== Polycystic ===
+Similar to the diagnosis of alveolar echinococcosis and cystic echinococcosis, the diagnosis of polycystic echinococcosis uses imaging techniques, in particular ultrasonography and CT scans, to detect polycystic structures within the person's body. However, imaging is not the preferred method of diagnosis since the method that is currently considered the standard is the isolation of protoscoleces during surgery or after the person's death, and the identification of definitive features of E. oligarthrus and E. vogeli in these isolated protoscoleces. This is the main way that PE is diagnosed, but some current studies show that PCR may identify E. oligarthrus and E. vogeli in people's tissues. The only drawback of using PCR to diagnose polycystic echinococcosis is that there aren't many genetic sequences that can be used for PCR that are specific only E. oligarthrus or E. vogeli.
+
+
+== Prevention ==
+
+
+=== Cystic echinococcosis ===
+Several different strategies are currently being used to prevent and control cystic echinococcosis (CE). Most of these various methods try to prevent and control CE by targeting the major risk factors for the disease and the way it is transmitted. For instance, health education programs focused on cystic echinococcosis and its agents, and improved water sanitation attempt to target poor education and poor drinking water sources, which are both risk factors for contracting echinococcosis. Furthermore, since humans often come into contact with Echinococcus eggs via touching contaminated soil, animal feces and animal hair, another prevention strategy is improved hygiene. In addition to targeting risk factors and transmission, control and prevention strategies of cystic echinococcosis also aim at intervening at certain points of the parasite's life cycle, in particular, the infection of hosts (especially dogs) that reside with or near humans. For example, many countries endemic to echinococcosis have researched programs geared at de-worming dogs and vaccinating dogs and other livestock, such as sheep, that also act as hosts for E. granulosus.
+Proper disposal of carcasses and offal after home slaughter is difficult in poor and remote communities and therefore dogs readily have access to offal from livestock, thus completing the parasite cycle of Echinococcus granulosus and putting communities at risk of cystic echinococcosis. Boiling livers and lungs that contain hydatid cysts for 30 minutes has been proposed as a simple, efficient, and energy- and time-saving way to kill the infectious larvae.
+
+
+=== Alveolar echinococcosis ===
+Several strategies are geared towards the prevention and control of alveolar echinococcosis—most of which are similar to those for cystic echinococcosis. For instance, health education programs, improved water sanitation, improved hygiene, and de-worming of hosts (particularly red foxes) are all effective in preventing and controlling the spread of alveolar echinococcosis. Unlike cystic echinococcosis, however, where there is a vaccine against E. granulosus, there is currently no canidae or livestock vaccine against E. multilocularis.
+
+
+=== Polycystic echinococcosis ===
+While several control and prevention strategies deal with cystic and alveolar echinococcosis, there are few methods to control and prevent polycystic echinococcosis. This is probably because polycystic echinococcosis is restricted to Central and South America and the way that humans become accidental hosts of E. oligarthrus and E. vogeli is still not completely understood.
+
+
+=== Human vaccines ===
+Currently, there are no human vaccines against any form of echinococcosis. However, studies are being conducted that are looking at possible vaccine candidates for an effective human vaccine against echinococcosis.
+
+
+== Treatment ==
+
+
+=== Cystic ===
+
+A number of therapy options are presently available. Treatment with albendazole, whether combined or not with praziquantel, is useful for smaller, uncomplicated cysts (< 5 cm). Only 30% of cysts disappear with medical treatment alone. Albendazole is preferred twice a day for 1–5 months. An alternative to albendazole is mebendazole for at least 3 to 6 months.
+Surgery is indicated for bigger liver cysts (> 10 cm), cysts at risk of rupture and/or complicated cysts. A laparoscopic approach provides excellent cure rates with minimal morbidity and mortality. The radical technique (total cystopericystectomy) is preferable because of its lower risk for postoperative abdominal infection, biliary fistula, and overall morbidity. Conservative techniques are appropriate in endemic areas where surgery is performed by nonspecialist surgeons.
+PAIR (puncture-aspiration-injection-reaspiration) is an innovative technique representing an alternative to surgery. PAIR is a minimally invasive procedure that involves three steps: puncture and needle aspiration of the cyst, injection of a scolicidal solution for 20–30 min, and cyst-re-aspiration and final irrigation. People who undergo PAIR typically take albendazole or mebendazole from 7 days before the procedure until 28 days after the procedure. It is indicated for inoperable cases and/or patients who reject surgery, for recurrence after surgery, and lack of response to medical treatment. There have been several studies that suggest that PAIR with medical therapy is more effective than surgery in terms of disease recurrence, and morbidity and mortality.
+There is currently research and studies looking at new treatments involving percutaneous thermal ablation (PTA) of the germinal layer in the cyst using a radiofrequency ablation device. This form of treatment is still relatively new and requires much more testing before being widely used.
+
+
+=== Alveolar ===
+For alveolar echinococcosis, surgical removal of cysts combined with chemotherapy (using albendazole and/or mebendazole) for up to two years after surgery is the only sure way to completely cure the disease. However, in inoperable cases, chemotherapy by itself can also be used. In treatment using just chemotherapy, one could use either mebendazole in three doses or albendazole in two doses. Since chemotherapy on its own is not guaranteed to be completely rid of the disease, people are often kept on the drugs for extended periods (i.e. more than 6 months, years). In addition to surgery and chemotherapy, liver transplants are being looked into as a form of treatment for alveolar echinococcosis although it is seen as incredibly risky since it often leads to echinococcosis re-infection in the person afterwards.
+
+
+=== Polycystic ===
+Since polycystic echinococcosis is constrained to such a particular area of the world and is not well described or found in many people, treatment of polycystic echinococcosis is less defined than that of cystic and alveolar echinococcosis. While surgical removal of cysts was the treatment of choice for the previous two types of echinococcosis, chemotherapy is the recommended treatment approach for polycystic echinococcosis. While albendazole is the preferred drug, mebendazole can also be used if the treatment is to be for an extended period. Only if chemotherapy fails or if the lesions are very small is surgery advised.
+
+
+== Epidemiology ==
+
+
+=== Regions ===
+Very few countries are considered to be completely free of E. granulosus. Areas of the world where there is a high rate of infection often coincide with rural, grazing areas where dogs can ingest organs from infected animals.
+E. multilocularis mainly occurs in the Northern Hemisphere, including central Europe and the northern parts of Europe, Asia, and North America. However, its distribution was not always like this. For instance, until the end of the 1980s, E. multilocularis endemic areas in Europe were known to exist only in France, Switzerland, Germany, and Austria. But during the 1990s and early 2000s, there was a shift in the distribution of E. multilocularis as the infection rate of foxes escalated in certain parts of France and Germany.
+As a result, several new endemic areas were found in Switzerland, Germany, Austria, and surrounding countries such as the Netherlands, Belgium, Luxembourg, Poland, the Czech Republic, the Slovak Republic, and Italy. There is also evidence showing that the Baltic Countries are endemic areas.
+While alveolar echinococcosis is not extremely common, it is believed that in the coming years, it will be an emerging or re-emerging disease in certain countries as a result of E. multilocularis' ability to spread.
+Unlike the previous two species of Echinococcus, E. vogeli and E. oligarthrus are limited to Central and South America. Furthermore, infections by E. vogeli and E. oligarthrus (polycystic echinococcosis) are considered to be the rarest form of echinococcosis.
+
+
+=== Deaths ===
+As of 2010, it caused about 1,200 deaths, down from 2,000 in 1990.
+
+
+== History ==
+
+Echinococcosis is a disease that has been recognized by humans for centuries. There has been mention of it in the Talmud. It was also recognized by ancient scholars such as Hippocrates, Aretaeus, Galen and Rhazes. The recommended treatments were based on herbs like thymus vulgaris and raw garlic. Although echinococcosis has been well known for the past two thousand years, it was not until the past couple of hundred years that real progress was made in determining and describing its parasitic origin. The first step towards figuring out the cause of echinococcosis occurred during the 17th century when Francesco Redi illustrated that the hydatid cysts of echinococcosis were of "animal" origin. Then, in 1766, Pierre Simon Pallas predicted that these hydatid cysts found in infected humans were larval stages of tapeworms.
+A few decades afterward, in 1782, Goeze accurately described the cysts and the tapeworm heads, while in 1786 E. granulosus was accurately described by Batsch. Half a century later, during the 1850s, Karl von Siebold showed through a series of experiments that Echinococcus cysts do cause adult tapeworms in dogs. Shortly after this, in 1863, E. multilocularis was identified by Rudolf Leuckart. Then, during the early to mid-1900s, the more distinct features of E. granulosus and E. multilocularis, their life cycles, and how they cause disease were more fully described as more and more people began researching and performing experiments and studies. While E. granulosus and E. multilocularis were both linked to human echinococcosis before or shortly after the 20th century, it was not until the mid-1900s that E. oligarthrus and E. vogeli were identified as and shown as being causes of human echinococcosis.
+Two calcified objects recovered from a 3rd- to 4th-century grave of an adolescent in Amiens (Northern France) were interpreted as probable hydatid cysts. A study of remains from two 8,000-year-old cemeteries in Siberia showed the presence of echinococcosis.

@@ -1,0 +1,203 @@
+Tetralogy of Fallot (TOF), formerly known as Steno-Fallot tetralogy, is a congenital heart defect characterized by four specific cardiac defects. Classically, the four defects are:
+
+pulmonary stenosis, which is narrowing of the exit from the right ventricle;
+a ventricular septal defect, which is a hole allowing blood to flow between the two ventricles;
+right ventricular hypertrophy, which is thickening of the right ventricular muscle; and
+an overriding aorta, which is where the aorta expands to allow blood from both ventricles to enter.
+At birth, children may be asymptomatic or present with many severe symptoms. Later in infancy, episodes of bluish colour to the skin typically occur due to a lack of sufficient oxygenation, known as cyanosis. When affected babies cry or have a bowel movement, they may undergo a "tet spell", where they turn cyanotic, have difficulty breathing, become limp, and occasionally lose consciousness. Other symptoms may include a heart murmur, finger clubbing, and easy tiring upon breastfeeding.
+The cause of tetralogy of Fallot is typically not known. Maternal risk factors include lifestyle-related habits (alcohol use during pregnancy, smoking, or recreational drugs), medical conditions (diabetes), infections during pregnancy (rubella), and advanced age of mother during pregnancy (35 years and older). Babies with Down syndrome and other chromosomal defects that cause congenital heart defects may also be at risk of tetralogy of Fallot. 
+Tetralogy of Fallot is typically treated by open-heart surgery in the first year of life. The timing of surgery depends on the baby's symptoms and size. The procedure involves increasing the size of the pulmonary valve and pulmonary arteries and repairing the ventricular septal defect. In babies who are too small, a temporary surgery may be done with plans for a second surgery when the baby is bigger. With proper care, most people who are affected live to be adults. Long-term problems may include an irregular heart rate and pulmonary regurgitation.
+The prevalence is estimated to be from 0.02 to 0.04% in the general population. Though males and females were initially thought to be affected equally, more recent studies have found males to be affected more than females. It is the most common complex congenital heart defect, accounting for about 10% of cases. It was initially described in 1671 by Niels Steensen. A further description was published in 1888 by French physician Étienne-Louis Arthur Fallot, after whom it is named. The first total surgical repair was carried out in 1954.
+
+
+== Signs and symptoms ==
+
+Tetralogy of Fallot (TOF) results in low oxygenation of blood due to a mixing of oxygenated and deoxygenated blood in the left ventricle via the ventricular septal defect  and preferential flow of the mixed blood from both ventricles through the aorta because of the obstruction to flow through the pulmonary valve. The latter is known as a right-to-left shunt.
+Infants with TOF – a cyanotic heart disease – have low blood oxygen saturation. Blood oxygenation varies greatly from one patient to another depending on the severity of the anatomic defects. Typical ranges vary from 60 to around 90%. Depending on the degree of obstruction, symptoms vary from no or mild cyanosis to profound cyanosis at birth. If the baby is not cyanotic, then TOF is sometimes referred to as a "pink tet". Other symptoms include a heart murmur, which may range from almost imperceptible to very loud, difficulty in feeding, failure to gain weight, retarded growth and physical development, labored breathing (dyspnea) on exertion, clubbing of the fingers and toes, and polycythemia. The baby may turn blue with breastfeeding or crying.
+Those born with TOF are more likely to experience psychiatric disorders such as attention deficit hyperactivity disorder  in later life, potentially due to underlying genetic changes that predispose to both conditions.
+
+
+=== Hypercyanotic "Tet" spells ===
+Infants and children with unrepaired TOF may develop hypercyanotic or "tet" spells. Patients with prominent subvalvar muscle bundles and/or conal tissue in the right ventricular outflow tract are thought to be at higher risk for hypercyanotic spells. These are acute spells characterized by profound cyanosis, often in the setting of agitation or tachycardia that may progress to loss of consciousness or cardiac arrest if not aborted. This may be initiated by any event – such as anxiety, pain, dehydration, or fever – that leads to an increase in dynamic muscular obstruction of the right ventricular outflow tract. This, in turn, leads to decreased blood flow through the right ventricular outflow tract to the lungs and increased shunt of deoxygenated blood from the right ventricle to the left ventricle and subsequently to the systemic circulation. The pathophysiology of these episodes is multifactorial; increased sympathetic activation (from pain, agitation, fever, etc.) leads to increased myocardial contractility, which worsens dynamic muscular obstruction of the right ventricular outflow tract, and increased heart rate (tachycardia), which allows less time for right ventricular diastolic filling. Right ventricular outflow tract obstruction is more likely to occur in a relatively underfilled ventricle with increased contractility of the outflow tract myocardium. A relative decrease in systemic vascular resistance, as may be observed in distributive or neurogenic shock, may also precipitate hypercyanotic spells by increasing shunt from the right ventricle to the left ventricle.
+Clinically, hypercyanotic spells are characterized by a sudden, marked increase in cyanosis and may progress to syncope.
+Older children often squat instinctively during a hypercyanotic spell. This increases systemic vascular resistance and allows for a temporary reversal of the shunt. It increases pressure on the left side of the heart, decreasing the right-to-left shunt. The decreased shunt volume results in a decrease in deoxygenated blood flow entering the systemic circulation and an increase in deoxygenated blood flow antegrade through the obstructed right ventricular outflow tract.
+
+
+== Cause ==
+While the specific causes of TOF have not been fully identified, various environmental or genetic factors have been associated with it. So far, around 20% of overall congenital heart defect cases have been due to known causes such as genetic defects and teratogens, which are various factors causing embryo development abnormalities or birth defects. The other 80% of cases, though, have little known about their cause.
+Genetic factors linked to TOF include various gene mutations or deletions. Gene deletions associated with TOF include chromosome 22 deletion and DiGeorge syndrome.
+Specific genes associations with TOF include:
+
+JAG1 codes for ligands within the Notch family of proteins and is highly expressed in the developing heart. Mutations of the JAG1 gene can lead to abnormal heart development associated with TOF.
+NKX2-5 codes for cardiac morphogenesis regulators to allow for proper heart development. Defects in this gene typically causes septal defects and has been associated with around 4% of all TOF cases.
+ZFPM2 is another cardiac regulator involved in regulation of GATA4. Mutations of the ZFPM2 gene lead to reduced GATA production and have been seen in some TOF cases.
+VEGF codes for a well-known endothelial growth factor involved in the vascularization of the heart. Decreased VEGF expression has been shown to be a modifier of TOF.
+NOTCH1 is involved in the vascularization of tissues and is the most common site of genetic variations involved with TOF, accounting for 7% of all TOF cases.
+TBX1 expresses progenitors involved with the development of the right ventricle. Chromosome 22q11 deletions also deleting TBX1 gene have been seen in 17% TOF cases.
+FLT4 gene expression leads to vascular endothelial growth factor receptor 3 (VEGFR-3), which helps vascularization. Mutations of this gene have been associated with TOF, accounting for 2.4% of all cases.
+FOXC2 is another gene involved in embryonic development of the cardiac system. Mutations of this gene have been shown to result in dysfunctional lymphatic syndrome and TOF.
+GATA4 aids in cardiac development by helping increase the production of cardiomyocytes. Mutations of this gene have been seen in various familial TOF cases often lasting 2–3 generations.
+FLNA is a protein coded by the gene of the same name that crosslinks actin filaments into networks in cytoplasm and helps anchor membrane proteins for the actin cytoskeleton. Mutations of this gene were seen to cause TOF in some patients.
+The Environmental Factors that have been studied to potentially be associated with TOF include:
+
+Maternal alcohol consumption: During embryonic development, many of the body's processing and filtration systems are not fully developed. The fetal body is unable to process alcohol as well as adults, which can lead to improper development, including cardiogenesis. While no conclusive evidence has been found between effects of alcohol consumption and TOF, maternal alcohol consumption has been seen in various patients with TOF.
+Maternal smoking has been associated with various fetal complications, such as premature delivery and low birth weight, which can lead to TOF. The famous Baltimore-Washington Study reported that smoking more than one pack per day while pregnant was associated with two specific cardiac deflects, both part of TOF - pulmonary stenosis and transposition with ventricular septal defect.
+Maternal diabetes, diabetes mellitus, and gestational diabetes are well-known risk factors of fetal CHD, including TOF. Maternal diabetes has been shown to increase the risk of cardiovascular deformations, namely the transposition of great arteries, one of the four deformations in TOF. Studies have also looked at whether diabetes increases the risk of malformation or poor sugar regulation and have found that sugar regulation does not significantly affect cardiac malformations. Retrospective studies have shown that diabetic mothers with good glucose control still retained the elevated CHD risk.
+Rubella is characterized as mild, contagious viral disease with often unnoticed consequences. Infection with rubella during the first trimester has been seen to cause various fetal malformations, including TOF.
+Older maternal age, especially after 35, can have various pregnancy risks due to existing co-morbidities such as hypertension, diabetes, hypothyroidism, and consanguinity. These risk factors can affect fetal development and lead to various fetal conditions such as CHD (including TOF), Down syndrome, and autism.
+Embryology studies show that anterior malalignment of the aorticopulmonary septum results in the clinical combination of a ventricular septal defect (VSD), pulmonary stenosis, and an overriding aorta. Right ventricular hypertrophy develops progressively from resistance to blood flow through the right ventricular outflow tract.
+
+
+== Pathophysiology ==
+
+In healthy individuals, the human heart develops around the 20th day of gestation, when the outer endocardial tubes merge into a single cardiac tube. Thereafter, the cardiac tube begins to fold, developing into the atrium and ventricle. The right ventricle is dominant prior to birth, receiving 65% of the venous return to the heart, and is the main contributor of blood flow to the lower part of the body, the placenta, and the lungs. Though the exact cause of TOF is unknown, one observed association is an anterior deviation of the infundibular septum that results in a misaligned VSD, with an overriding aorta causing a subsequent right ventricular obstruction.
+Different factors such as pulmonary stenosis can also contribute with the right ventricular outflow obstruction. During tet spells, a decrease in systemic vascular resistance or an increase in pulmonary resistance would be physiologically observed.
+The main anatomic defect in TOF is the anterior deviation of the pulmonary outflow septum. This defect results in narrowing of the right ventricular outflow tract (RVOT), override of the aorta, and a VSD.
+
+
+=== Four malformations ===
+"Tetralogy" denotes four parts, here implying the syndrome's four anatomic defects. This is not to be confused with the similarly named teratology, a field of medicine concerned with abnormal development and congenital malformations (including tetralogy of Fallot). Below are the four heart malformations that present together in tetralogy of Fallot:
+
+Anatomic variation exists between the hearts of individuals with TOF. Primarily, the degree of right ventricular outflow tract obstruction varies between patients and generally determines clinical symptoms and disease progression.
+Presumably, this arises from an unequal growth of the aorticopulmonary septum (a.k.a. pulmonary outflow septum). The aorta is too large, thus "overriding", and this "steals" from the pulmonary artery, which is therefore stenosed. This then prevents ventricular wall closure, therefore VSD, and this increases the pressures on the right side, so the right ventricle becomes bigger to handle the work.
+
+
+=== Additional anomalies ===
+In addition, TOF may present with other anatomical anomalies, including:
+
+stenosis of the left pulmonary artery in 40%
+a bicuspid pulmonary valve in 60%
+right-sided aortic arch in 25%
+coronary artery anomalies in 10%
+a patent foramen ovale or atrial septal defect, in which case the syndrome is sometimes called a pentalogy of Fallot
+an atrioventricular septal defect
+partially or totally anomalous pulmonary venous return
+Tetralogy of Fallot with pulmonary atresia (pseudotruncus arteriosus) is a severe variant of which complete obstruction (atresia) of the right ventricular outflow tract occurs, causing an absence of the pulmonary trunk during embryonic development. In these individuals, blood shunts completely from the right ventricle to the left, where it is pumped only through the aorta. The lungs are perfused via extensive collaterals from the systemic arteries, and sometimes also via the ductus arteriosus.
+
+
+== Diagnosis ==
+
+Three different useful diagnostic tests are used for the diagnosis of TOF. These include a chest radiograph, electrocardiogram, and echocardiogram. Echocardiography determines the final diagnosis and typically offers enough information for surgical treatment planning. About half of all patients are now diagnosed before they are born. Differential diagnosis is when physicians find two or more conditions for a person's symptoms, and this can include primary pulmonary causes of cyanosis, cyanotic heart lesions, pulmonary stenosis, and transposed arterial trunks.
+
+
+=== Chest radiograph ===
+Before more sophisticated techniques became available, chest X-ray was the definitive method of diagnosis. The abnormal coeur-en-sabot (boot-like) appearance of a heart with TOF is classically visible via chest X-ray, although most infants with tetralogy may not show this finding. The boot like shape is due to the right ventricular hypertrophy present in TOF. Lung fields are often dark (absence of interstitial lung markings) due to decreased pulmonary blood flow. There may be a convex shape to the pulmonary bay due to enlargements of the pulmonary artery.
+
+
+=== Electrocardiogram ===
+An electrocardiogram (ECG) is one of the most basic procedures for assessing the heart. Tiny electrodes are applied to specific areas on the body, near the chest, arm, and neck. Lead cables connect the electrodes to an ECG machine. The heart's electrical activity is then measured. Natural electrical impulses help maintain blood flowing properly by coordinating contractions in different areas of the heart. These impulses are recorded by an ECG, which shows the speed, rhythm, intensity, and timing of the electrical impulses as they travel through the heart.
+Electrocardiography shows right ventricular hypertrophy (RVH), along with right axis deviation. RVH is noted on EKG as tall R-waves in lead V1 and deep S-waves in leads V5–V6.
+
+
+=== Echocardiogram ===
+Congenital heart defects are now diagnosed with echocardiography, which is quick, involves no radiation, is very specific, and can be done prenatally.
+Echocardiography establishes the presence of TOF by demonstrating a VSD, RVH, and aortic override. Many patients are diagnosed prenatally. Color Doppler (type of echocardiography) measures the degree of pulmonary stenosis. Additionally, close monitoring of the ductus arteriosus is done in the neonatal period to ensure that adequate blood flow occurs through the pulmonary valve.
+In certain cases, coronary artery anatomy cannot be clearly viewed using echocardiogram. In this case, cardiac catheterization can be done.
+
+
+=== Genetics ===
+From a genetics perspective, screening for DiGeorge is important in all babies with TOF.
+
+
+== Treatment ==
+
+
+=== Tet spells ===
+Tet spells are defined as cyanotic spells occurring due to the obstruction of right ventricular outflow. They can be triggered by various factors, such as crying, progressive tachypnea, and deep breathing, with symptoms including blue skin, nails, and lips, profound crying, and difficulty breathing.
+Tet spells may be treated with beta-blockers such as propranolol, but acute episodes require rapid intervention with morphine or intranasal fentanyl to reduce ventilatory drive, a vasopressor such as phenylephrine, or norepinephrine to increase systemic vascular resistance, and intravenous fluids for volume expansion.
+Oxygen (100%) may be effective in treating spells because it is a potent pulmonary vasodilator and systemic vasoconstrictor. This allows more blood flow to the lungs by decreasing shunting of deoxygenated blood from the right to left ventricle through the VSD. Also, simple procedures such as squatting and the knee chest position  increase systemic vascular resistance and decrease right-to-left shunting of deoxygenated blood into the systemic circulation.
+If the spells are refractory to the above treatments, people are usually intubated and sedated. The treatment of last resort for tet spells is extracorporeal membrane oxygenation  along with consideration of Blalock-Thomas-Taussig shunt.
+
+
+=== Total surgical repair ===
+Total surgical repair of TOF is a curative surgery. Different techniques can be used in performing TOF repair. One method to permit pulmonary blood flow postnatally is the stenting of the ductus arterious  through the inducement of a systemic-to-pulmonary shunt. This surgical approach has an 83% success rate. However, a transatrial, transpulmonary artery approach is used for most cases. The repair consists of two main steps: closure of the VSD with a patch and reconstruction of the right ventricular outflow tract.
+This open-heart surgery is designed to relieve the right ventricular outflow tract stenosis by careful resection of muscle and to repair the VSD.The right ventricle outflow tract can be reconstructed using mainly two procedures - a transannular patch  or a pulmonary valve-sparing procedure (PVS). The decision on the type of the procedure depends on individual anatomy (especially the size of the pulmonary valve). PVS showed better overall survival, event-free survival and less pulmonary regurgitation at 10, 20 and 30 years after the operation.  PVS  can be performed with or without ventriculotomy. A study found similar overall and event-free survival and pulmonary regurgitation rate between patients who underwent PVS with ventriculotomy and the ones who did not.
+Additional reparative or reconstructive surgery may be done on patients as required by their particular cardiac anatomy.
+Timing of surgery in asymptomatic patients is usually between two months and one year old. In symptomatic patients showing worsening blood oxygen levels, severe cyanotic spells, or dependence on prostaglandins from early neonatal period (to keep the ductus arteriosus open) need to be planned fairly urgently.
+Potential surgical repair complications include residual ventricular septal defect, residual outflow tract obstruction, complete atrioventricular block, arrhythmias, aneurysm of right ventricular outflow patch, and pulmonary valve insufficiency. Long-term complications most commonly include pulmonary valve regurgitation and arrhythmias. Adults with repaired TOF require lifelong surveillance to monitor for such complications, with frequency of monitoring varying according to age, diagnostic methods, and the severity of the condition.
+Total repair of TOF initially carried a high mortality risk, but this risk has gone down steadily over the years. Surgery is now often carried out in infants one year of age or younger with less than 5% perioperative mortality. After surgery, most patients enjoy an active life free of symptoms. Currently, long-term survival is close to 90%. Today, the adult TOF population continues to grow and is one of the most common congenital heart defects seen in adult outpatient clinics.
+
+
+=== Palliative surgery ===
+Initially, surgery involved forming a side-to-end anastomosis between the subclavian artery and the pulmonary artery - i.e. a systemic-to-pulmonary arterial shunt. This redirected a large portion of the partially oxygenated blood leaving the heart for the body into the lungs, increasing flow through the pulmonary circuit, and relieving symptoms. The first Blalock–Thomas–Taussig shunt surgery was performed on 15-month-old Eileen Saxon on November 29, 1944, with the surgery ending in momentary success. Months later, Saxon experienced more symptoms, and was operated on again, shortly before her second birthday, but soon after she died.
+The Potts shunt and the Waterston–Cooley shunt are other shunt procedures developed for the same purpose; these are no longer used.
+Currently, palliative surgery is not normally performed on infants with TOF except for extreme cases. For example, in symptomatic infants, a two-stage repair (initial systemic to arterial shunt placement followed by total surgical repair) may be done. Potential complications include inadequate pulmonary blood flow, pulmonary artery distortion, inadequate growth of the pulmonary arteries, and acquired pulmonary atresia.
+
+
+=== Approaches to surgical repair ===
+After years of TOF surgical repair expertise, the attention shifted to the emerging evidence that long-term pulmonary insufficiency is detrimental to right ventricular function and clinical prognosis. As a result, the hunt for surgical procedures to relieve right ventricular outflow tract obstruction, while minimizing pulmonary regurgitation, has intensified.
+A constrained right ventricular outflow tract reconstruction with a Dacron patch matched to a nominal pulmonary annulus expansion or an annulus-sparing approach yielded primary complete repair outcomes in 94 TOF infants. The pulmonary annulus size was larger in babies treated with the latter technique, as predicted. After an average follow-up of around eight years, the first group had a higher-than-moderate PR, yet no significant difference in independence from severe PR was seen after 10 years.
+Furthermore, no significant difference in right ventricular dilation existed between the two techniques. Finally, reconstructing the pulmonary annulus in TOF with only a tiny transannular incision and a stiff Dacron patch to inhibit pulmonary annulus extension throughout the normal growing phase was found to produce the same long-term benefits as preserving the full pulmonary annulus integrity.
+
+
+== Complications ==
+
+
+=== Short-term ===
+Residual ventricular septal defects and persistent right ventricular outflow blockage are common problems in the immediate postoperative period. Arrhythmias such as ventricular tachycardia, atrial fibrillation/flutter, and intra-atrial re-entrant tachycardia can occur after tetralogy repair. With broad complex tachycardia, the ECG will likely show a right bundle branch block or left bundle branch block patterns. Patients who have had their hearts repaired may experience sudden cardiac death. Risk factors for abnormal heart rhythms include:
+
+Age (at repair)
+Male gender
+Transient complete heart block beyond postoperative day three
+QRS duration greater than 180 milliseconds
+
+
+=== Long-term ===
+Adult patients with congenital cardiac disease are on the rise at a rate of about 5% per year, outpacing the pediatric population. Right ventricular volume overload form pulmonary insufficiency, right ventricular aneurysm from outflow patch or ventriculotomy, distal pulmonary artery obstruction, ventricular hypertrophy, chamber enlargement, biventricular dysfunction, and aortic root dilation and insufficiency are all long-term complications seen in these patients. Arrhythmia, heart failure, and complications from reoperations are the three primary causes of death in individuals with corrected TOF. QRS duration greater than 180 milliseconds, older age at repair (greater than three years), significant pulmonary valve or tricuspid valve regurgitation, history of syncope, multifocal premature ventricular contractions, and ventricular tachycardia are some of the factors associated with sudden death after 30 years of procedure. Pulmonary insufficiency is the most common reason for reoperation, and pulmonary valve replacement criteria have traditionally been based on the severity of the regurgitant fraction on a magnetic resonance or CT scan. Right- and left-ventricular end-systolic and end-diastolic volume indices, ejection fractions, and the existence of aneurysm generating obstructive outflow are all parameters seen in this research. Exercise intolerance, heart failure signs and symptoms, syncope, and prolonged ventricular tachycardia are all possible symptoms. A transcatheter pulmonary valve method can also be used to replace a pulmonary valve.
+
+
+=== Pregnancy ===
+In comparison to the general obstetric population, women who had their TOF repaired completely have similar outcomes. The degree of pulmonary regurgitation with right or left ventricular dysfunction, as well as the level of pulmonary hypertension, are linked to an increased risk of pregnancy complications. Fetal death is more likely in women who have moderate right ventricular hypertension or who have undergone a palliative shunt. In comparison to 0.8% of the general population, offspring of women with TOF have a 3–5% chance of developing congenital cardiac disease. If the 22q11 deletion is present, the odds of transferring the damaged chromosome is 50%, with a high risk of a congenital cardiac abnormality.
+
+
+== Prognosis ==
+Untreated, TOF rapidly results in progressive right ventricular hypertrophy due to the increased resistance caused by narrowing of the pulmonary trunk. This progresses to heart failure, which begins in the right ventricle and often leads to left heart failure and dilated cardiomyopathy. Mortality rate depends on the severity of the TOF. If left untreated, TOF carries a 35% mortality rate in the first year of life, and a 50% mortality rate in the first three years of life. Patients with untreated TOF rarely progress to adulthood.
+Patients who have undergone total surgical repair of TOF have improved hemodynamics and often have good to excellent cardiac function after the operation with some to no exercise intolerance (New York Heart Association classes I-II). Long-term outcome is usually excellent for most patients, but residual postsurgical defects, such as pulmonary regurgitation, pulmonary artery stenosis, residual VSD, right ventricular dysfunction, or right ventricular outflow tract obstruction, may affect life expectancy and increase the need for reoperation.
+Cardiovascular and cerebrovascular complications in patients with repaired CHD such as TOF occur earlier in life compared to healthy subjects. Chronic pulmonary regurgitation and right ventricular dilation and dysfunction is also common.
+Within 30 years after correction, 50% of patients will require reoperation; the most common cause is a leaky pulmonary valve (pulmonary valve insufficiency). This is usually corrected with  pulmonary valve replacement.
+One common prognostic factor with TOF is the development of ischemia reperfusion injury. Insufficient myocardial protection is considered one of the main causes of death in the correction of TOF.
+
+
+== Comorbidities ==
+Many comorbid conditions can occur with TOF that may exacerbate the condition. Often, TOF can present with low birth weight and prematurity. In both of these cases, both mortality and morbidity were seen to increase. Differences in right atrial and ventricular mechanics and liver stiffness were also observed in adults with repaired TOF, as well as pulmonary atresia and persistent pulmonary stenosis. In patients with pulmonary atresia, complete failure of forward flow from the right ventricle to the pulmonary arterial vasculature occurs. As such, pulmonary blood flow is entirely dependent on shunting from the systemic circulation, typically through a patent ductus arteriosus. The pathophysiology of TOF together with pulmonary arteriosus is uniquely attributable to defects of the pulmonary arteries. Even after operative care, these patients remain at higher risk for pulmonary arterial stenoses and pulmonary hypertension.
+Danon disease, which is a rare genetic disorder, was also observed to complicate TOF, in particular, elongation of the QRS complex and a shortened PR interval. Genetic abnormalities found in TOF may lead to the earlier diagnosis of Danon disease, helping to improve prognostic outcomes.
+
+
+== Epidemiology ==
+The prevalence of TOF is estimated to be  about 200 to 400 cases per million live births. It accounts for 7–10% of all congenital heart abnormalities, making it the most common cyanotic heart defect. Although males and females were initially believed to be affected equally, more recent studies have shown TOF affects males more than females. About one in 100 newborns is diagnosed with a congenital heart defect, of which 10% are diagnosed with TOF. Genetically, it is most commonly associated with Down syndrome and DiGeorge syndrome. Down syndrome and other chromosomal disorders are known to occur alongside congenital heart defects such as TOF.
+
+
+== History ==
+Tetralogy of Fallot was initially described in 1671 by Danish researcher Niels Steensen. Also referenced as Nicolaus Steno in Latin, Steensen was a pioneer in anatomy and geology, his work making significant specific contribution to the fields of cardiac anatomy and pathology. A further description was published in 1888 by French physician Étienne-Louis Arthur Fallot, after whom it was ultimately named. In 1924, Maude Elizabeth Seymour Abbott, a pediatric cardiologist from Montreal, Canada, named it tetralogy of Fallot.
+The short paper "Dissection of a Monstrous Foetus in Paris" in 1671 first described the conditions that would later together be known as TOF. In particular, it highlighted the unusual formation of arteries, the stenosing of the pulmonary artery, the absence of the ductus arteriosus, an overriding aorta, and fetal cardiac circulation where blood was redirected to the aorta from the pulmonary artery. Over 100 years later in 1777, Dutch physician Eduard Sandifort reported what he referred to as "the blue boy" patient. This patient, who was 16 months old, was initially thought to have asthma, though an autopsy post mortem revealed a cardiac malformation with no ductus arteriosus or ligamentum arteriosum, indicating that the child may have died from TOF. Another 13-year-old patient was reported by Scottish physician William Hunter in 1782. He described the patient, along with three others, as suffering from cyanosis after a posthumous examination in 1774.
+Other cases, such as those presented by Pulteney (1785), Abernethy (1793), Bell (1797), Dorsey (1812), and Farre (1814) also contributed to modern understandings of TOF. The first reported case of TOF was in America at the University of Pennsylvania in 1816, with more cases being reported by Peacock (1858 and 1869), Widman (1881), and finally Fallot (1888), after whom the condition is named. Fallot was the first to elegantly describe the four key features that differentiate it from other cyanotic cardiac conditions, and was prominent in the disqualification of a patent foramen ovale as a fifth feature. Fallot initially referred to it as "La maladie bleue", which is French for "the blue disease" or "cyanose cardiaque", translating to "cardiac cyanosis".
+The first surgical palliation was carried out in 1944 at Johns Hopkins. The procedure was conducted by surgeon Alfred Blalock and cardiologist Helen B. Taussig, with Vivien Thomas also providing substantial contributions and listed as an assistant. This first surgery was depicted in the film Something the Lord Made. Actually, Helen Taussig was who convinced Alfred Blalock that the shunt was going to work; 15-month-old Eileen Saxon was the first person to receive a Blalock–Thomas–Taussig shunt. Furthermore, the Blalock-Thomas-Taussig procedure, initially the only surgical treatment available for TOF, was palliative but not curative. The first total repair of TOF was done by a team led by C. Walton Lillehei at the University of Minnesota in 1954 on an 11-year-old boy. Total repair on infants has had success from 1981, with research indicating that it has a comparatively low mortality rate. Today, the adult TOF population continues to grow and is one of the most common congenital heart defects seen in adult outpatient clinics.
+
+
+== Related disorders ==
+The following illnesses have symptoms that are comparable to TOF. For a differential diagnosis, comparisons between these disorders provides valuable knowledge.
+
+
+=== Atrial septal defects ===
+Atrial septal defects (ASDs) are a kind of congenital heart abnormality in which a tiny opening exists between the two atria of the heart. The burden on the right side of the heart is increased as a result of these abnormalities, as is the blood flow to the lungs. This leads to excessive blood flow to the lungs and an increased workload on the right side of the heart. Another common finding associated with ASDs is right ventricular hypertrophy, also known as enlargement of the right ventricle.
+
+
+=== Ventricular septal defects ===
+Ventricular septal defects (VSDs) are a kind of congenital heart abnormality in which one of the ventricles is missing. Two atria and one big ventricle are common in infants with congenital abnormalities. Symptoms of these diseases include an unusually high rate of breathing (tachypnea), a blue hue to the skin (cyanosis), wheezing, a rapid heartbeat (tachycardia), and/or an abnormally enlarged liver, which are similar to those of other congenital heart problems (hepatomegaly). VSDs can also lead to a build-up of fluid around the heart, which can lead to congestive heart failure.
+
+
+=== Atrioventricular septal defect ===
+Atrioventricular septal defect (AVSD) is an uncommon congenital heart condition characterized by faulty development of the heart's septa and valves. Congestive heart failure is common in infants with the entire version of the condition. Fluid builds up in other parts of the body, particularly the lungs. Breathing difficulties may result from pulmonary congestion (dyspnea).
+
+
+=== Mitral valve stenosis ===
+Mitral valve stenosis is an uncommon cardiac abnormality that can occur at birth (congenital) or develop later in life (acquired). The aberrant narrowing of the mitral valve's opening characterizes this condition. There are two versions of this condition known as congenital and acquired characterized by different symptoms. Congenital mitral valve stenosis symptoms include a wide array such as respiratory infections, breathing difficulties, heart palpitations and coughing. Acquired mitral valve stenosis symptoms also include a wide array such as consciousness losses, angina, general weakness, and abdominal discomfort.
+
+
+== Notable cases ==
+Shaun White, American professional snowboarder and skateboarder
+Beau Casson, Australian cricketer
+Alfie Hewett, British professional wheelchair tennis player
+Dennis McEldowney, New Zealand author and publisher
+Max Page, Volkswagen's "Little Darth Vader" from the 2011 Super Bowl commercial
+Billy Kimmel, the son of talk show host Jimmy Kimmel, is whose diagnosis led Kimmel to discuss access to health care on his show Jimmy Kimmel Live!
