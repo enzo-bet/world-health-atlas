@@ -1,0 +1,19 @@
+{
+  "name": "World Health Atlas",
+  "short_name": "Health Atlas",
+  "description": "A free guide to health and medicine: infectious diseases, cancers, mental health, symptoms, the human body, medicines and vaccines, procedures, medical specialties, hospitals, epidemics, doctors and medical scientists.",
+  "id": "/",
+  "start_url": "/?source=app",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#0e0d16",
+  "theme_color": "#0e0d16",
+  "categories": ["education", "books", "reference"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
